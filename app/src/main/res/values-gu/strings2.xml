@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly લૉક છે</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly લૉક છે</string>
     <string name="please_wait">કૃપા કરીને રાહ જુઓ…</string>
     <string name="UsernameShareBottomSheet__copy_or_share_a_username_link">યુઝરનેમ લિંક કૉપી કરો અથવા શેર કરો</string>
 </resources>

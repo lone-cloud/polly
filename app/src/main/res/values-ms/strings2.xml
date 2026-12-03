@@ -4,7 +4,7 @@
     <string name="preferences__map_normal">Biasa</string>
     <string name="arrays__tor_via_orbot">Tor melalui Orbot</string>
     <string name="arrays__none">Tidak ada</string>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly dikunci</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly dikunci</string>
     <string name="arrays__on_inactivity_timeout">Jika anda pergi pada masa tertentu tanpa ‘unlock’ peranti anda</string>
     <string name="please_wait">Sila tunggu…</string>
     <string name="UsernameShareBottomSheet__copy_or_share_a_username_link">Salin atau kongsi pautan nama pengguna</string>

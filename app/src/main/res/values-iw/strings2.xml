@@ -7,12 +7,12 @@
     <string name="ChangePassphraseDialogFragment_estimated_time_to_crack_suggestion">%1$s\n\nזמן הפריצה המוערך: %2$s.\n\nהצעה: %3$s</string>
     <string name="ChangePassphraseDialogFragment_weak_passphrase">מילת הצופן חלשה!</string>
     <string name="PassphraseCreateActivity_turn_on_database_encryption">הפעלת הצפנת מסד נתונים</string>
-    <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">לדרוש מילת צופן כדי לשחרר את Molly\?</string>
-    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">מעתה ניתן להגדיר מילת צופן כדי להצפין את מסד הנתונים, עד לשחרור מסד הנתונים, ל־Molly אין אפשרות לקבל התראות או שיחות. הגדרה זו מסייע להגן מפני אובדן מידע או גניבת מכשיר.</string>
+    <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">לדרוש מילת צופן כדי לשחרר את Polly\?</string>
+    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">מעתה ניתן להגדיר מילת צופן כדי להצפין את מסד הנתונים, עד לשחרור מסד הנתונים, ל־Polly אין אפשרות לקבל התראות או שיחות. הגדרה זו מסייע להגן מפני אובדן מידע או גניבת מכשיר.</string>
     <string name="WipeMemoryService_secure_wipe_in_progress">מתבצעת מחיקה מאובטחת כעת</string>
     <string name="preferences__passphrase_changed">מילת הצופן הוחלפה</string>
     <string name="ApplicationPreferencesActivity_network_summary">פרוקסי %1$s</string>
-    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Molly לא תתחבר ללא Orbot, שאינו מותקן במכשיר זה.</string>
+    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Polly לא תתחבר ללא Orbot, שאינו מותקן במכשיר זה.</string>
     <string name="NetworkPreferenceFragment_get_orbot">קבלו את Orbot</string>
     <string name="NetworkPreferenceFragment_missing_orbot_app">אפליקציה Orbot חסרה</string>
     <string name="NetworkPreferenceFragment_the_host_you_typed_is_not_valid">המארח שהקלדת אינו חוקי</string>
@@ -31,8 +31,8 @@
     <string name="preferences__map_normal">נורמלי</string>
     <string name="arrays__tor_via_orbot">Tor דרך Orbot</string>
     <string name="arrays__none">אין</string>
-    <string name="DonateMegaphone_we_maintain_molly_with_your_support_consider_donating_at_open_collective">אנו מתחזקים את Molly עם התמיכה שלך! מוטב לשקול לתרום לנו דרך Open Collective.</string>
-    <string name="DonateMegaphone_molly_is_free_software">Molly היא במסגרת תכנה חופשית</string>
+    <string name="DonateMegaphone_we_maintain_molly_with_your_support_consider_donating_at_open_collective">אנו מתחזקים את Polly עם התמיכה שלך! מוטב לשקול לתרום לנו דרך Open Collective.</string>
+    <string name="DonateMegaphone_molly_is_free_software">Polly היא במסגרת תכנה חופשית</string>
     <string name="preferences_network__online">מקוון</string>
     <string name="preferences_network__connecting">מתבצעת התחברות…</string>
     <string name="preferences_network__check_connection">בדיקת החיבור</string>
@@ -46,7 +46,7 @@
     <string name="enter_device_link_dialog__if_your_phone_cant_scan_the_qr_code_you_can_manually_enter_the_link_encoded_in_the_qr_code">אם למכשיר שלך אין אפשרות לסרוק קודים מסוג QR, ניתן למלא ידנית את הקישורים שמוצפנים בקוד ה־QR.</string>
     <string name="HelpSettingsFragment_disable_and_delete_debug_log">למחוק ולהשבית את יומן ניפוי השגיאות\?</string>
     <string name="DeviceAddFragment__link_without_scanning">קישור ללא סריקה</string>
-    <string name="BiometricDialogFragment__please_confirm_it_is_really_you_to_access_molly">נא לאמת את זהותך כדי להשתמש ב־Molly</string>
+    <string name="BiometricDialogFragment__please_confirm_it_is_really_you_to_access_molly">נא לאמת את זהותך כדי להשתמש ב־Polly</string>
     <string name="BiometricDialogFragment__biometric_verification">אימות ביומטרי</string>
     <string name="BioTextPreference_no_linked_devices">אין התקנים מקושרים</string>
     <plurals name="BioTextPreference_n_linked_devices">
@@ -55,14 +55,14 @@
         <item quantity="many">%d התקנים מקושרים</item>
         <item quantity="other">%d התקנים מקושרים</item>
     </plurals>
-    <string name="EnableAppUpdatesMegaphone_molly_can_periodically_check_for_new_releases_and_ask_you_to_install_them">ל־Molly יש אפשרות לאתר מהדורות חדשות אוטומטית ולבקש ממך להתקין אותן.</string>
+    <string name="EnableAppUpdatesMegaphone_molly_can_periodically_check_for_new_releases_and_ask_you_to_install_them">ל־Polly יש אפשרות לאתר מהדורות חדשות אוטומטית ולבקש ממך להתקין אותן.</string>
     <string name="EnableAppUpdatesMegaphone_you_will_be_notified_when_updates_are_available">תישלח אליך התראה כשיש עדכונים</string>
     <string name="EnableAppUpdatesMegaphone_check_for_updates_automatically">לאתר עדכונים אוטומטית\?</string>
     <string name="NewConversationActivity__s_is_not_registered_with_signal">%1$s לא נרשם ל־Signal</string>
     <string name="TimeDurationPickerDialog_single_letter_second_abbreviation">שנ׳</string>
     <string name="RegistrationActivity_device_name_description">שם מכשיר</string>
     <string name="RegistrationActivity_link_device">קישור למכשיר קיים</string>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly נעול</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly נעול</string>
     <string name="app_icon_label_zen">זן</string>
     <string name="app_icon_label_moon">ירח</string>
     <string name="app_icon_label_music">מוזיקה</string>

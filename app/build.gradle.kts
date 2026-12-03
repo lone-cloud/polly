@@ -134,6 +134,10 @@ android {
       // MOLLY: Compress native libs by default as APK is not split on ABIs
       useLegacyPackaging = true
     }
+    // POLLY: Compress DEX files to reduce APK size
+    dex {
+      useLegacyPackaging = true
+    }
     resources {
       excludes += setOf(
         "LICENSE.txt",
@@ -228,7 +232,7 @@ android {
 
     ndk {
       //noinspection ChromeOsAbiSupport
-      abiFilters += listOf("armeabi-v7a", "arm64-v8a", "x86_64")
+      abiFilters += listOf("arm64-v8a")
     }
 
     testInstrumentationRunner = "org.thoughtcrime.securesms.testing.SignalTestRunner"
@@ -349,6 +353,16 @@ androidComponents {
   }
 
   // MOLLY: Disable unit tests for release builds
+  // POLLY: Custom APK output naming
+  onVariants { variant ->
+    variant.outputs.forEach { output ->
+      val name = variant.name
+      val flavors = "-$name".replace("-prod","").replace("-website","").replace("-store","").replace("-release","").replace("Prod","").replace("Website","").replace("Store","").replace("Release","")
+      val unsigned = if (variant.signingConfig == null) "-unsigned" else ""
+      output.outputFileName.set("${baseAppFileName}${flavors}${unsigned}-${canonicalVersionName}-${mollyRevision}.apk")
+    }
+  }
+
   beforeVariants(selector().withBuildType("release")) { variant ->
     (variant as com.android.build.api.variant.HasUnitTestBuilder).enableUnitTest = false
   }
