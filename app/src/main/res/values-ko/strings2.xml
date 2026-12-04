@@ -56,7 +56,7 @@
     <string name="EnableAppUpdatesMegaphone_you_will_be_notified_when_updates_are_available">업데이트가 가능하면 알림을 받을 것입니다</string>
     <string name="BiometricDialogFragment__biometric_verification">생체 인식</string>
     <string name="LinkDeviceFragment__use_molly_on_another_devices">다른 기기에서 Molly를 사용하세요. 메시지가 연결된 기기와 동기화됩니다.</string>
-    <string name="LinkDeviceFragment__molly_on_another_device">다른 기기의 Molly</string>
+    <string name="LinkDeviceFragment__molly_on_another_device">다른 기기의 Polly</string>
     <string name="LinkDeviceFragment__molly_supports_linking_to_other_android_devices">Molly는 데스크톱이나 iPad의 Signal 뿐만 아니라, Molly를 사용하는 다른 안드로이드 기기와의 연결을 지원합니다.</string>
     <string name="LinkDeviceFragment__for_android_devices_visit_s_to_install_molly">안드로이드 기기라면: Molly를 설치하기 위해 %s을 방문하세요.</string>
     <string name="ChangePassphraseDialogFragment_estimated_time_to_crack_suggestion">%1$s \n \n예상 크랙 시간: %2$s.  \n \n제안: %3$s</string>

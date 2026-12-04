@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly је закључан</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly је закључан</string>
     <string name="preferences_network__online">На мрежи</string>
     <string name="preferences_network__connecting">Повезује се…</string>
     <string name="arrays__tor_via_orbot">Tor преко Orbot-а</string>
