@@ -7,11 +7,11 @@
     <string name="ChangePassphraseDialogFragment_weak_passphrase">Heikko tunnuslause!</string>
     <string name="PassphraseCreateActivity_turn_on_database_encryption">Ota tietokannan salaus käyttöön</string>
     <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">Vaaditaanko tunnuslause Mollyn lukituksen avaamiseksi?</string>
-    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Voit nyt asettaa tunnuslauseen tietokannan salaamista varten. Ennen kuin se on syötetty, Molly ei voi vastaanottaa ilmoituksia tai puheluita. Tämä auttaa suojaamaan kadonneiden tai varastettujen laitteiden tietoja.</string>
+    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Voit nyt asettaa tunnuslauseen tietokannan salaamista varten. Ennen kuin se on syötetty, Polly ei voi vastaanottaa ilmoituksia tai puheluita. Tämä auttaa suojaamaan kadonneiden tai varastettujen laitteiden tietoja.</string>
     <string name="WipeMemoryService_secure_wipe_in_progress">Poistaminen käynnissä</string>
     <string name="preferences__passphrase_changed">Tunnuslause vaihdettu</string>
     <string name="arrays__on_inactivity_timeout">Jos vietät tietyn ajan avaamatta laitteesi lukitusta</string>
-    <string name="DonateMegaphone_molly_is_free_software">Molly on vapaa ohjelmisto</string>
+    <string name="DonateMegaphone_molly_is_free_software">Polly on vapaa ohjelmisto</string>
     <string name="HelpSettingsFragment_disable_and_delete_debug_log">Poistetaanko virheenkorjausloki ja poistetaanko se käytöstä\?</string>
     <string name="arrays__tor_via_orbot">Tor Orbotin kautta</string>
     <string name="arrays__none">Ei mitään</string>
@@ -29,7 +29,7 @@
         <item quantity="other">%d linkitettyä laitetta</item>
     </plurals>
     <string name="preferences_network__hostname_or_ip_address">Isäntänimi tai IP-osoite</string>
-    <string name="EnableAppUpdatesMegaphone_molly_can_periodically_check_for_new_releases_and_ask_you_to_install_them">Molly voi säännöllisesti etsiä uusia julkaisuja ja pyytää sinua asentamaan ne.</string>
+    <string name="EnableAppUpdatesMegaphone_molly_can_periodically_check_for_new_releases_and_ask_you_to_install_them">Polly voi säännöllisesti etsiä uusia julkaisuja ja pyytää sinua asentamaan ne.</string>
     <string name="EnableAppUpdatesMegaphone_you_will_be_notified_when_updates_are_available">Sinulle ilmoitetaan, kun päivityksiä on saatavilla</string>
     <string name="WipeMemoryService_clearing_unencrypted_data_from_ram">Tyhjennetään salaamattomia tietoja RAM-muistista</string>
     <string name="BackupsPreferenceFragment__schedule">Aikataulu</string>
@@ -39,13 +39,13 @@
     <string name="MessageRetrievalService_ready_to_receive_messages">Valmiina vastaanottamaan viestejä</string>
     <string name="EnableAppUpdatesMegaphone_check_for_updates_automatically">Tarkista päivitykset automaattisesti\?</string>
     <string name="ProxyManager_successfully_started_orbot">Orbot käynnistetty</string>
-    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Molly ei saa yhteyttä ilman Orbotia, jota ei ole asennettu tähän laitteeseen.</string>
+    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Polly ei saa yhteyttä ilman Orbotia, jota ei ole asennettu tähän laitteeseen.</string>
     <string name="NetworkPreferenceFragment_a_valid_port_number_is_between_0_and_65535">Kelvollinen porttinumero on välillä 0–65535</string>
     <string name="NewConversationActivity__s_is_not_registered_with_signal">%1$s ei ole rekisteröitynyt Signal:in</string>
     <string name="TimeDurationPickerDialog_single_letter_second_abbreviation">s</string>
     <string name="RegistrationActivity_device_name_description">Laitteen nimi</string>
     <string name="BiometricDialogFragment__please_confirm_it_is_really_you_to_access_molly">Vahvista olevasi sinä käyttääksesi Mollya</string>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly on lukittu</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly on lukittu</string>
     <string name="preferences_network__port">Portti</string>
     <string name="RegistrationActivity_link_device">Linkki olemassa olevaan laitteeseen</string>
     <string name="preferences__map_terrain">Maasto</string>
@@ -57,13 +57,13 @@
     <string name="preferences_network__tunnels_network_traffic">Tunneloi verkkoliikennettä</string>
     <string name="NetworkPreferenceFragment_missing_orbot_app">Orbot-sovellus puuttuu</string>
     <string name="ApplicationPreferencesActivity_network_summary">Välityspalvelin %1$s</string>
-    <string name="LinkDeviceFragment__for_android_devices_visit_s_to_install_molly">Android-laitteille: käy kohteessa %s asentaaksesi Molly.</string>
+    <string name="LinkDeviceFragment__for_android_devices_visit_s_to_install_molly">Android-laitteille: käy kohteessa %s asentaaksesi Polly.</string>
     <string name="GcmRefreshJob_unable_to_register_with_Google_Play_Services">Ei voi rekisteröityä Play Palveluilla</string>
     <string name="GcmRefreshJob_switch_to_an_alternative_push_service_in_settings_notifications">Vaihda vaihtoehtoiseen työntöpalveluun kohdassa Asetukset &gt; Ilmoitukset tai korjaa vika Play Palveluissa.</string>
     <string name="LinkDeviceFragment__use_molly_on_another_devices">Käytä Mollya toisessa laitteessa. Viestisi synkronoidaan linkitettyihin laitteisiin.</string>
-    <string name="LinkDeviceFragment__molly_on_another_device">Molly toisella laitteella</string>
+    <string name="LinkDeviceFragment__molly_on_another_device">Polly toisella laitteella</string>
     <string name="LinkDeviceFragment__once_linked_new_messages_sync_across_devices">Linkityksen jälkeen kaikki uudet viestit synkronoidaan laitteiden välillä, mutta aiempaa viestihistoriaa ei siirretä.</string>
-    <string name="LinkDeviceFragment__molly_supports_linking_to_other_android_devices">Molly tukee linkittämistä muihin Android-laitteisiin joissa on Molly, sekä pöytätietokoneisiin että iPadeihin, joissa on asennettuna Signal.</string>
+    <string name="LinkDeviceFragment__molly_supports_linking_to_other_android_devices">Polly tukee linkittämistä muihin Android-laitteisiin joissa on Polly, sekä pöytätietokoneisiin että iPadeihin, joissa on asennettuna Signal.</string>
     <string name="DozeReminder_disable_battery_restrictions">Poista akunkäytön rajoitukset käytöstä</string>
     <string name="DozeReminder_allow_molly_to_deliver_timely_notifications">Anna Mollyn toimittaa ajankohtaisia ilmoituksia, vaikka laite olisi valmiustilassa.</string>
     <string name="LinkDeviceFragment__messaging_is_private_on_all_linked_devices">Viestit ovat yksityisiä kaikilla linkitetyillä laitteilla.</string>

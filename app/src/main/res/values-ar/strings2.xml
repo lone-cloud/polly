@@ -7,7 +7,7 @@
     <string name="ChangePassphraseDialogFragment_weak_passphrase">عبارة مرور ضعيفة!</string>
     <string name="PassphraseCreateActivity_turn_on_database_encryption">شغّل تعمية قاعدة البيانات</string>
     <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">هل تتطلب عبارة المرور لفتح مولي؟</string>
-    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">الآن يمكنك تعيين عبارة مرور لتعمية قاعدة البيانات. حتى يتم إلغاء قفله، لا يمكن ل Molly تلقي الإشعارات أو المكالمات. يساعد هذا في حماية البيانات الموجودة على الأجهزة المفقودة أو المسروقة.</string>
+    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">الآن يمكنك تعيين عبارة مرور لتعمية قاعدة البيانات. حتى يتم إلغاء قفله، لا يمكن ل Polly تلقي الإشعارات أو المكالمات. يساعد هذا في حماية البيانات الموجودة على الأجهزة المفقودة أو المسروقة.</string>
     <string name="WipeMemoryService_secure_wipe_in_progress">المسح الآمن قيد التقدم</string>
     <string name="preferences__passphrase_changed">غُيّر عبارة المرور</string>
     <string name="arrays__on_inactivity_timeout">إذا ذهبت إلى وقت معين دون إلغاء قفل جهازك</string>
@@ -65,7 +65,7 @@
         <item quantity="other">%d جهاز مرتبط</item>
     </plurals>
     <string name="prompt_passphrase_activity__molly_is_locked">مولي مُقفَل</string>
-    <string name="LinkDeviceFragment__use_molly_on_another_devices">استخدم مولي (Molly) على جهاز آخر. ستتم مزامنة رسائلك مع الأجهزة المرتبطة.</string>
+    <string name="LinkDeviceFragment__use_molly_on_another_devices">استخدم مولي (Polly) على جهاز آخر. ستتم مزامنة رسائلك مع الأجهزة المرتبطة.</string>
     <string name="LinkDeviceFragment__molly_on_another_device">مولي على جهاز آخر</string>
     <string name="LinkDeviceFragment__messaging_is_private_on_all_linked_devices">الرسائل خاصة على جميع الأجهزة المرتبطة.</string>
     <string name="LinkDeviceFragment__molly_supports_linking_to_other_android_devices">يدعم تطبيق مولي الارتباط بأجهزة أندرويد الأخرى التي تشغّل مولي، بالإضافة إلى أجهزة سطح المكتب وأجهزة iPad التي تشغّل سيجنال.</string>
@@ -73,7 +73,7 @@
     <string name="LinkDeviceFragment__once_linked_new_messages_sync_across_devices">بمجرد الربط، تتم مزامنة الرسائل الجديدة عبر الأجهزة، ولكن لن يتم نقل سجل الرسائل السابق.</string>
     <string name="DozeReminder_disable_battery_restrictions">عطّل قيود البطارية</string>
     <string name="GcmRefreshJob_switch_to_an_alternative_push_service_in_settings_notifications">قم بالتبديل إلى خدمة push بديلة في الإعدادات &gt; الإشعارات أو قم بإصلاح المشكلة باستخدام خدمات Play.</string>
-    <string name="DozeReminder_allow_molly_to_deliver_timely_notifications">اسمح لتطبيق Molly بإرسال الإشعارات في الوقت المناسب، حتى عندما يكون جهازك في وضع الاستعداد.</string>
+    <string name="DozeReminder_allow_molly_to_deliver_timely_notifications">اسمح لتطبيق Polly بإرسال الإشعارات في الوقت المناسب، حتى عندما يكون جهازك في وضع الاستعداد.</string>
     <string name="GcmRefreshJob_unable_to_register_with_Google_Play_Services">غير قادر على التسجيل في خدمات Play</string>
     <string name="IncomingMessageObserver_websocket_service">خدمة WebSocket</string>
     <string name="UnifiedPushNotificationBuilder__mollysocket_forbidden_endpoint">تم رفض خادم الدفع الخاص بك من قبل خادم مولي سوكيت (MollySocket). يرجى التحقق من نقاط النهاية المسموح بها في إعدادات الخادم.</string>
