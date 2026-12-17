@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">Sajili upya akaunti</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">Sasisha Molly</string>
+    <string name="preferences_account_update_signal">Sasisha Polly</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">Futa data yote</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">Inatengeneza ripoti…</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Ripoti yako inatengenezwa muda tu inapohamishwa na haihifadhiwi na Molly kwenye kifaa chako.</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Ripoti yako inatengenezwa muda tu inapohamishwa na haihifadhiwi na Polly kwenye kifaa chako.</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -535,7 +535,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">Tumia kipengele cha screen lock</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">Mipangilio ya ufungaji ya kifaa chako cha Android itahitajika ili kufungua Molly unapoondoka au kuhama programu. Inapofungwa, hakikisho ya arifa haitaonyesha maudhui ya ujumbe.</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">Mipangilio ya ufungaji ya kifaa chako cha Android itahitajika ili kufungua Polly unapoondoka au kuhama programu. Inapofungwa, hakikisho ya arifa haitaonyesha maudhui ya ujumbe.</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">Washa screen lock</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -547,9 +547,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">Muda maalum</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Tumia screen lock ya Molly</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Tumia screen lock ya Polly</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Zima screen lock ya Molly</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Zima screen lock ya Polly</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">Msaada</string>
@@ -562,7 +562,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">Leseni</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">Vigezo &amp;amp: Sera ya Faragha</string>
-    <string name="HelpFragment__copyright_signal_messenger">Molly Messenger yenye Hakimiliki</string>
+    <string name="HelpFragment__copyright_signal_messenger">Polly Messenger yenye Hakimiliki</string>
     <string name="HelpFragment__licenced_under_the_agplv3">Imepewa leseni chini ya GNU AGPLv3</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Signal ni shirika lilisilo la faida</string>
@@ -571,7 +571,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">Ikoni na majina ya programu yanaonekana kwenye skrini ya kwanza na mfuko wa programu.</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">Arifa mara zote zitaonyesha ikoni na jina la Molly kama chaguomsingi.</string>
+    <string name="preferences__app_icon_notification_warning">Arifa mara zote zitaonyesha ikoni na jina la Polly kama chaguomsingi.</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">Picha kuonyesha mahali ikoni ya programu mbadala itaonekana.</string>
 
@@ -591,9 +591,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">Badili ikoni na jina la programu kuwa \"%1$s\"</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">Molly itahitaji kuzimwa ili kubadili ikoni na jina la programu. Arifa mara zote zitaonyesha ikoni na jina la Molly kama chaguomsingi.</string>
+    <string name="preferences__app_icon_dialog_description">Polly itahitaji kuzimwa ili kubadili ikoni na jina la programu. Arifa mara zote zitaonyesha ikoni na jina la Polly kama chaguomsingi.</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">Chagua ikoni na jina la programu, ambavyo vitaonekana kwenye skrini ya kwanza na mfuko wa programu. Arifa mara zote zitaonyesha ikoni na jina la Molly kama chaguomsingi. Jifunze zaidi</string>
+    <string name="preferences__app_icon_warning_learn_more">Chagua ikoni na jina la programu, ambavyo vitaonekana kwenye skrini ya kwanza na mfuko wa programu. Arifa mara zote zitaonyesha ikoni na jina la Polly kama chaguomsingi. Jifunze zaidi</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">Jifunze zaidi</string>
 
@@ -623,7 +623,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">Bado haujaweka neno la siri!</string>
     <string name="ApplicationPreferencesActivity_disable">Lemaza</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">Lemaza ufafanuzi?</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Hii itafungua kabisa Molly na arifu za ujumbe.</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Hii itafungua kabisa Polly na arifu za ujumbe.</string>
     <string name="PrivacySettingsFragment__app_security">Usalama wa programu</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">Zuia screenshots katika orodha ya rekodi na ndani ya programu</string>
@@ -669,7 +669,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">Mpangilio huu sio hakikisho, na kibodi yako inaweza kuipuuza.</string>
     <string name="preferences__typing_indicators">Viashiria vya kucharaza</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">Chagua nani anayeweza kuona nambari yako ya simu na kuwasiliana nawe kwenye Molly kwa kuitumia.</string>
+    <string name="preferences_app_protection__choose_who_can_see">Chagua nani anayeweza kuona nambari yako ya simu na kuwasiliana nawe kwenye Polly kwa kuitumia.</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">Malipo</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -685,7 +685,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">Sio kwa Sasa</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">Jifunze zaidi</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -736,7 +736,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">Imeshindwa kuanzisha usajili wako wa nakala</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">Changia Molly</string>
+    <string name="AppSettingsScreen__donate_to_signal">Changia Polly</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">Mapendeleo ya Ndani</string>
     <!-- App settings row that opens linked devices -->
@@ -924,9 +924,9 @@
     <!-- Explanation below the name, about and badges rows on the profile screen, saying who can see your profile -->
     <string name="CreateProfileActivity_signal_profiles_are_end_to_end_encrypted">Wasifu wako na mabadiliko yake yataonwa na watu unaowatumia jumbe, wawasiliani na vikundi.</string>
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_title">Sasisha Molly</string>
+    <string name="EditProfileFragment_deprecated_dialog_title">Sasisha Polly</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">Toleo hili la Molly limekwisha muda wake. Sasisha sasa ili kuendelea kutumia Molly.</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">Toleo hili la Polly limekwisha muda wake. Sasisha sasa ili kuendelea kutumia Polly.</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">Sasisha</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1066,19 +1066,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">Mtumiaji huyu hajapatikana.</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Ili kuskani QR code, iruhusu Molly ifikie kamera.</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Ili kuskani QR code, iruhusu Polly ifikie kamera.</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">Ruhusu Ufikiaji</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">Molly inahitaji kufikia kamera ili kuskani QR codes</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">Polly inahitaji kufikia kamera ili kuskani QR codes</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">Hifadhi</string>
     <string name="preferences_storage__storage_usage">Matumizi ya hifadhi</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Hifadhi ya Molly</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Hifadhi ya Polly</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Boresha hifadhi ya Molly</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Boresha hifadhi ya Polly</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">Picha na video ambazo hazijatumika zitahamishwa, lakini zinaweza kupakuliwa kutoka kwenye hifadhi nakala yako wakati wowote.</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1104,7 +1104,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">Picha na video zitaondolewa kwenye hifadhi ya nakala ya kwenye kifaa chako</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Ukiwasha kipengele cha \"Boresha hifadhi ya Molly\" utahamisha picha na video za zamani kutoka kwenye kifaa chako. Unaweza kupakua tena wakati wowote. Pia itatoa picha na video za zamani kutoka kwenye hifadhi ya nakala ya kwenye kifaa chako.</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Ukiwasha kipengele cha \"Boresha hifadhi ya Polly\" utahamisha picha na video za zamani kutoka kwenye kifaa chako. Unaweza kupakua tena wakati wowote. Pia itatoa picha na video za zamani kutoka kwenye hifadhi ya nakala ya kwenye kifaa chako.</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">Washa</string>
 
@@ -1134,7 +1134,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">Haiwezekani kufungua picker.</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">Ili kuruhusu arifa, Molly inahitaji ruhusa ili kuzionyesha.</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">Ili kuruhusu arifa, Polly inahitaji ruhusa ili kuzionyesha.</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">Washa</string>
     <string name="NotificationsSettingsFragment__calls">Simu</string>
@@ -1233,7 +1233,7 @@
     <string name="preferences_communication__category_censorship_circumvention">Kukwepa udhibiti</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">Kukwepa udhibiti</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Ikiwezeshwa, Molly itajaribu kukwepa udhibiti. Usiruhusu kipengele hiki ila ukiwa katika eneo ambalo Molly imedhibiitiwa.</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Ikiwezeshwa, Polly itajaribu kukwepa udhibiti. Usiruhusu kipengele hiki ila ukiwa katika eneo ambalo Polly imedhibiitiwa.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">Kukwepa udhibiti kumeamlishwa kulingana na nambari ya simu ya akaunti yako.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1250,7 +1250,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">Uthibitishaji wa Kiotomatiki wa Ufunguo</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">Ikiwezeshwa, Molly itajaribu kuthibitisha kiotomatiki usimbaji fiche wa magumzo ya 1:1.</string>
+    <string name="preferences_automatic_key_verification_body">Ikiwezeshwa, Polly itajaribu kuthibitisha kiotomatiki usimbaji fiche wa magumzo ya 1:1.</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

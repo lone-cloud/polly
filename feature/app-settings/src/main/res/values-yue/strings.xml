@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">重新註冊帳戶</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">更新 Molly</string>
+    <string name="preferences_account_update_signal">更新 Polly</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">刪除所有資料</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">建立緊報告……</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">你份報告只會喺匯出時建立，Molly 唔會將報告儲存喺裝置入面。</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">你份報告只會喺匯出時建立，Polly 唔會將報告儲存喺裝置入面。</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -534,7 +534,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">用螢幕鎖定</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">當你退出或者切換 APP 嘅時候，就要用你部 Android 機嘅鎖定設定嚟解鎖 Molly。鎖定期間，通知預覽唔會顯示訊息內容。</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">當你退出或者切換 APP 嘅時候，就要用你部 Android 機嘅鎖定設定嚟解鎖 Polly。鎖定期間，通知預覽唔會顯示訊息內容。</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">開始螢幕鎖定</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -546,9 +546,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">自訂時間</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">用 Molly 螢幕鎖定</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">用 Polly 螢幕鎖定</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">唔用 Molly 螢幕鎖定</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">唔用 Polly 螢幕鎖定</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">說明</string>
@@ -561,7 +561,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">授權</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">使用條款同私隱政策</string>
-    <string name="HelpFragment__copyright_signal_messenger">Molly Messenger 版權所有</string>
+    <string name="HelpFragment__copyright_signal_messenger">Polly Messenger 版權所有</string>
     <string name="HelpFragment__licenced_under_the_agplv3">根據 GNU AGPLv3 嘅協議授權</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Signal 係一間非牟利機構</string>
@@ -570,7 +570,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">App 圖示同個名可以喺手機嘅主螢幕同埋應用抽屜裡面見到。</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">通知都係會用返預設嘅 Molly 圖示同埋個名嚟顯示。</string>
+    <string name="preferences__app_icon_notification_warning">通知都係會用返預設嘅 Polly 圖示同埋個名嚟顯示。</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">圖解顯示咗替代 app 圖示可以見到嘅位置。</string>
 
@@ -590,9 +590,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">將 app 圖示同個名轉做「%1$s」</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">要閂咗 Molly 先可以更改個 app 嘅圖示同名。通知都係會用返預設嘅 Molly 圖示同埋個名嚟顯示。</string>
+    <string name="preferences__app_icon_dialog_description">要閂咗 Polly 先可以更改個 app 嘅圖示同名。通知都係會用返預設嘅 Polly 圖示同埋個名嚟顯示。</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">揀個 app 圖示同名，佢哋會顯示喺手機嘅主螢幕同埋應用抽屜嗰度。通知都係會用返預設嘅 Molly 圖示同埋個名嚟顯示。了解 詳情</string>
+    <string name="preferences__app_icon_warning_learn_more">揀個 app 圖示同名，佢哋會顯示喺手機嘅主螢幕同埋應用抽屜嗰度。通知都係會用返預設嘅 Polly 圖示同埋個名嚟顯示。了解 詳情</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">了解 詳情</string>
 
@@ -622,7 +622,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">你仲未設定密碼喎！</string>
     <string name="ApplicationPreferencesActivity_disable">停用</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">係咪要停用密碼？</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">咁樣以後 Molly 同埋訊息通知就唔會再上鎖㗎喇。</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">咁樣以後 Polly 同埋訊息通知就唔會再上鎖㗎喇。</string>
     <string name="PrivacySettingsFragment__app_security">App 保安措施</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">封鎖最近清單同埋應用程式入面嘅螢幕截圖功能</string>
@@ -667,7 +667,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">呢個設定唔係寫包單嘅，你嘅鍵盤亦可能話之得佢。</string>
     <string name="preferences__typing_indicators">示意打緊字</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">選擇邊個可以睇到你嘅電話冧把，同埋喺 Molly 度用手機號碼聯絡你。</string>
+    <string name="preferences_app_protection__choose_who_can_see">選擇邊個可以睇到你嘅電話冧把，同埋喺 Polly 度用手機號碼聯絡你。</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">付款</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -683,7 +683,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">暫時唔需要</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">了解詳情</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -733,7 +733,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">換領唔到備份課金計劃</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">課金 Molly</string>
+    <string name="AppSettingsScreen__donate_to_signal">課金 Polly</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">內部偏好設定</string>
     <!-- App settings row that opens linked devices -->
@@ -919,9 +919,9 @@
     <!-- Explanation below the name, about and badges rows on the profile screen, saying who can see your profile -->
     <string name="CreateProfileActivity_signal_profiles_are_end_to_end_encrypted">同你通訊嘅人、聯絡人同群組將會睇到你嘅個人檔案同埋相關更改。</string>
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_title">更新 Molly</string>
+    <string name="EditProfileFragment_deprecated_dialog_title">更新 Polly</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">呢個 Molly 版本已經過咗期。即刻更新嚟繼續用 Molly 啦。</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">呢個 Polly 版本已經過咗期。即刻更新嚟繼續用 Polly 啦。</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">更新</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1061,19 +1061,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">搵唔到呢個用戶。</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">要掃二維碼嘅話，Molly 需要存取你嘅相機。</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">要掃二維碼嘅話，Polly 需要存取你嘅相機。</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">允許存取</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">Molly 需要相機嘅存取權先可以掃描二維碼</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">Polly 需要相機嘅存取權先可以掃描二維碼</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">儲存空間</string>
     <string name="preferences_storage__storage_usage">儲存空間用量</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Molly 儲存空間</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Polly 儲存空間</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">優化 Molly 儲存空間</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">優化 Polly 儲存空間</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">未用嘅媒體會卸載，但可以隨時喺備份度下載。</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1099,7 +1099,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">媒體會喺你嘅裝置上備份入面踢走</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">開咗「優化 Molly 儲存空間」之後，系統會喺你嘅裝置度卸載舊媒體。你可以隨時再下載。系統仲會由你嘅裝置上備份入面移除舊媒體。</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">開咗「優化 Polly 儲存空間」之後，系統會喺你嘅裝置度卸載舊媒體。你可以隨時再下載。系統仲會由你嘅裝置上備份入面移除舊媒體。</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">開啟</string>
 
@@ -1129,7 +1129,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">開唔到揀選工具。</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">Molly 需要取得相關權限，先可以顯示同啟用通知功能。</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">Polly 需要取得相關權限，先可以顯示同啟用通知功能。</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">開啟</string>
     <string name="NotificationsSettingsFragment__calls">通話</string>
@@ -1228,7 +1228,7 @@
     <string name="preferences_communication__category_censorship_circumvention">封網迴避</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">封網迴避</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">啟用嘅時候，Molly 會嘗試迴避封網。除非您身處會審查 Molly 嘅地方，否則唔使啟用呢個功能。</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">啟用嘅時候，Polly 會嘗試迴避封網。除非您身處會審查 Polly 嘅地方，否則唔使啟用呢個功能。</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">鑑於你帳戶嘅電話冧把，已啟用封網迴避。</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1245,7 +1245,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">自動金鑰驗證</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">啟用嗰陣，Molly 會嘗試自動驗證 1 對 1 聊天嘅加密。</string>
+    <string name="preferences_automatic_key_verification_body">啟用嗰陣，Polly 會嘗試自動驗證 1 對 1 聊天嘅加密。</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

@@ -10,7 +10,7 @@
     <string name="ChangePassphraseDialogFragment_weak_passphrase">Pasahitzaren esaldia ahula!</string>
     <string name="PassphraseCreateActivity_turn_on_database_encryption">Datu-basearen enkriptazioa aktibatu</string>
     <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">Pasahitzezko esaldi bat behar duzu Polly desblokeatzeko\?</string>
-    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Orain pasahitz-esaldi bat ezar dezakezu datu-basea enkriptatzeko. Desblokeatu arte, Mollyk ezin du jakinarazpenik edo deirik jaso. Horrek lagundu egiten du galdutako edo lapurtutako gailuen datuak babesten.</string>
+    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Orain pasahitz-esaldi bat ezar dezakezu datu-basea enkriptatzeko. Desblokeatu arte, Pollyk ezin du jakinarazpenik edo deirik jaso. Horrek lagundu egiten du galdutako edo lapurtutako gailuen datuak babesten.</string>
     <string name="WipeMemoryService_secure_wipe_in_progress">Garbiketa segurua aribidean</string>
     <string name="preferences_network__tunnels_network_traffic">Tunel sareko trafikoa</string>
     <string name="preferences_network__hostname_or_ip_address">Host izena edo IP helbidea</string>

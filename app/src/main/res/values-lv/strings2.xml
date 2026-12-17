@@ -93,7 +93,7 @@
     <string name="UnifiedPushSettingsFragment__status_summary_distributor_not_selected">Nav atlasīta neviena izplatītāja lietotne</string>
     <string name="MollySocketLink_mollysocket_server_not_found_at_s">MollySocket serveris netika atrasts \"%s\"</string>
     <string name="MollySocketLink_experienced_a_network_error_please_try_again">Tika pieredzēta tīkla kļūda. Lūgums mēģināt vēlreiz.</string>
-    <string name="UnifiedPushSettingsFragment__mollysocket_server">Polly Socket serveris</string>
+    <string name="UnifiedPushSettingsFragment__mollysocket_server">Molly Socket serveris</string>
     <string name="UnifiedPushNotificationBuilder__mollysocket_device_limit_hit">Ir sasniegts %d sasaistītu ierīču ierobežojums. Lai sasaistītu ar MollySocket serveri, lūgums vispirms noņemt kādu ierīci.</string>
     <string name="UnifiedPushNotificationBuilder__endpoint_changed_air_gapped">UnifiedPush galamērķis ir mainījies. Ir jāatjaunina savienojumus MollySocket.</string>
     <string name="UnifiedPushNotificationBuilder__mollysocket_forbidden_password">MollySocket reģistrācija vairs nav derīga. Lūgums noņemt sasaistīto ierīci un mēģināt to atkārtoti reģistrēt.</string>

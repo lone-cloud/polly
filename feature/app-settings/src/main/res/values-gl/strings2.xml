@@ -8,12 +8,12 @@
     <string name="preferences__block_unknown">Bloqueo de descoñecido</string>
     <string name="preferences__block_users_youve_never_been_in_contact_with_and_who_are_not_saved_in_your_contacts">Bloquear usuarias coas que nunca tiveches contacto nin están na libreta de enderezos.</string>
     <string name="preferences__passphrase_lock">Cifraxe da Base de datos</string>
-    <string name="preferences__protect_molly_database_with_a_passphrase">Protexe a base de datos de Molly cunha frase de paso</string>
+    <string name="preferences__protect_molly_database_with_a_passphrase">Protexe a base de datos de Polly cunha frase de paso</string>
     <string name="preferences__automatic_lockdown">Bloqueo automatico</string>
     <string name="preferences__device_lock_timeout">Tempo para bloquear dispositivo</string>
     <string name="PrivacySettingsFragment_data_at_rest">Datos protexidos</string>
     <string name="AppProtectionPreferenceFragment_instant">Ao momento</string>
-    <string name="PrivacySettingsFragment__lock_molly_access_with_fingerprint_or_face_recognition">Bloquear o acceso a Molly coa impresión dactilar ou recoñecemento facial</string>
+    <string name="PrivacySettingsFragment__lock_molly_access_with_fingerprint_or_face_recognition">Bloquear o acceso a Polly coa impresión dactilar ou recoñecemento facial</string>
     <string name="PrivacySettingsFragment__no_biometric_features_available_on_this_device">A ferramentas biométricas non están dispoñibles neste dispositivo</string>
     <string name="PrivacySettingsFragment__please_first_setup_your_biometrics_in_android_settings">Debes configurar primeiro nos axustes de Android os datos biométricos</string>
     <string name="preferences__include_beta_updates">Incluir actualización beta</string>

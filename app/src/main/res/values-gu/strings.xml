@@ -65,7 +65,7 @@
     <string name="AttachmentKeyboard_location">સ્થળ</string>
     <!-- Text for a button that will allow users to create a poll -->
     <string name="AttachmentKeyboard_poll">મતદાન</string>
-    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">તમારા ફોટા અને વીડિયો બતાવવા માટે Mollyને પરવાનગીની જરૂર છે</string>
+    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">તમારા ફોટા અને વીડિયો બતાવવા માટે Pollyને પરવાનગીની જરૂર છે</string>
     <!-- Text for a button prompting users to allow Signal access to their gallery storage -->
     <string name="AttachmentKeyboard_allow_access">ઍક્સેસ આપો</string>
     <string name="AttachmentKeyboard_payment">પેમેન્ટ</string>
@@ -86,24 +86,24 @@
 
     <!-- AttachmentManager -->
     <string name="AttachmentManager_cant_open_media_selection">મીડિયા પસંદ કરવા માટે કોઈ એપ્લિકેશન મળતું નથી.</string>
-    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">ફોટા, વીડિયો અથવા ઓડિયોને જોડવા માટે Mollyને સ્ટોરેજ પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સ્ટોરેજ\" સક્ષમ કરો.</string>
-    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">સંપર્ક માહિતીને જોડવા માટે Mollyને સંપર્કોની પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સંપર્કો\" સક્ષમ કરો.</string>
-    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">કોઈ સ્થળ જોડવા માટે Mollyને સ્થાનની પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સ્થાન\" સક્ષમ કરો.</string>
+    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">ફોટા, વીડિયો અથવા ઓડિયોને જોડવા માટે Pollyને સ્ટોરેજ પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સ્ટોરેજ\" સક્ષમ કરો.</string>
+    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">સંપર્ક માહિતીને જોડવા માટે Pollyને સંપર્કોની પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સંપર્કો\" સક્ષમ કરો.</string>
+    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">કોઈ સ્થળ જોડવા માટે Pollyને સ્થાનની પરવાનગીની જરૂર હોય છે, પરંતુ તે કાયમી ધોરણે નકારવામાં આવી છે. કૃપા કરીને ઍપ સેટિંગ્સ મેનૂ પર ચાલુ રાખો, \"પરવાનગી આપો\" પસંદ કરો અને \"સ્થાન\" સક્ષમ કરો.</string>
 
     <!-- Dialog title asking users for location permission -->
     <string name="AttachmentManager_signal_allow_access_location">તમારા લોકેશનનો ઍક્સેસ આપો</string>
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">તમારું લોકેશન મોકલવા માટે:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Mollyને તમારું લોકેશન મોકલવા માટે ઍક્સેસ આપો.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Pollyને તમારું લોકેશન મોકલવા માટે ઍક્સેસ આપો.</string>
     <!-- Toast text explaining Signal\'s need for location access -->
-    <string name="AttachmentManager_signal_needs_location_access">તમારું લોકેશન મોકલવા માટે Mollyને લોકેશન ઍક્સેસની જરૂર છે.</string>
+    <string name="AttachmentManager_signal_needs_location_access">તમારું લોકેશન મોકલવા માટે Pollyને લોકેશન ઍક્સેસની જરૂર છે.</string>
     <!-- Dialog title asking users for gallery storage permission -->
     <string name="AttachmentManager_signal_allow_storage">સ્ટોરેજના એક્સેસની મંજૂરી આપો</string>
     <!-- Dialog description that will explain the steps needed to give gallery storage permission -->
     <string name="AttachmentManager_signal_to_show_photos">ફોટા અને વીડિયો બતાવવા માટે:</string>
     <!-- Toast text explaining Signal\'s need for storage access -->
-    <string name="AttachmentManager_signal_needs_storage_access">તમારા ફોટા અને વીડિયો બતાવવા માટે Mollyને ઍક્સેસની જરૂર છે.</string>
+    <string name="AttachmentManager_signal_needs_storage_access">તમારા ફોટા અને વીડિયો બતાવવા માટે Pollyને ઍક્સેસની જરૂર છે.</string>
 
     <!-- Alert dialog title to show the recipient has not activated payments -->
     <string name="AttachmentManager__not_activated_payments">%1$sએ પેમેન્ટ સક્રિય કરેલ નથી </string>
@@ -293,7 +293,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">એકાઉન્ટને નવા ડિવાઇસમાં ટ્રાન્સફર કરીએ?</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">આ એકાઉન્ટને નવા ડિવાઇસમાં ટ્રાન્સફર કરવા માટે, \"ચાલુ રાખો\" પર ટેપ કરો અને Polly કેમેરાથી ફરીથી QR કોડ સ્કેન કરો. ખાતરી કરો કે તમે ફક્ત એવા QR કોડ સ્કેન કરો છો જે સીધા Mollyમાંથી જ આવતા હોય.</string>
+    <string name="CommunicationActions__transfer_dialog_message">આ એકાઉન્ટને નવા ડિવાઇસમાં ટ્રાન્સફર કરવા માટે, \"ચાલુ રાખો\" પર ટેપ કરો અને Polly કેમેરાથી ફરીથી QR કોડ સ્કેન કરો. ખાતરી કરો કે તમે ફક્ત એવા QR કોડ સ્કેન કરો છો જે સીધા Pollyમાંથી જ આવતા હોય.</string>
     <string name="CommunicationActions__dont_transfer">ટ્રાન્સફર કરશો નહીં</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -427,9 +427,9 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">વોઇસ મેસેજ મોકલવા માટે:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">વૉઇસ મેસેજ મોકલવા માટે, Mollyને તમારા માઇક્રોફોન પર ઍક્સેસ આપો.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">વૉઇસ મેસેજ મોકલવા માટે, Pollyને તમારા માઇક્રોફોન પર ઍક્સેસ આપો.</string>
     <!-- Toast text explaining Signal\'s need for microphone access -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">વૉઇસ મેસેજ રેકોર્ડ કરવા માટે Mollyને માઇક્રોફોન ઍક્સેસની જરૂર છે.</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">વૉઇસ મેસેજ રેકોર્ડ કરવા માટે Pollyને માઇક્રોફોન ઍક્સેસની જરૂર છે.</string>
     <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">ઓડિયો મેસેજ મોકલવા માટે Polly ને માઇક્રોફોન પરવાનગીની આવશ્યકતા છે, પરંતુ તે કાયમી ધોરણે નામંજૂર કરવામાં આવી છે. કૃપા કરીને એપ્લિકેશન સેટિંગ્સ ચાલુ રાખો, \"પરવાનગી\" પસંદ કરો અને \"માઇક્રોફોન\" સક્ષમ કરો.</string>
 
     <string name="ConversationActivity_quoted_contact_message">%1$s %2$s</string>
@@ -450,9 +450,9 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">કૉલ શરૂ કરવા માટે:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">કૉલ શરૂ કરવા માટે, તમારા Mollyને તમારા માઇક્રોફોન પર ઍક્સેસ આપો.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">કૉલ શરૂ કરવા માટે, તમારા Pollyને તમારા માઇક્રોફોન પર ઍક્સેસ આપો.</string>
     <!-- Toast text explaining Signal\'s need for microphone access for a voice call -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">કૉલ શરૂ કરવા માટે Mollyને માઇક્રોફોન ઍક્સેસની જરૂર છે.</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">કૉલ શરૂ કરવા માટે Pollyને માઇક્રોફોન ઍક્સેસની જરૂર છે.</string>
 
 
     <string name="ConversationActivity_join">જોડાઓ</string>
@@ -462,11 +462,11 @@
     <string name="ConversationActivity_error_sending_media">મીડિયા મોકલવામાં ભૂલ</string>
 
     <!-- Message shown when opening an MMS group conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">Mollyમાં હવે SMS મેસેજિંગ સમર્થિત નથી.</string>
+    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">Pollyમાં હવે SMS મેસેજિંગ સમર્થિત નથી.</string>
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">Signalમાં હવે SMS મેસેજિંગ સમર્થિત નથી. વાતચીત અહીં રાખવા માટે %1$s ને Signal પર આમંત્રિત કરો.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Signal -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">આ વ્યક્તિ હવે Mollyનો ઉપયોગ કરી રહી નથી. વાતચીત અહીં રાખવા માટે તેમને Polly પર આમંત્રિત કરો.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">આ વ્યક્તિ હવે Pollyનો ઉપયોગ કરી રહી નથી. વાતચીત અહીં રાખવા માટે તેમને Polly પર આમંત્રિત કરો.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Signal -->
     <string name="ConversationActivity__this_person_is_not_using_signal">આ વ્યક્તિ Signalનો ઉપયોગ કરી રહી નથી. વાતચીત અહીં રાખવા માટે તેમને Signal પર આમંત્રિત કરો.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
@@ -1056,7 +1056,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">તમારા અન્ય ડિવાઇસ પર લિંક કરવાનું પૂર્ણ કરો</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">તમારા અન્ય ડિવાઇસ પર Mollyને લિંક કરવાનું પૂર્ણ કરો.</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">તમારા અન્ય ડિવાઇસ પર Pollyને લિંક કરવાનું પૂર્ણ કરો.</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">ડિવાઇસને જોડવાનું નિષ્ફળ થયું</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1108,12 +1108,12 @@
     <string name="ExpiredBuildReminder_update_now">અત્યારે અપડેટ કરો</string>
 
     <!-- A message in a banner shown at the top of the screen indicating that the user must upgrade their device to use signal. -->
-    <string name="DeprecatedSdkBanner_body">Polly હવે આ ડિવાઇસ પર કામ કરતું નથી. Mollyનો ફરીથી ઉપયોગ કરવા માટે, તમારા ડિવાઇસને Android ના નવા વર્ઝન પર અપડેટ કરો અથવા નવા ડિવાઇસ પર સ્વિચ કરો.</string>
+    <string name="DeprecatedSdkBanner_body">Polly હવે આ ડિવાઇસ પર કામ કરતું નથી. Pollyનો ફરીથી ઉપયોગ કરવા માટે, તમારા ડિવાઇસને Android ના નવા વર્ઝન પર અપડેટ કરો અથવા નવા ડિવાઇસ પર સ્વિચ કરો.</string>
 
     <!-- Title of notification telling users to update Signal -->
-    <string name="DeprecatedNotificationJob_update_signal">Mollyને અપડેટ કરો</string>
+    <string name="DeprecatedNotificationJob_update_signal">Pollyને અપડેટ કરો</string>
     <!-- Message body of notification telling users that this current version of Signal has expired. If pressed, we will direct them to the website APK or PlayStore page -->
-    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Mollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. મેસેજ મોકલવા અને મેળવવા માટે અપડેટ કરો પર ટેપ કરો.</string>
+    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Pollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. મેસેજ મોકલવા અને મેળવવા માટે અપડેટ કરો પર ટેપ કરો.</string>
 
     <!-- PendingGroupJoinRequestsReminder -->
     <plurals name="PendingGroupJoinRequestsReminder_d_pending_member_requests">
@@ -1255,7 +1255,7 @@
     <!-- Message for dialog asking user to submit logs for debugging a crash -->
     <string name="PromptLogsSlowNotificationsDialog__message">ડીબગ લૉગ અમને સમસ્યાનું નિદાન કરવામાં અને તેને ઠીક કરવામાં મદદ કરે છે અને તેમાં ઓળખ થઈ શકે તેવી માહિતી શામેલ હોતી નથી.</string>
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
-    <string name="PromptLogsSlowNotificationsDialog__title_crash">Mollyને એક સમસ્યા આવી. ડીબગ લૉગ સબમિટ કરવો છે?</string>
+    <string name="PromptLogsSlowNotificationsDialog__title_crash">Pollyને એક સમસ્યા આવી. ડીબગ લૉગ સબમિટ કરવો છે?</string>
     <!-- Title for dialog asking user to submit logs for a situation where they\'re not able to connect to the signal service -->
     <string name="PromptLogsSlowNotificationsDialog__title_connectivity_warning">તમે કદાચ મેસેજ મેળવી શકતા નથી. ડીબગ લૉગ સબમિટ કરવો છે?</string>
 
@@ -1938,7 +1938,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">તમે Mollyમાં હવે SMS મેસેજ મોકલી શકતા નથી. વાતચીત અહીં રાખવા માટે %1$s ને Polly પર આમંત્રિત કરો.</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">તમે Pollyમાં હવે SMS મેસેજ મોકલી શકતા નથી. વાતચીત અહીં રાખવા માટે %1$s ને Polly પર આમંત્રિત કરો.</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">પેમેન્ટ: %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -2234,15 +2234,15 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">તમારા કૅમેરા પર એક્સેસની મંજૂરી આપો</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">કૉલ શરૂ કરવા અથવા તેમાં જોડાવા માટે, તમારા કૅમેરા અને માઇક્રોફોનને Mollyને એક્સેસ કરવાની મંજૂરી આપો.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">કૉલ શરૂ કરવા અથવા તેમાં જોડાવા માટે, તમારા કૅમેરા અને માઇક્રોફોનને Pollyને એક્સેસ કરવાની મંજૂરી આપો.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">કૉલ શરૂ કરવા અથવા તેમાં જોડાવા માટે, Mollyને તમારા માઇક્રોફોન પર એક્સેસ આપો.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">કૉલ શરૂ કરવા અથવા તેમાં જોડાવા માટે, Pollyને તમારા માઇક્રોફોન પર એક્સેસ આપો.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
     <string name="WebRtcCallActivity__to_enable_video_allow_camera">તમારા વીડિયોને ચાલુ કરવા માટે, તમારા કૅમેરામાં Polly એક્સેસની મંજૂરી આપો.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">કૉલ શરૂ કરવા અથવા જોડાવા માટે Mollyને માઇક્રોફોનની પરવાનગીની જરૂર છે.</string>
+    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">કૉલ શરૂ કરવા અથવા જોડાવા માટે Pollyને માઇક્રોફોનની પરવાનગીની જરૂર છે.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
-    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">તમારા વીડિયોને ચાલુ કરવા માટે Mollyને કૅમેરાના એક્સેસની જરૂર છે</string>
+    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">તમારા વીડિયોને ચાલુ કરવા માટે Pollyને કૅમેરાના એક્સેસની જરૂર છે</string>
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="WebRtcCallActivity__to_start_call">કૉલ શરૂ કરવા અથવા તેમાં જોડાવા માટે:</string>
     <!-- Dialog description that will explain the steps needed to give camera permissions -->
@@ -2859,7 +2859,7 @@
 
     <!-- ApkUpdateNotifications -->
     <string name="ApkUpdateNotifications_prompt_install_title">Polly અપડેટ</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">Mollyનું નવું વર્ઝન ઉપલબ્ધ છે. અપડેટ કરવા માટે ટૅપ કરો.</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">Pollyનું નવું વર્ઝન ઉપલબ્ધ છે. અપડેટ કરવા માટે ટૅપ કરો.</string>
     <string name="ApkUpdateNotifications_failed_general_title">Polly અપડેટ થવામાં નિષ્ફળ રહ્યું</string>
     <string name="ApkUpdateNotifications_failed_general_body">અમે પછીથી ફરી પ્રયાસ કરીશું.</string>
     <string name="ApkUpdateNotifications_auto_update_success_title">Polly સફળતાપૂર્વક અપડેટ થઈ ગયું</string>
@@ -3174,16 +3174,16 @@
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">ડિવાઇસને ફરીથી રજિસ્ટર કરાવો</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
-    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">આ ડિવાઇસ હવે લિંક થયેલ નથી. મેસેજિંગ ચાલુ રાખવા Mollyને તમારા ફોન સાથે ફરીથી લિંક કરો.</string>
+    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">આ ડિવાઇસ હવે લિંક થયેલ નથી. મેસેજિંગ ચાલુ રાખવા Pollyને તમારા ફોન સાથે ફરીથી લિંક કરો.</string>
     <!-- Action in reminder banner that will take the user to re-link this device -->
     <string name="UnauthorizedReminder_relink_action">ડિવાઇસને ફરીથી લિંક કરો</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">તમે આ ડિવાઇસ પર Mollyમાંથી લૉગ આઉટ થઈ ગયા છો.</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">તમે આ ડિવાઇસ પર Pollyમાંથી લૉગ આઉટ થઈ ગયા છો.</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
-    <string name="EnclaveFailureReminder_update_signal">ચુકવણીઓનો ઉપયોગ કરતાં રહેવા માટે Mollyને અપડેટ કરો. તમારું બેલેન્સ અપ-ટૂ-ડેટ ન પણ હોઈ શકે.</string>
+    <string name="EnclaveFailureReminder_update_signal">ચુકવણીઓનો ઉપયોગ કરતાં રહેવા માટે Pollyને અપડેટ કરો. તમારું બેલેન્સ અપ-ટૂ-ડેટ ન પણ હોઈ શકે.</string>
     <!-- Banner button to update now -->
 
     <string name="WebRtcCallActivity__answered_on_a_linked_device">લિંક્ડ ડિવાઇસ પર જવાબ આપ્યો.</string>
@@ -3739,7 +3739,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">પ્રસ્તુત છે ચુકવણીઓ</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">MobileCoin મોકલવા અને પ્રાપ્ત કરવા માટે Mollyનો ઉપયોગ કરો, જે એક નવી ગોપનીયતા કેન્દ્રિત ડિજિટલ ચલણ છે. શરૂ કરવા માટે સક્રિય કરો.</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">MobileCoin મોકલવા અને પ્રાપ્ત કરવા માટે Pollyનો ઉપયોગ કરો, જે એક નવી ગોપનીયતા કેન્દ્રિત ડિજિટલ ચલણ છે. શરૂ કરવા માટે સક્રિય કરો.</string>
     <string name="PaymentsHomeFragment__activate_payments">પેમેન્ટ સક્રિય કરો</string>
     <string name="PaymentsHomeFragment__activating_payments">પેમેન્ટ સક્રિય કરી રહ્યું છે…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">પેમેન્ટ એકાઉન્ટને રિસ્ટોર કરો</string>
@@ -3774,7 +3774,7 @@
     <string name="PaymentsHomeFragment__details">વિગતો</string>
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__learn_more__activate_payments" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_activate</string> -->
     <!-- Displayed as a description in a dialog when the user tries to activate payments -->
-    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">તમે હવે MobileCoin મોકલવા અને મેળવવા માટે Mollyનો ઉપયોગ કરી શકો છો. તમામ ચુકવણીઓ MobileCoins અને MobileCoin Walletની ઉપયોગની શરતોને આધીન છે. તમને થોડી સમસ્યાઓ આવી શકે છે અને તમે ગુમાવી શકો તેવી ચુકવણીઓ કે બેલેન્સ પાછું ન પણ આવી શકે. </string>
+    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">તમે હવે MobileCoin મોકલવા અને મેળવવા માટે Pollyનો ઉપયોગ કરી શકો છો. તમામ ચુકવણીઓ MobileCoins અને MobileCoin Walletની ઉપયોગની શરતોને આધીન છે. તમને થોડી સમસ્યાઓ આવી શકે છે અને તમે ગુમાવી શકો તેવી ચુકવણીઓ કે બેલેન્સ પાછું ન પણ આવી શકે. </string>
     <string name="PaymentsHomeFragment__activate">સક્રિય કરો</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">MobileCoin ના નિયમો જુઓ</string>
     <string name="PaymentsHomeFragment__payments_not_available">Polly માં પેમેન્ટ હવે ઉપલબ્ધ નથી. તમે હજી પણ એક્સચેન્જમાં ફંડ સ્થાનાંતરિત કરી શકો છો પરંતુ તમે હવે પેમેન્ટ મોકલી શકતા નથી અને મેળવી શકતા નથી અથવા ફંડ ઉમેરી શકતા નથી.</string>
@@ -4293,9 +4293,9 @@
     <!-- Title text shown when Signal is locked and needs to be unlocked -->
     <string name="prompt_passphrase_activity__unlock_signal">Polly અનલૉક કરો</string>
     <!-- Description text explaining how to unlock Signal -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Mollyને અનલૉક કરવા માટે તમારા Android ડિવાઇસ લૉક સેટિંગ્સ વાપરો.</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Pollyને અનલૉક કરવા માટે તમારા Android ડિવાઇસ લૉક સેટિંગ્સ વાપરો.</string>
     <!-- Text shown in a dialog that further explains how to unlock Signal by using the same unlocking methods that are used to unlock their own device -->
-    <string name="prompt_passphrase_activity__screen_lock_is_on">સ્ક્રીન લૉક ચાલુ છે અને Polly તમારા ડિવાઇસ લૉક સેટિંગ્સ સાથે સલામત રીતે સુરક્ષિત છે. Mollyને એ જ રીતે અનલૉક કરો જેમ તમે સામાન્ય રીતે તમારા ફોનને અનલૉક કરો છો, આ ફેસ અનલૉક, ફિંગરપ્રિન્ટ અનલૉક, પિન, પાસવર્ડ અથવા પેટર્ન સાથે હોઈ શકે છે.</string>
+    <string name="prompt_passphrase_activity__screen_lock_is_on">સ્ક્રીન લૉક ચાલુ છે અને Polly તમારા ડિવાઇસ લૉક સેટિંગ્સ સાથે સલામત રીતે સુરક્ષિત છે. Pollyને એ જ રીતે અનલૉક કરો જેમ તમે સામાન્ય રીતે તમારા ફોનને અનલૉક કરો છો, આ ફેસ અનલૉક, ફિંગરપ્રિન્ટ અનલૉક, પિન, પાસવર્ડ અથવા પેટર્ન સાથે હોઈ શકે છે.</string>
     <!-- Button in a dialog that will contact Signal support if pressed -->
     <string name="prompt_passphrase_activity__contact_support">સપોર્ટનો સંપર્ક કરો</string>
     <!-- Button text to try again after unlocking has previously failed -->
@@ -5384,7 +5384,7 @@
     <!-- Title of dialog telling user they need to update signal as it expired -->
     <string name="UpdateSignalExpiredDialog__title">સિગ્નલ ને અપડેટ કરો</string>
     <!-- Message of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__message">Mollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. Mollyનો ઉપયોગ ચાલુ રાખવા માટે હમણાં જ અપડેટ કરો.</string>
+    <string name="UpdateSignalExpiredDialog__message">Pollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. Pollyનો ઉપયોગ ચાલુ રાખવા માટે હમણાં જ અપડેટ કરો.</string>
     <!-- Button text of expiration dialog, will take user to update the app -->
     <string name="UpdateSignalExpiredDialog__update_action">અપડેટ</string>
     <!-- Button text of expiration dialog to cancel the dialog.  -->
@@ -5393,7 +5393,7 @@
     <!-- Title of dialog telling user they need to re-register signal -->
     <string name="ReregisterSignalDialog__title">ડિવાઇસ રજીસ્ટર થયેલું નથી</string>
     <!-- Message of dialog telling user they need to re-register signal as it is no longer registered -->
-    <string name="ReregisterSignalDialog__message">આ ડિવાઇસ રજીસ્ટર થયેલું નથી. આ ડિવાઇસ પર Mollyનો ઉપયોગ ચાલુ રાખવા માટે ફરીથી રજીસ્ટર કરો.</string>
+    <string name="ReregisterSignalDialog__message">આ ડિવાઇસ રજીસ્ટર થયેલું નથી. આ ડિવાઇસ પર Pollyનો ઉપયોગ ચાલુ રાખવા માટે ફરીથી રજીસ્ટર કરો.</string>
     <!-- Button text of re-registration dialog to re-register the device.  -->
     <string name="ReregisterSignalDialog__reregister_action">ફરીથી રજીસ્ટર</string>
     <!-- Button text of re-registration dialog to cancel the dialog.  -->
@@ -5694,7 +5694,7 @@
     <!-- Donation receipts share PNG -->
     <string name="DonationReceiptDetailsFragment__share_receipt">રસીદ શેર કરો</string>
     <!-- Donation receipts list end note -->
-    <string name="DonationReceiptListFragment__if_you_have">જો તમે Mollyને ફરીથી ઇન્સ્ટોલ કર્યું હોય, તો અગાઉના દાનની રસીદો ઉપલબ્ધ નહીં રહે.</string>
+    <string name="DonationReceiptListFragment__if_you_have">જો તમે Pollyને ફરીથી ઇન્સ્ટોલ કર્યું હોય, તો અગાઉના દાનની રસીદો ઉપલબ્ધ નહીં રહે.</string>
     <!-- Donation receipts document title -->
     <string name="DonationReceiptDetailsFragment__donation_receipt">દાનની રસીદ</string>
     <!-- Donation receipts amount title -->
@@ -6852,7 +6852,7 @@
     <!-- Title of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
     <string name="TurnOnSignalBackups__title">Signal સુરક્ષિત બેકઅપ ચાલુ કરો</string>
     <!-- Body of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
-    <string name="TurnOnSignalBackups__body">જ્યારે તમે નવો ફોન મેળવો અથવા Mollyને ફરીથી ઇન્સ્ટોલ કરો ત્યારે ક્યારેય કોઈ મેસેજ ગુમાવશો નહીં.</string>
+    <string name="TurnOnSignalBackups__body">જ્યારે તમે નવો ફોન મેળવો અથવા Pollyને ફરીથી ઇન્સ્ટોલ કરો ત્યારે ક્યારેય કોઈ મેસેજ ગુમાવશો નહીં.</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will take the user to the flow to enable backups -->
     <string name="TurnOnSignalBackups__turn_on">ચાલુ કરો</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will simply dismiss the megaphone -->
@@ -6913,7 +6913,7 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">તમે એકદમ તૈયાર છો. હવે તમારું બેકઅપ શરૂ કરો.</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">આમાં થોડો સમય લાગી શકે છે. બેકઅપ લેતી વખતે તમે Mollyનો સામાન્યની જેમ જ ઉપયોગ કરી શકો છો.</string>
+    <string name="BackupSetupCompleteBottomSheet__body">આમાં થોડો સમય લાગી શકે છે. બેકઅપ લેતી વખતે તમે Pollyનો સામાન્યની જેમ જ ઉપયોગ કરી શકો છો.</string>
     <!-- Label for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_storage">Polly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો</string>
     <!-- Subtitle for the optimize storage toggle -->
@@ -6931,7 +6931,7 @@
     <string name="InactivePrimary__got_it">સમજાઈ ગયું</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"બેકઅપ રિસ્ટોર કરવા માટે, Mollyની નવી કૉપિ ઇન્સ્ટોલ કરો. ઍપ ખોલો અને \"બેકઅપ રિસ્ટોર કરો\" પર ટેપ કરો, પછી બેકઅપ ફાઇલ શોધો."</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"બેકઅપ રિસ્ટોર કરવા માટે, Pollyની નવી કૉપિ ઇન્સ્ટોલ કરો. ઍપ ખોલો અને \"બેકઅપ રિસ્ટોર કરો\" પર ટેપ કરો, પછી બેકઅપ ફાઇલ શોધો."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Signal storage" is enabled, warning that optimized media won\'t be included -->
     <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">તમારું \"Polly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો\" ચાલુ છે. જો તમે તમારા ડિવાઇસ પરના બેકઅપમાં બધા મીડિયા શામેલ કરવા માંગતા હોવ, તો સેટિંગ બંધ કરો.</string>
     <!-- Dialog action that takes the user to the "Optimize Signal storage" setting -->
@@ -7160,7 +7160,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">તમારું બેકઅપ સબ્સ્ક્રિપ્શન રિડીમ કરી શકાયું નથી</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">એક એરર આવી અને તમારું બેકઅપ પૂર્ણ કરી શકાયું નથી. ખાતરી કરો કે તમે Mollyનું લેટેસ્ટ વર્ઝન વાપરો છો અને ફરી પ્રયાસ કરો. જો સમસ્યા ચાલુ રહે તો સપોર્ટનો સંપર્ક કરો.</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">એક એરર આવી અને તમારું બેકઅપ પૂર્ણ કરી શકાયું નથી. ખાતરી કરો કે તમે Pollyનું લેટેસ્ટ વર્ઝન વાપરો છો અને ફરી પ્રયાસ કરો. જો સમસ્યા ચાલુ રહે તો સપોર્ટનો સંપર્ક કરો.</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">એક એરર આવી અને તમારું બેકઅપ પૂર્ણ કરી શકાયું નથી. જો સમસ્યા ચાલુ રહે તો સપોર્ટનો સંપર્ક કરો.</string>
     <!-- Dialog action button that will allow you to check for any Signal version updates -->
@@ -7242,7 +7242,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">તમારું છેલ્લું બેકઅપ પૂર્ણ કરી શકાયું નથી. ખાતરી કરો કે તમારો ફોન વાઇ-ફાઇથી કનેક્ટ થયેલો છે અને \"હમણાં બેકઅપ લો\" પર ટેપ કરો.</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Signal -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">તમારું છેલ્લું બેકઅપ પૂર્ણ કરી શકાયું નથી. ખાતરી કરો કે તમે Mollyનું લેટેસ્ટ વર્ઝન વાપરો છો અને ફરી પ્રયાસ કરો.</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">તમારું છેલ્લું બેકઅપ પૂર્ણ કરી શકાયું નથી. ખાતરી કરો કે તમે Pollyનું લેટેસ્ટ વર્ઝન વાપરો છો અને ફરી પ્રયાસ કરો.</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">તમારા મેસેજની સંખ્યા સ્ટોરેજ મર્યાદા કરતાં વધી ગઈ છે. કેટલાક મેસેજ ડિલીટ કરો અને ફરી પ્રયાસ કરો.</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7450,7 +7450,7 @@
     <!-- Displays the date the subscription expired. Placeholder is the date. -->
     <string name="RemoteBackupsSettingsFragment__expired_on_s">%1$sના રોજ સમાપ્ત થયું</string>
     <!-- Displayed at the top of the screen when no backup is currently enabled -->
-    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">તમારી મેસેજ હિસ્ટ્રીનું બેકઅપ લો જેથી જ્યારે તમે નવો ફોન લો અથવા Mollyને ફરીથી ઇન્સ્ટોલ કરો ત્યારે તમે ક્યારેય ડેટા ગુમાવશો નહીં.</string>
+    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">તમારી મેસેજ હિસ્ટ્રીનું બેકઅપ લો જેથી જ્યારે તમે નવો ફોન લો અથવા Pollyને ફરીથી ઇન્સ્ટોલ કરો ત્યારે તમે ક્યારેય ડેટા ગુમાવશો નહીં.</string>
     <!-- Section header for other ways to back up -->
     <string name="RemoteBackupsSettingsFragment__other_ways_to_backup">બેકઅપ લેવાની અન્ય રીતો</string>
     <!-- Row title for performing on-device backup -->
@@ -7682,7 +7682,7 @@
     <!-- Screen body shown when upgrading on-device backups to a new recovery key (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__local_backup_upgrade_description_bold">આ કી તમારા ઓન-ડિવાઇસ બેકઅપ માટેની કીને બદલશે.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 1). -->
-    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">તમારી રિકવરી કી એ 64-અક્ષરનો કોડ છે જે તમને Mollyને ફરીથી ઇન્સ્ટોલ કરવા પર તમારા બેકઅપને રિસ્ટોર કરવા દે છે.</string>
+    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">તમારી રિકવરી કી એ 64-અક્ષરનો કોડ છે જે તમને Pollyને ફરીથી ઇન્સ્ટોલ કરવા પર તમારા બેકઅપને રિસ્ટોર કરવા દે છે.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description_bold">આ તમારી ઓન-ડિવાઇસ રિકવરી કી જેવી જ છે.</string>
     <!-- Screen body shown when enabling on-device backups while Signal Secure Backups are already enabled (part 2, bolded). -->
@@ -7720,7 +7720,7 @@
     <!-- Dialog message shown when there is an error saving the recovery key because no compatible password manager was detected. -->
     <string name="MessageBackupsKeyRecordScreen__missing_password_manager_message">તમારી પાસે કોઈ પાસવર્ડ મેનેજર સેટ કરેલ નથી અથવા તમે જે પાસવર્ડ મેનેજરનો ઉપયોગ કરી રહ્યા છો તે સપોર્ટેડ નથી.</string>
     <!-- Dialog message shown when there is an error saving the recovery key because the user previously chose not to save Signal passwords to their password manager. -->
-    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">તમે પહેલાં Polly માટેના પાસવર્ડને Google પાસવર્ડ મેનેજર પર સેવ ન કરવાનું પસંદ કર્યું હતું. તમારા Google પાસવર્ડ મેનેજર સેટિંગ્સમાં, \"નકારેલી સાઇટ અને ઍપ\"માંથી Mollyને દૂર કરો અને ફરી પ્રયાસ કરો.</string>
+    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">તમે પહેલાં Polly માટેના પાસવર્ડને Google પાસવર્ડ મેનેજર પર સેવ ન કરવાનું પસંદ કર્યું હતું. તમારા Google પાસવર્ડ મેનેજર સેટિંગ્સમાં, \"નકારેલી સાઇટ અને ઍપ\"માંથી Pollyને દૂર કરો અને ફરી પ્રયાસ કરો.</string>
     <!-- Label for a button that navigates to the device settings -->
     <string name="MessageBackupsKeyRecordScreen__go_to_settings">સેટિંગ્સ પર જાઓ</string>
     <!-- Action button label -->
@@ -7975,7 +7975,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">બેકઅપ સ્ટોરેજ ભરાઈ ગયું છે</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">તમે તમારી બેકઅપ સ્ટોરેજ મર્યાદા સુધી પહોંચી ગયા છો. ચેટ અને મીડિયાનો બેકઅપ લેવાનું ચાલુ રાખવા માટે Mollyમાં જગ્યા ખાલી કરો.</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">તમે તમારી બેકઅપ સ્ટોરેજ મર્યાદા સુધી પહોંચી ગયા છો. ચેટ અને મીડિયાનો બેકઅપ લેવાનું ચાલુ રાખવા માટે Pollyમાં જગ્યા ખાલી કરો.</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">બેકઅપ નિષ્ફળ થયું</string>
     <!-- Notification body for when initial backup failed -->

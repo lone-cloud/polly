@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">Athchláraigh cuntas</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">Nuashonraigh Molly</string>
+    <string name="preferences_account_update_signal">Nuashonraigh Polly</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">Scrios na sonraí go léir</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">Tuairisc á giniúint…</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Ní ghintear do thuairisc ach ag am na heaspórtála agus ní dhéanann Molly í a stóráil ar do ghléas.</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Ní ghintear do thuairisc ach ag am na heaspórtála agus ní dhéanann Polly í a stóráil ar do ghléas.</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -538,7 +538,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">Úsáid glas scáileáin</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">Beidh socruithe glasála ar do ghléas Android de dhíth le Molly a dhíghlasáil nuair a imíonn tú as aipeanna nó nuair a aistríonn tú eatarthu. Agus é glasáilte, ní thaispeánfar ábhar na dteachtaireachtaí ar réamhamhairc ar fhógraí.</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">Beidh socruithe glasála ar do ghléas Android de dhíth le Polly a dhíghlasáil nuair a imíonn tú as aipeanna nó nuair a aistríonn tú eatarthu. Agus é glasáilte, ní thaispeánfar ábhar na dteachtaireachtaí ar réamhamhairc ar fhógraí.</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">Tosaigh glas scáileáin</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -550,9 +550,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">Am saincheaptha</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Úsáid glas scáileáin Molly</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Úsáid glas scáileáin Polly</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Cas as glas scáileáin Molly</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Cas as glas scáileáin Polly</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">Cabhair</string>
@@ -565,7 +565,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">Ceadúnais</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">Téarmaí Úsáide ⁊ Polasaí Príobháideachais</string>
-    <string name="HelpFragment__copyright_signal_messenger">Cóipcheart Molly Messenger</string>
+    <string name="HelpFragment__copyright_signal_messenger">Cóipcheart Polly Messenger</string>
     <string name="HelpFragment__licenced_under_the_agplv3">Ceadúnaithe faoi GNU AGPLv3</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Eagraíocht neamhbhrabúis is ea é Signal</string>
@@ -574,7 +574,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">Tá deilbhíní agus ainmneacha aipe infheicthe ar an scáileán baile agus tarraiceán aipeanna.</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">Taispeánfar deilbhín agus ainm réamhshocraithe Molly i gcónaí i bhFógraí.</string>
+    <string name="preferences__app_icon_notification_warning">Taispeánfar deilbhín agus ainm réamhshocraithe Polly i gcónaí i bhFógraí.</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">Grafach a léiríonn an áit a mbeidh deilbhín ionaid na haipe le feiceáil.</string>
 
@@ -594,9 +594,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">Athraigh deilbhín agus ainm na haipe go \"%1$s\"</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">Beidh ar Molly dúnadh chun deilbhín agus ainm na haipe a athrú. Taispeánfar deilbhín agus ainm réamhshocraithe Molly i gcónaí i bhFógraí.</string>
+    <string name="preferences__app_icon_dialog_description">Beidh ar Polly dúnadh chun deilbhín agus ainm na haipe a athrú. Taispeánfar deilbhín agus ainm réamhshocraithe Polly i gcónaí i bhFógraí.</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">Roghnaigh deilbhín agus ainm aipe, rud a bheidh infheicthe ar scáileán baile agus tarraiceán aipeanna do ghléis. Taispeánfar deilbhín agus ainm réamhshocraithe Molly i gcónaí i bhFógraí. Tuilleadh faisnéise</string>
+    <string name="preferences__app_icon_warning_learn_more">Roghnaigh deilbhín agus ainm aipe, rud a bheidh infheicthe ar scáileán baile agus tarraiceán aipeanna do ghléis. Taispeánfar deilbhín agus ainm réamhshocraithe Polly i gcónaí i bhFógraí. Tuilleadh faisnéise</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">Tuilleadh faisnéise</string>
 
@@ -626,7 +626,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">Níl pasfhrása socraithe agat fós!</string>
     <string name="ApplicationPreferencesActivity_disable">Díchumasaigh</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">Díchumasaigh an pasfhrása?</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Bainfidh sé seo an glas de Molly agus d\'fhógraí teachtaireachta go deo.</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Bainfidh sé seo an glas de Polly agus d\'fhógraí teachtaireachta go deo.</string>
     <string name="PrivacySettingsFragment__app_security">Slándáil Aipe</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">Cuir bac ar seatanna scáileáin sa liosta le déanaí agus laistigh den aip</string>
@@ -675,7 +675,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">Ní ráthaíocht é an socrú seo, agus seans go ndéanfaidh do mhéarchlár neamhaird air.</string>
     <string name="preferences__typing_indicators">Táscairí clóscríofa</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">Roghnaigh na daoine atá in ann d\'uimhir ghutháin a fheiceáil agus teagmháil a dhéanamh leat ar Molly léi.</string>
+    <string name="preferences_app_protection__choose_who_can_see">Roghnaigh na daoine atá in ann d\'uimhir ghutháin a fheiceáil agus teagmháil a dhéanamh leat ar Polly léi.</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">Íocaíochtaí</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -691,7 +691,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">Ná bac leis anois</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">Tuilleadh faisnéise</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -745,7 +745,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">Níorbh fhéidir do shíntiús cúltacaí a fhuascailt</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">Tabhair airgead do Molly</string>
+    <string name="AppSettingsScreen__donate_to_signal">Tabhair airgead do Polly</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">Sainroghanna Inmheánacha</string>
     <!-- App settings row that opens linked devices -->
@@ -939,9 +939,9 @@
     <!-- Explanation below the name, about and badges rows on the profile screen, saying who can see your profile -->
     <string name="CreateProfileActivity_signal_profiles_are_end_to_end_encrypted">Beidh do phróifíl agus athruithe ar do phróifíl infheicthe ag daoine a fhaigheann teachtaireachtaí uait, ag do theagmhálaithe agus ag do ghrúpaí.</string>
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_title">Nuashonraigh Molly</string>
+    <string name="EditProfileFragment_deprecated_dialog_title">Nuashonraigh Polly</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">Tá an leagan Molly seo imithe as feidhm. Nuashonraigh anois le leanúint le húsáid Molly.</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">Tá an leagan Polly seo imithe as feidhm. Nuashonraigh anois le leanúint le húsáid Polly.</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">Nuashonraigh</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1081,19 +1081,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">Níorbh fhéidir an t-úsáideoir seo a aimsiú.</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Ceadaigh do Molly rochtain a fháil ar an gceamara chun cód QR a scanadh.</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Ceadaigh do Polly rochtain a fháil ar an gceamara chun cód QR a scanadh.</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">Ceadaigh rochtain</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">Teastaíonn rochtain ar an gceamara ó Molly chun cóid QR a scanadh</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">Teastaíonn rochtain ar an gceamara ó Polly chun cóid QR a scanadh</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">Stóras</string>
     <string name="preferences_storage__storage_usage">Úsáid stórais</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Stóras Molly</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Stóras Polly</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Optamaigh stóras Molly</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Optamaigh stóras Polly</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">Bainfear meáin nár úsáideadh, ach is féidir iad a íoslódáil ó do chúltaca am ar bith.</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1119,7 +1119,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">Bainfear meáin de do chúltaca ar an ngléas</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Bainfear seanmheáin de do ghléas ach \"Optamaigh stóras Molly\" a chasadh air. Beidh tú in ann iad a íoslódáil arís am ar bith. Bainfear seanmheáin de do chúltaca ar an ngléas freisin leis.</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Bainfear seanmheáin de do ghléas ach \"Optamaigh stóras Polly\" a chasadh air. Beidh tú in ann iad a íoslódáil arís am ar bith. Bainfear seanmheáin de do chúltaca ar an ngléas freisin leis.</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">Cas air</string>
 
@@ -1149,7 +1149,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">Theip air an roghnóir a oscailt.</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">Chun fógraí a chumasú, teastaíonn cead ó Molly lena dtaispeáint.</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">Chun fógraí a chumasú, teastaíonn cead ó Polly lena dtaispeáint.</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">Cas orthu</string>
     <string name="NotificationsSettingsFragment__calls">Glaonna</string>
@@ -1248,7 +1248,7 @@
     <string name="preferences_communication__category_censorship_circumvention">Sárú na cinsireachta</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">Sárú na cinsireachta</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Leis an rogha seo, déanfaidh Molly iarracht an chinsireacht a shárú. Ná cumasaigh an ghné seo ach amháin más i dtír a dhéanann cinsireacht ar Molly thú.</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Leis an rogha seo, déanfaidh Polly iarracht an chinsireacht a shárú. Ná cumasaigh an ghné seo ach amháin más i dtír a dhéanann cinsireacht ar Polly thú.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">Cuireadh sárú na cinsireachta i bhfeidhm bunaithe ar uimhir ghutháin do chuntais.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1265,7 +1265,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">Uathfhíorú eochrach</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">Agus é cumasaithe, déanfaidh Molly iarracht criptiú comhráite 1:1 a fhíorú go huathoibríoch.</string>
+    <string name="preferences_automatic_key_verification_body">Agus é cumasaithe, déanfaidh Polly iarracht criptiú comhráite 1:1 a fhíorú go huathoibríoch.</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

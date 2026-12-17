@@ -13,7 +13,7 @@
     <!-- Displayed as a title at the top of the screen -->
     <string name="GrantPermissionsFragment__allow_permissions">Đồng ý Cho phép</string>
     <!-- Displayed as a subtitle at the top of the screen -->
-    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Để giúp bạn nhắn tin cho người bạn biết, Molly sẽ yêu cầu có các quyền này. </string>
+    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Để giúp bạn nhắn tin cho người bạn biết, Polly sẽ yêu cầu có các quyền này. </string>
     <!-- Displayed as a text-only action button at the bottom start of the screen -->
     <string name="GrantPermissionsFragment__not_now">Để sau</string>
     <!-- Displayed as an action button at the bottom end of the screen -->
@@ -137,7 +137,7 @@
     <!-- Clickable substring linking to contacting support within VerificationCodeScreen__support_bottom_sheet_body_call_to_action -->
     <string name="VerificationCodeScreen__support_bottom_sheet_cta_contact_support_substring">Liên hệ Hỗ trợ</string>
     <!-- Email subject used when contacting support from the verification code screen -->
-    <string name="VerificationCodeScreen__contact_support_email_subject">Đăng ký Molly - Mã Xác minh cho Android</string>
+    <string name="VerificationCodeScreen__contact_support_email_subject">Đăng ký Polly - Mã Xác minh cho Android</string>
     <!-- Text placed in the body of the support email composed from the verification code screen. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="VerificationCodeScreen__contact_support_email_filter" translatable="false">Signal Registration - Verification Code for Android</string> -->
     <!-- URL opened for troubleshooting steps from the verification code screen -->
@@ -151,7 +151,7 @@
     <!-- Row title for restore/transfer without using a previous device -->
     <string name="WelcomeFragment_restore_action_i_dont_have_my_old_phone">Tôi không có điện thoại cũ</string>
     <!-- Row subtitle for restore/transfer without using a previous device -->
-    <string name="WelcomeFragment_restore_action_reinstalling">Hoặc bạn đang cài lại Molly trên cùng thiết bị</string>
+    <string name="WelcomeFragment_restore_action_reinstalling">Hoặc bạn đang cài lại Polly trên cùng thiết bị</string>
 
     <!-- ArchiveRestoreSelectionScreen -->
     <!-- Title text for the archive restore selection screen -->
@@ -320,9 +320,9 @@
     <!-- Title for the invalid backup version dialog -->
     <string name="RemoteRestoreScreen__couldnt_restore_this_backup">Không thể khôi phục bản sao lưu này</string>
     <!-- Body for the invalid backup version dialog -->
-    <string name="RemoteRestoreScreen__update_latest">Phiên bản Molly này không thể khôi phục bản sao lưu của bạn. Cập nhật phiên bản mới nhất và thử lại.</string>
+    <string name="RemoteRestoreScreen__update_latest">Phiên bản Polly này không thể khôi phục bản sao lưu của bạn. Cập nhật phiên bản mới nhất và thử lại.</string>
     <!-- Button to update Signal -->
-    <string name="RemoteRestoreScreen__update_signal">Cập nhật Molly</string>
+    <string name="RemoteRestoreScreen__update_signal">Cập nhật Polly</string>
     <!-- Button to dismiss update dialog -->
     <string name="RemoteRestoreScreen__not_now">Để sau</string>
     <!-- Title for unrecoverable backup failure dialog -->
@@ -332,7 +332,7 @@
     <!-- Button to contact support -->
     <string name="RemoteRestoreScreen__contact_support">Liên hệ hỗ trợ</string>
     <!-- Subject line of the support email composed when the user contacts support about an unrecoverable backup. -->
-    <string name="RemoteRestoreScreen__contact_support_email_subject">Lỗi không thể khôi phục bản sao lưu của Molly Android</string>
+    <string name="RemoteRestoreScreen__contact_support_email_subject">Lỗi không thể khôi phục bản sao lưu của Polly Android</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about an unrecoverable backup. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="RemoteRestoreScreen__contact_support_email_filter" translatable="false">Android SignalBackups Import Permanent Failure</string> -->
     <!-- Shown while downloading the backup from the server -->
@@ -354,7 +354,7 @@
     <string name="AccountLockedScreen__your_account">Tài khoản của bạn đã bị khóa để đảm bảo sự riêng tư và bảo mật. Sau %1$d ngày không sử dụng bạn có thể đăng ký lại số điện thoại mà không cần mã PIN nhưng toàn bộ dữ liệu sẽ bị xóa.</string>
 
     <!-- Step 1 to quick restore -->
-    <string name="QuickRestoreQRScreen__step_1">Mở Molly trên thiết bị cũ của bạn</string>
+    <string name="QuickRestoreQRScreen__step_1">Mở Polly trên thiết bị cũ của bạn</string>
     <!-- Step 2 to quick restore -->
     <string name="QuickRestoreQRScreen__step_2">Nhấn biểu tượng camera </string>
     <!-- Step 3 to quick restore -->
@@ -427,7 +427,7 @@
     <!-- PIN entry screen title when restoring an account. -->
     <string name="PinEntryScreen__enter_your_pin">Nhập mã PIN của bạn</string>
     <!-- Describes the PIN that needs to be entered. -->
-    <string name="PinEntryScreen__enter_the_pin_you_created">Nhập mã PIN bạn tạo ở thời điểm bắt đầu cài Molly</string>
+    <string name="PinEntryScreen__enter_the_pin_you_created">Nhập mã PIN bạn tạo ở thời điểm bắt đầu cài Polly</string>
     <!-- Error shown when the user enters the code used to verify their phone number instead of their PIN, and it was not their actual PIN. -->
     <string name="PinEntryScreen__reentered_verification_code">Bạn đã nhập lại mã đã được sử dụng để xác minh số điện thoại của mình. Vui lòng nhập mã PIN của Signal riêng biệt bạn đã chọn trước đó cho tài khoản của mình.</string>
     <!-- Error shown when an incorrect PIN is entered. %1$d is the number of attempts remaining. -->
@@ -455,14 +455,14 @@
     <!-- Labels the button in the no-data-to-restore dialog that lets the user contact support. -->
     <string name="PinEntryScreen__contact_support">Liên hệ hỗ trợ</string>
     <!-- Subject line of the support email composed when the user contacts support about PIN entry. -->
-    <string name="PinEntryScreen__contact_support_email_subject">Đăng kí Molly - Cần giúp đỡ về PIN trên Android</string>
+    <string name="PinEntryScreen__contact_support_email_subject">Đăng kí Polly - Cần giúp đỡ về PIN trên Android</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about PIN entry. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="PinEntryScreen__contact_support_email_filter" translatable="false">Signal Registration - Need Help with PIN for Android</string> -->
 
     <!-- Title for the screen asking the user to grant the notification permission -->
     <string name="AllowNotificationsScreen__allow_notifications">Cho Phép Thông Báo</string>
     <!-- Description for the screen asking the user to grant the notification permission -->
-    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Molly muốn yêu cầu quyền thông báo. Điều này cho phép thiết bị của bạn hiển thị thông báo khi có tin nhắn mới.</string>
+    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Polly muốn yêu cầu quyền thông báo. Điều này cho phép thiết bị của bạn hiển thị thông báo khi có tin nhắn mới.</string>
     <!-- Button label that dismisses the notification permission request without granting it -->
     <string name="AllowNotificationsScreen__not_now">Để sau</string>
     <!-- Button label that proceeds with the notification permission request -->
@@ -498,9 +498,9 @@
     <!-- Title for the screen that shows a QR code the user scans with their existing primary device to link this device as a secondary -->
     <string name="LinkAccountScreen__scan_this_code_to_link_your_account">Quét mã này để liên kết tài khoản của bạn</string>
     <!-- Step in the link-account instructions: open Signal on the user\'s existing phone -->
-    <string name="LinkAccountScreen__open_signal_on_your_phone">Mở Molly trên điện thoại của bạn</string>
+    <string name="LinkAccountScreen__open_signal_on_your_phone">Mở Polly trên điện thoại của bạn</string>
     <!-- Step in the link-account instructions: tap profile picture to open Signal Settings -->
-    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Nhấn vào ảnh đại diện của bạn để mở Cài đặt Molly</string>
+    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Nhấn vào ảnh đại diện của bạn để mở Cài đặt Polly</string>
     <!-- Step in the link-account instructions: navigate to the Linked devices section and tap Link new device. The quoted strings should match the button/menu labels in the primary device\'s settings. -->
     <string name="LinkAccountScreen__tap_linked_devices_and_link_new_device">Nhấn vào \"Thiết bị đã liên kết\" và \"Liên kết thiết bị mới\"</string>
     <!-- Button label opening help content for users who can\'t complete the link-account steps -->
@@ -512,7 +512,7 @@
     <!-- Error label shown in place of the QR code if it could not be generated -->
     <string name="LinkAccountScreen__failed_to_generate_code">Tạo mã không thành công</string>
     <!-- Footer prompt asking the user if they have another device with Signal. Precedes a separate "Create account" link. -->
-    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Không có Molly trên thiết bị khác?</string>
+    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Không có Polly trên thiết bị khác?</string>
     <!-- Inline link in the link-account screen footer that takes the user to the new-account creation flow instead of linking -->
     <string name="LinkAccountScreen__create_account">Tạo tài khoản</string>
     <!-- Button to retry generating the QR code after it failed to load -->
@@ -534,7 +534,7 @@
 
     <!-- Device transfer: Instructions screen -->
     <string name="DeviceTransferInstructions__transfer_your_account">Chuyển tài khoản của bạn</string>
-    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Để chuyển tài khoản, hãy mở Molly trên thiết bị Android cũ của bạn và chọn Chuyển tài khoản.</string>
+    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Để chuyển tài khoản, hãy mở Polly trên thiết bị Android cũ của bạn và chọn Chuyển tài khoản.</string>
     <string name="DeviceTransferInstructions__continue">Tiếp tục</string>
 
     <!-- Device transfer: Setup screen -->
@@ -545,11 +545,11 @@
     <string name="DeviceTransferSetup__numbers_match">Có, số đã khớp</string>
     <string name="DeviceTransferSetup__numbers_do_not_match">Hai mã số không khớp nhau</string>
     <string name="DeviceTransferSetup__waiting_for_other_to_verify">Đang chờ thiết bị cũ của bạn xác minh…</string>
-    <string name="DeviceTransferSetup__location_permission_required">Molly cần quyền truy cập vị trí để kết nối và ngắt kết nối với thiết bị cũ của bạn.</string>
+    <string name="DeviceTransferSetup__location_permission_required">Polly cần quyền truy cập vị trí để kết nối và ngắt kết nối với thiết bị cũ của bạn.</string>
     <string name="DeviceTransferSetup__grant_location_permission">Cấp quyền</string>
-    <string name="DeviceTransferSetup__location_services_required">Molly cần dịch vụ Vị trí được bật để kết nối và ngắt kết nối với thiết bị cũ của bạn.</string>
+    <string name="DeviceTransferSetup__location_services_required">Polly cần dịch vụ Vị trí được bật để kết nối và ngắt kết nối với thiết bị cũ của bạn.</string>
     <string name="DeviceTransferSetup__turn_on_location_services">Bật dịch vụ Vị trí</string>
-    <string name="DeviceTransferSetup__wifi_required">Molly cần bật Wi-Fi để tìm và kết nối với thiết bị cũ của bạn.</string>
+    <string name="DeviceTransferSetup__wifi_required">Polly cần bật Wi-Fi để tìm và kết nối với thiết bị cũ của bạn.</string>
     <string name="DeviceTransferSetup__turn_on_wifi">Bật Wi-Fi</string>
     <string name="DeviceTransferSetup__wifi_direct_unavailable">Rất tiếc, có vẻ thiết bị của bạn không hỗ trợ Wi-Fi Direct.</string>
     <string name="DeviceTransferSetup__restore_a_backup">Khôi phục bản sao lưu</string>
@@ -566,7 +566,7 @@
     <string name="DeviceTransferProgress__transferring_data">Đang chuyển dữ liệu</string>
     <string name="DeviceTransferProgress__d_messages_so_far">Đã được %1$d tin nhắn</string>
     <string name="DeviceTransferProgress__unable_to_transfer">Không thể chuyển</string>
-    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Không thể chuyển từ các phiên bản mới hơn của Molly.</string>
+    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Không thể chuyển từ các phiên bản mới hơn của Polly.</string>
     <string name="DeviceTransferProgress__failure_foreign_key">Một số dữ liệu không thể được chuyển do hạn chế của cơ sở dữ liệu.</string>
     <string name="DeviceTransferProgress__transfer_failed">Chuyển không thành công. Vui lòng thử lại.</string>
     <string name="DeviceTransferProgress__try_again">Thử lại</string>

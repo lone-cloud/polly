@@ -160,8 +160,80 @@ jobs:
           # dormant Molly 8.19.2 base. Molly ships both fixes now, so use whatever
           # RingRTC version upstream pins and only fail if a security fix disappears.
 
-          # Re-apply Polly branding to string values (Molly→Polly in display text only)
-          find app/src/main/res -name "strings.xml" -o -name "strings2.xml" | xargs sed -i 's/\bMolly\b/Polly/g'
+          # Re-apply Polly branding to string values in every module (Molly→Polly in display
+          # text only), including inflected, localized, and transliterated forms, while
+          # preserving the external MollySocket server name and the Molly.im website domain.
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          PROTECTED = re.compile(r'name="[^"]*(?:mollysocket|molly_im_website)[^"]*"', re.I)
+          RESIDUAL = re.compile(
+              r'Molly(?!Socket)'
+              r'|مولي(?!\s*سوكيت)'
+              r'|(?<![\u0600-\u06FF])مولی(?![\u0600-\u06FF])'
+              r'|Мolly|Моллі|Молијину|Моли(?![\u0400-\u04FF])'
+              r'|מולי|몰리|\bMolli\b|மோலி(?!\s*சா|ச்)|मोली|ਮੋਲੀ|PollySocket'
+          )
+
+          def transform_line(line):
+              if PROTECTED.search(line):
+                  return line
+              line = re.sub(r'Molly(?!Socket)', 'Polly', line)
+              line = line.replace('مولي (Polly)', 'Polly')
+              line = line.replace('بمولي', 'بـPolly')
+              line = re.sub(r'مولي(?!\s*سوكيت)', 'Polly', line)
+              line = re.sub(r'(?<![\u0600-\u06FF])مولی(?![\u0600-\u06FF])', 'Polly', line)
+              line = line.replace('Мolly', 'Polly')
+              line = line.replace('Моллі', 'Polly')
+              line = line.replace('Молијину', 'Polly')
+              line = re.sub(r'Моли(?![\u0400-\u04FF])', 'Polly', line)
+              line = line.replace('למולי', 'ל־Polly').replace('במולי', 'ב־Polly')
+              line = line.replace('מולי', 'Polly')
+              line = line.replace('몰리', 'Polly')
+              line = re.sub(r'\bMolli\b', 'Polly', line)
+              line = re.sub(r'மோலி(?!\s*சா|ச்)', 'Polly', line)
+              line = line.replace('मोली', 'Polly')
+              line = line.replace('ਮੋਲੀ(Polly)', 'Polly')
+              return line
+
+          files = [
+              path for module in ('app', 'core', 'feature', 'lib')
+              for path in pathlib.Path(module).glob('**/res/values*/strings*.xml')
+              if 'build' not in path.parts
+          ]
+          if not files:
+              print('::error::No string resources found for Polly branding')
+              sys.exit(1)
+
+          for path in files:
+              text = path.read_text(encoding='utf-8')
+              updated = ''.join(transform_line(line) for line in text.splitlines(keepends=True))
+              if updated != text:
+                  path.write_text(updated, encoding='utf-8')
+
+          leftovers = []
+          for path in files:
+              for lineno, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+                  if PROTECTED.search(line):
+                      if 'PollySocket' in line:
+                          leftovers.append(f'{path}:{lineno}: {line.strip()}')
+                  elif RESIDUAL.search(line):
+                      leftovers.append(f'{path}:{lineno}: {line.strip()}')
+          if leftovers:
+              print('::error::Polly branding left Molly in string resources:')
+              print('\n'.join(leftovers[:50]))
+              sys.exit(1)
+          PY
+
+          # Hardcoded internal-settings summary text
+          internal_settings=app/src/main/java/org/thoughtcrime/securesms/components/settings/app/internal/InternalSettingsFragment.kt
+          if [ ! -f "$internal_settings" ]; then
+            echo "::error::Polly internal settings fragment not found at $internal_settings"
+            exit 1
+          fi
+          perl -pi -e 's/Make as Molly never received/Make as Polly never received/' "$internal_settings"
 
           # --- Verify every customization actually applied ---
           # These are regex patches against upstream source. If an anchor stops matching we
@@ -181,6 +253,11 @@ jobs:
           require "$notif_screen" 'method != NotificationDeliveryMethod.FCM'
           require "$main_toolbar" 'POLLY: Donations are hidden'
           forbid "$main_toolbar" 'R.string.MainToolbar__donate'
+
+          # Branding leftovers are verified inside the branding step above.
+          require app/src/main/res/values/strings2.xml '>MollySocket server<'
+          forbid app/src/main/res/values/strings2.xml 'PollySocket'
+          forbid "$internal_settings" 'Make as Molly never received'
 
           # Upstream may update RingRTC freely, but never ship the pre-2.72.0 hot-mic fix.
           ringrtc_version=$(sed -nE 's/^signal-ringrtc = "im\.molly:ringrtc-android:([^"]+)".*/\1/p' gradle/libs.versions.toml)

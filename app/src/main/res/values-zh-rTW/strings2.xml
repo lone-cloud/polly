@@ -12,7 +12,7 @@
     <string name="preferences__passphrase_changed">密碼已更改</string>
     <string name="arrays__on_inactivity_timeout">如果花了一段時間沒能解鎖裝置</string>
     <string name="ApplicationPreferencesActivity_network_summary">代理 %1$s</string>
-    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Molly在沒有Orbot的情况下無法連接，Orbot未安裝在此設備上。</string>
+    <string name="NetworkPreferenceFragment_molly_wont_connect_without_orbot_which_is_not_installed_on_this_device">Polly在沒有Orbot的情况下無法連接，Orbot未安裝在此設備上。</string>
     <string name="NetworkPreferenceFragment_get_orbot">獲取Orbot</string>
     <string name="NetworkPreferenceFragment_missing_orbot_app">缺少Orbot應用程序</string>
     <string name="NetworkPreferenceFragment_the_host_you_typed_is_not_valid">您鍵入的主機無效</string>

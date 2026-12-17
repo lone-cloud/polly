@@ -49,7 +49,7 @@
     <string name="enter_device_link_dialog__if_your_phone_cant_scan_the_qr_code_you_can_manually_enter_the_link_encoded_in_the_qr_code">Якщо ваш пристрій не може зчитати QR-код, можете ввести закодоване у QR-коді посилання.</string>
     <string name="HelpSettingsFragment_disable_and_delete_debug_log">Видалити й вимкнути ведення журналу налагодження?</string>
     <string name="BiometricDialogFragment__biometric_verification">Біометрична верифікація</string>
-    <string name="BiometricDialogFragment__please_confirm_it_is_really_you_to_access_molly">Будь ласка, підтвердьте, що це справді ви використовуєте Моллі</string>
+    <string name="BiometricDialogFragment__please_confirm_it_is_really_you_to_access_molly">Будь ласка, підтвердьте, що це справді ви використовуєте Polly</string>
     <string name="BioTextPreference_no_linked_devices">Немає зв\'язаних пристроїв</string>
     <plurals name="BioTextPreference_n_linked_devices">
         <item quantity="one">%d зв\'язаний пристрій</item>
@@ -71,7 +71,7 @@
     <string name="LinkDeviceFragment__messaging_is_private_on_all_linked_devices">Обмін повідомленнями є приватним на всіх повʼязаних пристроях.</string>
     <string name="LinkDeviceFragment__once_linked_new_messages_sync_across_devices">Після привʼязки нові повідомлення синхронізуються між пристроями, але історія попередніх повідомлень не передається.</string>
     <string name="LinkDeviceFragment__molly_supports_linking_to_other_android_devices">Polly підтримує зв\'язок з іншими Android-пристроями, на яких працює Polly, а також з настільними комп\'ютерами та iPad на яких встановлено Signal.</string>
-    <string name="DozeReminder_allow_molly_to_deliver_timely_notifications">Дозвольте Моллі надсилати своєчасні сповіщення, навіть коли ваш пристрій у режимі очікування.</string>
+    <string name="DozeReminder_allow_molly_to_deliver_timely_notifications">Дозвольте Polly надсилати своєчасні сповіщення, навіть коли ваш пристрій у режимі очікування.</string>
     <string name="DozeReminder_disable_battery_restrictions">Вимкніть обмеження батареї</string>
     <string name="GcmRefreshJob_unable_to_register_with_Google_Play_Services">Не вдалося зареєструватися в сервісах Play</string>
     <string name="IncomingMessageObserver_websocket_service">Служба WebSocket</string>

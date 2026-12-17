@@ -31,7 +31,7 @@
   <!-- Removed by excludeNonTranslatables <string name="AlbumThumbnailView_plus" translatable="false">\+%d</string> -->
 
     <!-- ApplicationMigrationActivity -->
-    <string name="ApplicationMigrationActivity__signal_is_updating">Mollyをアップデートしています…</string>
+    <string name="ApplicationMigrationActivity__signal_is_updating">Pollyをアップデートしています…</string>
 
     <!-- ApplicationPreferencesActivity -->
     <string name="ApplicationPreferencesActivity_error_connecting_to_server">サーバ接続中にエラーが発生しました！</string>
@@ -65,7 +65,7 @@
     <string name="AttachmentKeyboard_location">場所</string>
     <!-- Text for a button that will allow users to create a poll -->
     <string name="AttachmentKeyboard_poll">投票</string>
-    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">Mollyで写真や動画を表示するためには、許可が必要です</string>
+    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">Pollyで写真や動画を表示するためには、許可が必要です</string>
     <!-- Text for a button prompting users to allow Signal access to their gallery storage -->
     <string name="AttachmentKeyboard_allow_access">アクセスを許可</string>
     <string name="AttachmentKeyboard_payment">決済</string>
@@ -76,34 +76,34 @@
     <!-- Option in menu to go to settings -->
     <string name="AttachmentKeyboard_go_to_settings">設定へ</string>
     <!-- Text explaining that Signal has limited access to photos -->
-    <string name="AttachmentKeyboard_signal_has_limited_access">Mollyの、写真や動画へのアクセスが制限されています</string>
+    <string name="AttachmentKeyboard_signal_has_limited_access">Pollyの、写真や動画へのアクセスが制限されています</string>
     <!-- Text shown when user has given no photos for Signal to access and an explanation on how to change those permissions -->
     <string name="AttachmentKeyboard_no_photos_found">写真が見つかりませんでした。ここに表示する写真や動画を選択するか、権限を変更してください</string>
 
     <!-- MediaGalleryFragment -->
     <!-- Text describing that no photos or videos are currently found in the gallery and that Signal can only access media that the user allows -->
-    <string name="MediaGalleryFragment__no_photos_found">写真や動画が見つかりませんでした。Mollyはユーザーが選択した写真と動画にのみアクセスできます。</string>
+    <string name="MediaGalleryFragment__no_photos_found">写真や動画が見つかりませんでした。Pollyはユーザーが選択した写真と動画にのみアクセスできます。</string>
 
     <!-- AttachmentManager -->
     <string name="AttachmentManager_cant_open_media_selection">メディアを選択するアプリが見つかりません。</string>
-    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">写真や動画、音声データを添付するには、Mollyにストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アクセス許可」で「ストレージ」を有効にしてください。</string>
-    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">連絡先情報を添付するには、Mollyに連絡先へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「連絡先」を有効にしてください。</string>
-    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">位置情報を添付するには、Mollyに位置情報へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「位置情報」を有効にしてください。</string>
+    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">写真や動画、音声データを添付するには、Pollyにストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アクセス許可」で「ストレージ」を有効にしてください。</string>
+    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">連絡先情報を添付するには、Pollyに連絡先へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「連絡先」を有効にしてください。</string>
+    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">位置情報を添付するには、Pollyに位置情報へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「位置情報」を有効にしてください。</string>
 
     <!-- Dialog title asking users for location permission -->
     <string name="AttachmentManager_signal_allow_access_location">現在地へのアクセスを許可する</string>
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">現在地の送信に必要です：</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">現在地を送信するために、Mollyにアクセスを許可する。</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">現在地を送信するために、Pollyにアクセスを許可する。</string>
     <!-- Toast text explaining Signal\'s need for location access -->
-    <string name="AttachmentManager_signal_needs_location_access">Mollyは、現在地を送信するために位置情報へのアクセスが必要です。</string>
+    <string name="AttachmentManager_signal_needs_location_access">Pollyは、現在地を送信するために位置情報へのアクセスが必要です。</string>
     <!-- Dialog title asking users for gallery storage permission -->
     <string name="AttachmentManager_signal_allow_storage">ストレージへのアクセスを許可する</string>
     <!-- Dialog description that will explain the steps needed to give gallery storage permission -->
     <string name="AttachmentManager_signal_to_show_photos">写真や動画を表示するには：</string>
     <!-- Toast text explaining Signal\'s need for storage access -->
-    <string name="AttachmentManager_signal_needs_storage_access">写真や動画を表示するには、Mollyにアクセス権が必要です。</string>
+    <string name="AttachmentManager_signal_needs_storage_access">写真や動画を表示するには、Pollyにアクセス権が必要です。</string>
 
     <!-- Alert dialog title to show the recipient has not activated payments -->
     <string name="AttachmentManager__not_activated_payments">%1$s さんは決済機能を有効にしていません </string>
@@ -254,12 +254,12 @@
     <string name="CensorshipCircumventionMegaphone_no_thanks">今はしない</string>
 
     <!-- ClientDeprecatedActivity -->
-    <string name="ClientDeprecatedActivity_update_signal">Mollyをアップデートしてください</string>
+    <string name="ClientDeprecatedActivity_update_signal">Pollyをアップデートしてください</string>
     <string name="ClientDeprecatedActivity_this_version_of_the_app_is_no_longer_supported">このバージョンはサポートされていません。メッセージの送受信を続けるには、最新バージョンにアップデートしてください。</string>
     <string name="ClientDeprecatedActivity_update">アップデート</string>
     <string name="ClientDeprecatedActivity_dont_update">アップデートしない</string>
     <string name="ClientDeprecatedActivity_warning">ご注意ください</string>
-    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">このバージョンのMollyは期限が切れています。メッセージの履歴は閲覧できますが、アップデートするまで送受信はできません。</string>
+    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">このバージョンのPollyは期限が切れています。メッセージの履歴は閲覧できますが、アップデートするまで送受信はできません。</string>
 
     <!-- ClockSkewActivity -->
     <!-- Title of the full-screen dialog shown when the device clock is too far off from the real time -->
@@ -291,7 +291,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">新しい端末へアカウントを移行しますか？</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">新しい端末へこのアカウントを移行するには、「続ける」をタップしてから、MollyカメラでQRコードをもう一度スキャンしてください。その際は必ず、Mollyに直接表示されたQRコードのみをスキャンしてください。</string>
+    <string name="CommunicationActions__transfer_dialog_message">新しい端末へこのアカウントを移行するには、「続ける」をタップしてから、PollyカメラでQRコードをもう一度スキャンしてください。その際は必ず、Pollyに直接表示されたQRコードのみをスキャンしてください。</string>
     <string name="CommunicationActions__dont_transfer">移行しない</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -315,8 +315,8 @@
 
     <!-- ContactsDatabase -->
     <string name="ContactsDatabase_message_s">%1$s にメッセージを送る</string>
-    <string name="ContactsDatabase_signal_call_s">Molly音声通話 %1$s</string>
-    <string name="ContactsDatabase_signal_video_call_s">Mollyビデオ通話 %1$s</string>
+    <string name="ContactsDatabase_signal_call_s">Polly音声通話 %1$s</string>
+    <string name="ContactsDatabase_signal_video_call_s">Pollyビデオ通話 %1$s</string>
 
     <!-- ContactNameEditActivity -->
     <!-- Toolbar title for contact name edit activity -->
@@ -423,10 +423,10 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">ボイスメッセージを送信するには：</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">音声メッセージを送信するには、Mollyのマイクへのアクセスを許可してください。</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">音声メッセージを送信するには、Pollyのマイクへのアクセスを許可してください。</string>
     <!-- Toast text explaining Signal\'s need for microphone access -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Mollyは、音声メッセージを録音するためにマイクへのアクセスが必要です。</string>
-    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">音声メッセージを添付するには、Mollyにマイクへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「マイク」を有効にしてください。</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Pollyは、音声メッセージを録音するためにマイクへのアクセスが必要です。</string>
+    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">音声メッセージを添付するには、Pollyにマイクへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「マイク」を有効にしてください。</string>
 
     <string name="ConversationActivity_quoted_contact_message">%1$s %2$s</string>
     <string name="ConversationActivity_search_position">%1$d/%2$d</string>
@@ -446,9 +446,9 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">通話開始に必要です：</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">通話を開始するには、Mollyにマイクへのアクセスを許可してください。</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">通話を開始するには、Pollyにマイクへのアクセスを許可してください。</string>
     <!-- Toast text explaining Signal\'s need for microphone access for a voice call -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Mollyは、通話を開始するためにマイクへのアクセスが必要です。</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Pollyは、通話を開始するためにマイクへのアクセスが必要です。</string>
 
 
     <string name="ConversationActivity_join">参加</string>
@@ -458,15 +458,15 @@
     <string name="ConversationActivity_error_sending_media">メディア送信エラー</string>
 
     <!-- Message shown when opening an MMS group conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">SMSメッセージはMollyでサポートされなくなりました。</string>
+    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">SMSメッセージはPollyでサポートされなくなりました。</string>
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">SMSメッセージはSignalでサポートされなくなりました。%1$sをSignalへ招待して会話を続けてください。</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Signal -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">この方は、もうMollyを使っていません。Mollyへ招待して会話を続けてください。</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">この方は、もうPollyを使っていません。Pollyへ招待して会話を続けてください。</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Signal -->
     <string name="ConversationActivity__this_person_is_not_using_signal">この方はSignalを使用していません。招待して会話を続けてください。</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__invite_to_signal">Mollyへの招待</string>
+    <string name="ConversationActivity__invite_to_signal">Pollyへの招待</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
     <string name="ConversationFragment_cannot_record_voice_message_during_call">通話中はボイスメッセージを録音できません。</string>
 
@@ -554,7 +554,7 @@
     <!-- Message shown after successfully blocking join requests for a user -->
     <string name="ConversationFragment__blocked">ブロック済</string>
     <!-- Action shown to allow a user to update their application because it has expired -->
-    <string name="ConversationFragment__update_build">Mollyをアップデートしてください</string>
+    <string name="ConversationFragment__update_build">Pollyをアップデートしてください</string>
     <!-- Action shown to allow a user to re-register as they are no longer registered -->
     <string name="ConversationFragment__reregister_signal">Polly を再登録する</string>
     <!-- Action shown in the conversation input area to allow a user to re-link this device as it is no longer linked -->
@@ -562,7 +562,7 @@
     <!-- Label for a button displayed in the conversation toolbar to return to the previous screen. -->
     <string name="ConversationFragment__content_description_back_button">戻る</string>
     <!-- Label for a button displayed in the conversation toolbar to open the main screen of the app. -->
-    <string name="ConversationFragment__content_description_launch_signal_button">Mollyを開きます</string>
+    <string name="ConversationFragment__content_description_launch_signal_button">Pollyを開きます</string>
     <!-- Dialog title shown when more than one contact in a group conversation is no longer verified -->
     <string name="ConversationFragment__no_longer_verified">連絡先の相手を確認できません</string>
     <!-- Button shown in conversation header when in a message request state and no groups in common to show new message safety tips -->
@@ -608,7 +608,7 @@
     <!-- Title of the dialog shown when re-requesting an expired attachment from your primary device fails -->
     <string name="ConversationFragment_attachment_backfill_failed_title">メディアをダウンロードできません</string>
     <!-- Body of the dialog shown when your phone didn\'t respond to a request to re-send an expired attachment -->
-    <string name="ConversationFragment_attachment_backfill_timeout">この端末とご利用のスマートフォンのインターネット接続を確認してください。スマートフォンでMollyを開き、もう一度ダウンロードしてみてください。</string>
+    <string name="ConversationFragment_attachment_backfill_timeout">この端末とご利用のスマートフォンのインターネット接続を確認してください。スマートフォンでPollyを開き、もう一度ダウンロードしてみてください。</string>
     <!-- Body of the dialog shown when your phone no longer has the attachment you tried to download -->
     <string name="ConversationFragment_attachment_backfill_not_found">このメディアはお使いのスマートフォンではご利用できなくなっており、ダウンロードできません。</string>
     <!-- Dialog for how to long to keep a messaged pinned for -->
@@ -678,7 +678,7 @@
     <!-- Bottom sheet text explaining that profile names are chosen by the account holder. Placeholder will be \'Profile names\' -->
     <string name="ProfileNameBottomSheet__profile_names_on_signal">Signal上の%1$sという名前は、アカウント所有者によって選択されたものです。</string>
     <!-- Bottom sheet text explaining that Signal can\'t verify names and photos -->
-    <string name="ProfileNameBottomSheet__signal_cant_verify">Mollyは名前や写真を確認することはできません</string>
+    <string name="ProfileNameBottomSheet__signal_cant_verify">Pollyは名前や写真を確認することはできません</string>
     <!-- Bottom sheet text explaining that Signal will never contact you for registration code, PIN, or recovery key -->
     <string name="ProfileNameBottomSheet__signal_will_never_contact">Signalは決して、登録コード、PIN、回復キーについて皆さんに連絡しません</string>
     <!-- Bottom sheet text explaining that accounts can impersonate other people and to be cautious -->
@@ -808,9 +808,9 @@
     <!-- Toolbar title for this screen -->
     <string name="WhoCanSeeMyPhoneNumberFragment__who_can_find_me_by_number">私を電話番号から検索できる人は？</string>
     <!-- Description for radio item stating anyone can see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">あなたの電話番号を知っている人は誰でも、あなたがMolly利用者であることがわかり、チャットを始めることができます。</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">あなたの電話番号を知っている人は誰でも、あなたがPolly利用者であることがわかり、チャットを始めることができます。</string>
     <!-- Description for radio item stating no one will be able to see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">あなたからメッセージを送るか、以前からチャットをやりとりしていない限り、あなたがMollyを利用していることは誰にもわかりません。</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">あなたからメッセージを送るか、以前からチャットをやりとりしていない限り、あなたがPollyを利用していることは誰にもわかりません。</string>
 
     <!-- ChooseBackupFragment -->
 
@@ -836,7 +836,7 @@
     <string name="BackupsPreferenceFragment__test_your_backup_passphrase">バックアップ用パスフレーズが合っているか確認してください</string>
     <string name="BackupsPreferenceFragment__turn_on">バックアップを有効化</string>
     <string name="BackupsPreferenceFragment__turn_off">無効にする</string>
-    <string name="BackupsPreferenceFragment__to_restore_a_backup">"バックアップを復元するには、新しいMollyをインストールしてください。その後アプリを開き、「バックアップを復元する」をタップしてバックアップファイルの場所を指定します。 %1$s"</string>
+    <string name="BackupsPreferenceFragment__to_restore_a_backup">"バックアップを復元するには、新しいPollyをインストールしてください。その後アプリを開き、「バックアップを復元する」をタップしてバックアップファイルの場所を指定します。 %1$s"</string>
     <string name="BackupsPreferenceFragment__learn_more">詳しく見る</string>
     <string name="BackupsPreferenceFragment__in_progress">実行しています…</string>
     <!-- Status text shown in backup preferences when verifying a backup -->
@@ -845,7 +845,7 @@
     <string name="BackupsPreferenceFragment__d_so_far">これまで %1$d…</string>
     <!-- Show percentage of completion of backup -->
     <string name="BackupsPreferenceFragment__s_so_far">%1$s%%完了</string>
-    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">バックアップを作成するには、Mollyに外部ストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「ストレージ」を有効にしてください。</string>
+    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">バックアップを作成するには、Pollyに外部ストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「ストレージ」を有効にしてください。</string>
     <!-- Title of dialog shown when picking the time to perform a chat backup -->
     <string name="BackupsPreferenceFragment__set_backup_time">バックアップする時間を設定する</string>
 
@@ -920,7 +920,7 @@
 
     <!-- DecryptionFailedDialog -->
     <string name="DecryptionFailedDialog_chat_session_refreshed">セッションが更新されました</string>
-    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Mollyはエンドツーエンドの暗号化を使用しており、時々セッションの更新が必要な場合があります。これはチャットのセキュリティには影響しませんが、この連絡先からのメッセージを失った可能性があるため、再送を依頼することができます。</string>
+    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Pollyはエンドツーエンドの暗号化を使用しており、時々セッションの更新が必要な場合があります。これはチャットのセキュリティには影響しませんが、この連絡先からのメッセージを失った可能性があるため、再送を依頼することができます。</string>
 
     <!-- LinkDeviceFragment -->
     <!-- Description for how Signal will work with a linked device (eg desktop, iPad) -->
@@ -1029,7 +1029,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">他の端末でのリンクを終了します</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">他の端末でのMollyのリンクを終了します。</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">他の端末でのPollyのリンクを終了します。</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">端末のリンクに失敗しました</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1074,19 +1074,19 @@
 
     <!-- DozeReminder -->
     <string name="DozeReminder_optimize_for_missing_play_services">Google Play開発者サービスの不在に対応する</string>
-    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">この端末はGoogle Play開発者サービスをサポートしていません。Mollyがいつでもメッセージを受信できるよう、タップしてバッテリー最適化機能を無効にしてください。</string>
+    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">この端末はGoogle Play開発者サービスをサポートしていません。Pollyがいつでもメッセージを受信できるよう、タップしてバッテリー最適化機能を無効にしてください。</string>
 
     <!-- ExpiredBuildReminder -->
-    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">このバージョンのMollyは期限が切れています。メッセージを送受信するには、アップデートしてください。</string>
+    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">このバージョンのPollyは期限が切れています。メッセージを送受信するには、アップデートしてください。</string>
     <string name="ExpiredBuildReminder_update_now">アップデート</string>
 
     <!-- A message in a banner shown at the top of the screen indicating that the user must upgrade their device to use signal. -->
-    <string name="DeprecatedSdkBanner_body">このデバイスではMollyは動作しなくなりました。再びMollyを利用するためには、お使いのデバイスでAndroidのバージョンをアップデートするか、機種変更をしてください。</string>
+    <string name="DeprecatedSdkBanner_body">このデバイスではPollyは動作しなくなりました。再びPollyを利用するためには、お使いのデバイスでAndroidのバージョンをアップデートするか、機種変更をしてください。</string>
 
     <!-- Title of notification telling users to update Signal -->
-    <string name="DeprecatedNotificationJob_update_signal">Mollyをアップデートしてください</string>
+    <string name="DeprecatedNotificationJob_update_signal">Pollyをアップデートしてください</string>
     <!-- Message body of notification telling users that this current version of Signal has expired. If pressed, we will direct them to the website APK or PlayStore page -->
-    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">このバージョンのMollyは期限が切れています。メッセージを送受信するには、タップしてアップデートしてください。</string>
+    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">このバージョンのPollyは期限が切れています。メッセージを送受信するには、タップしてアップデートしてください。</string>
 
     <!-- PendingGroupJoinRequestsReminder -->
     <plurals name="PendingGroupJoinRequestsReminder_d_pending_member_requests">
@@ -1216,7 +1216,7 @@
     <!-- Message for dialog asking user to submit logs for debugging a crash -->
     <string name="PromptLogsSlowNotificationsDialog__message">デバッグログは、問題の診断と修正に役立てられます。個人を特定する情報は含まれません。</string>
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
-    <string name="PromptLogsSlowNotificationsDialog__title_crash">Mollyに問題が発生しました。 デバッグログを送信しますか？</string>
+    <string name="PromptLogsSlowNotificationsDialog__title_crash">Pollyに問題が発生しました。 デバッグログを送信しますか？</string>
     <!-- Title for dialog asking user to submit logs for a situation where they\'re not able to connect to the signal service -->
     <string name="PromptLogsSlowNotificationsDialog__title_connectivity_warning">メッセージを受信できない可能性があります。デバッグログを送信しますか？</string>
 
@@ -1229,7 +1229,7 @@
     <!-- Title in bottom sheet that states that notifications for this device could be delayed -->
     <string name="DeviceSpecificNotificationBottomSheet__notifications_may_be_delayed">バッテリーの最適化のために通知が遅れることがあります</string>
     <!-- Message in bottom sheet prompting users to fix potential issues by disabling battery optimizations -->
-    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Mollyのアプリ情報でバッテリーの最適化を無効にすると、メッセージ通知がすみやかに表示されます。「続ける」をタップすると、端末ごとの手順が表示されます。</string>
+    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Pollyのアプリ情報でバッテリーの最適化を無効にすると、メッセージ通知がすみやかに表示されます。「続ける」をタップすると、端末ごとの手順が表示されます。</string>
     <!-- Button to dismiss notification help prompt -->
     <string name="DeviceSpecificNotificationBottomSheet__no_thanks">今はしない</string>
     <!-- Button to continue and go to Signal support website -->
@@ -1238,7 +1238,7 @@
     <!-- Title of a bottom sheet that is shown when the user is having connectivity issues -->
     <string name="ConnectivityWarningBottomSheet_title">メッセージを受信できない可能性があります</string>
     <!-- Body of a bottom sheet that is shown when the user is having connectivity issues -->
-    <string name="ConnectivityWarningBottomSheet_body">端末を再起動すると、メッセージ配信の問題が解決する場合があります。この問題が解決しない場合は、Mollyサポートにお問い合わせください。</string>
+    <string name="ConnectivityWarningBottomSheet_body">端末を再起動すると、メッセージ配信の問題が解決する場合があります。この問題が解決しない場合は、Pollyサポートにお問い合わせください。</string>
     <!-- Text for a button in a bottom sheet that is shown when the user is having connectivity issues. Clicking it will dismiss the bottom sheet. -->
     <string name="ConnectivityWarningBottomSheet_dismiss_button">わかりました</string>
 
@@ -1417,9 +1417,9 @@
     </plurals>
 
     <!-- GroupJoinUpdateRequiredBottomSheetDialogFragment -->
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">グループリンクを使用するためMollyをアップデート</string>
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">このバージョンのMollyはグループリンクをサポートしていません。リンク経由でこのグループに参加するには、最新バージョンにアップデートしてください。</string>
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Mollyをアップデート</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">グループリンクを使用するためPollyをアップデート</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">このバージョンのPollyはグループリンクをサポートしていません。リンク経由でこのグループに参加するには、最新バージョンにアップデートしてください。</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Pollyをアップデート</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_group_link_is_not_valid">グループリンクが正しくありません</string>
 
     <!-- GroupInviteLinkEnableAndShareBottomSheetDialogFragment -->
@@ -1552,10 +1552,10 @@
   <!-- Removed by excludeNonTranslatables <string name="StarredMessages__s_chevron_s" translatable="false">%1$s \u203A %2$s</string> -->
 
     <!-- NotificationBarManager -->
-    <string name="NotificationBarManager__establishing_signal_call">Molly通話を接続しています</string>
+    <string name="NotificationBarManager__establishing_signal_call">Polly通話を接続しています</string>
     <!-- Temporary notification shown when starting the calling service -->
-    <string name="NotificationBarManager__starting_signal_call_service">Mollyコールサービスを開始</string>
-    <string name="NotificationBarManager__stopping_signal_call_service">Molly通話サービスを停止しています</string>
+    <string name="NotificationBarManager__starting_signal_call_service">Pollyコールサービスを開始</string>
+    <string name="NotificationBarManager__stopping_signal_call_service">Polly通話サービスを停止しています</string>
     <string name="NotificationBarManager__cancel_call">通話をキャンセル</string>
 
     <!-- NotificationsMegaphone -->
@@ -1876,7 +1876,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">MollyでSMSメッセージを送信できなくなりました。%1$sをMollyへ招待して会話を続けてください。</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">PollyでSMSメッセージを送信できなくなりました。%1$sをPollyへ招待して会話を続けてください。</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">支払い： %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -1986,17 +1986,17 @@
     <string name="DeviceProvisioningActivity_link_a_signal_device">Signal端末をリンクしますか？</string>
     <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">デスクトップまたはiPadをこのSignalアカウントにリンクするには、［リンク済み端末］→［新しい端末をリンクする］をタップし、もう一度QRコードをスキャンしてください。Signalに直接表示されたQRコードのみをスキャンしてください。</string>
 
-    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">このバージョンのMollyは、本日期限が切れます。最新バージョンにアップデートしてください。</string>
+    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">このバージョンのPollyは、本日期限が切れます。最新バージョンにアップデートしてください。</string>
     <plurals name="OutdatedBuildReminder_your_version_of_signal_will_expire_in_n_days">
-        <item quantity="other">このバージョンのMollyは、%1$d日後に期限が切れます。最新バージョンにアップデートしてください。</item>
+        <item quantity="other">このバージョンのPollyは、%1$d日後に期限が切れます。最新バージョンにアップデートしてください。</item>
     </plurals>
 
     <!-- PassphrasePromptActivity -->
     <string name="PassphrasePromptActivity_enter_passphrase">パスフレーズを入力してください</string>
-    <string name="PassphrasePromptActivity_watermark_content_description">Mollyアイコン</string>
+    <string name="PassphrasePromptActivity_watermark_content_description">Pollyアイコン</string>
     <string name="PassphrasePromptActivity_ok_button_content_description">パスフレーズを設定する</string>
     <string name="PassphrasePromptActivity_invalid_passphrase_exclamation">不正なパスフレーズです！</string>
-    <string name="PassphrasePromptActivity_unlock_signal">Mollyのロックを解除する</string>
+    <string name="PassphrasePromptActivity_unlock_signal">Pollyのロックを解除する</string>
     <!-- This is the subject line for the email that is sent to support -->
     <string name="PassphrasePromptActivity_signal_android_lock_screen">Polly Android - ロック画面</string>
 
@@ -2023,7 +2023,7 @@
     <plurals name="PinRestoreEntryFragment_you_have_d_attempt_remaining">
         <item quantity="other">あと%1$d回試行できます。残りの試行回数がなくなった場合、新しいPINを作成できます。アカウントを登録して使用することもできますが、プロフィールなどの保存されている設定情報は失われます。</item>
     </plurals>
-    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Molly登録 - AndroidのPINに関するサポートが必要</string>
+    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Polly登録 - AndroidのPINに関するサポートが必要</string>
 
     <!-- PinRestoreLockedFragment -->
     <string name="PinRestoreLockedFragment_create_your_pin">PINを作成</string>
@@ -2055,7 +2055,7 @@
 
     <!-- RecaptchaRequiredBottomSheetFragment -->
     <string name="RecaptchaRequiredBottomSheetFragment_verify_to_continue_messaging">メッセージ送受信のため認証してください</string>
-    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Mollyがスパムを回避するために、認証を完了していください。</string>
+    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Pollyがスパムを回避するために、認証を完了していください。</string>
     <string name="RecaptchaRequiredBottomSheetFragment_after_verifying_you_can_continue_messaging">認証後は、メッセージの送受信を再開できます。保留中のメッセージは、自動で送信されます。</string>
 
     <!-- Recipient -->
@@ -2115,7 +2115,7 @@
     <!-- Title for dialog shown when returning to a call after the system muted the microphone because Signal\'s battery setting is "Restricted" -->
     <string name="WebRtcCallActivity__others_couldnt_hear_you">相手にはあなたの声が聞こえていませんでした</string>
     <!-- Message for dialog shown when returning to a call after the system muted the microphone because Signal\'s battery setting is "Restricted" -->
-    <string name="WebRtcCallActivity__your_microphone_was_muted_while_signal_was_in_the_background">Mollyがバックグランドで動作しているとき、マイクがミュートになっていました。この問題を解決するには、「設定」をタップして、「バッテリー」の設定でバックグラウンドでの動作を有効にしてください。</string>
+    <string name="WebRtcCallActivity__your_microphone_was_muted_while_signal_was_in_the_background">Pollyがバックグランドで動作しているとき、マイクがミュートになっていました。この問題を解決するには、「設定」をタップして、「バッテリー」の設定でバックグラウンドでの動作を有効にしてください。</string>
     <!-- Title for dialog to approve all requests -->
     <plurals name="WebRtcCallActivity__approve_d_requests">
         <item quantity="other">%1$d 人のリクエストを承認しますか？</item>
@@ -2159,15 +2159,15 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">カメラへのアクセスを許可する</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">通話を開始したり参加したりするには、Mollyにカメラとマイクへのアクセスを許可してください。</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">通話を開始したり参加したりするには、Pollyにカメラとマイクへのアクセスを許可してください。</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">通話を開始するには、Mollyにマイクへのアクセスを許可してください。</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">通話を開始するには、Pollyにマイクへのアクセスを許可してください。</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">動画を有効にするには、Mollyにカメラへのアクセスを許可してください。</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">動画を有効にするには、Pollyにカメラへのアクセスを許可してください。</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Mollyが通話を開始したり参加したりするには、マイクへのアクセス許可が必要です。</string>
+    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Pollyが通話を開始したり参加したりするには、マイクへのアクセス許可が必要です。</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
-    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">Mollyは、動画を有効にするためにカメラへのアクセスが必要です</string>
+    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">Pollyは、動画を有効にするためにカメラへのアクセスが必要です</string>
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="WebRtcCallActivity__to_start_call">通話を開始、または参加するには：</string>
     <!-- Dialog description that will explain the steps needed to give camera permissions -->
@@ -2180,8 +2180,8 @@
     <string name="MoveableLocalVideoRenderer__expand_local_video">ビデオ画面を大きくする</string>
 
     <!-- WebRtcCallView -->
-    <string name="WebRtcCallView__signal_call">Molly通話</string>
-    <string name="WebRtcCallView__signal_video_call">Mollyビデオ通話</string>
+    <string name="WebRtcCallView__signal_call">Polly通話</string>
+    <string name="WebRtcCallView__signal_video_call">Pollyビデオ通話</string>
     <string name="WebRtcCallView__start_call">通話を開始する</string>
     <string name="WebRtcCallView__join_call">通話に参加する</string>
     <string name="WebRtcCallView__call_is_full">満席です</string>
@@ -2474,7 +2474,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">連絡先に追加</string>
-    <string name="SharedContactView_invite_to_signal">Mollyに招待する</string>
+    <string name="SharedContactView_invite_to_signal">Pollyに招待する</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">メッセージ</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -2596,7 +2596,7 @@
     <!-- Shown when no stickers match the search. The placeholder what was searched. -->
     <string name="StickerManagement_search_no_results_s">「%1$s」の検索結果はありません</string>
     <!-- Sticker pack button for forwarding a sticker link. -->
-    <string name="StickerManagement_menu_send_signal_pack">Molly経由で送信する</string>
+    <string name="StickerManagement_menu_send_signal_pack">Polly経由で送信する</string>
     <!-- Sticker pack button that opens a bottom sheet with more share options. -->
     <string name="StickerManagement_menu_link_pack">リンク</string>
     <!-- Sticker pack sheet option for sharing a sticker pack link using the system share sheet. -->
@@ -2762,11 +2762,11 @@
     <string name="ThreadRecord_blocked_group">ブロック済</string>
 
     <!-- ApkUpdateNotifications -->
-    <string name="ApkUpdateNotifications_prompt_install_title">Mollyアップデート</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">新バージョンのMollyが利用可能です。タップして更新します。</string>
-    <string name="ApkUpdateNotifications_failed_general_title">Mollyの更新に失敗しました</string>
+    <string name="ApkUpdateNotifications_prompt_install_title">Pollyアップデート</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">新バージョンのPollyが利用可能です。タップして更新します。</string>
+    <string name="ApkUpdateNotifications_failed_general_title">Pollyの更新に失敗しました</string>
     <string name="ApkUpdateNotifications_failed_general_body">後で再度試してみます。</string>
-    <string name="ApkUpdateNotifications_auto_update_success_title">Mollyが正常に更新されました</string>
+    <string name="ApkUpdateNotifications_auto_update_success_title">Pollyが正常に更新されました</string>
     <string name="ApkUpdateNotifications_auto_update_success_body">バージョン%1$sに自動的に更新されました。</string>
     <string name="ApkUpdateNotifications_manual_update_success_body">バージョン%1$sにアップデートされました。</string>
 
@@ -2792,7 +2792,7 @@
     <string name="VerifyIdentityActivity_our_signal_safety_number">私たちのSignal安全番号:</string>
     <string name="VerifyIdentityActivity_no_app_to_share_to">共有先として使えるアプリがないようです。</string>
     <string name="VerifyIdentityActivity_no_safety_number_to_compare_was_found_in_the_clipboard">クリップボードで安全番号が見つかりませんでした</string>
-    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">QRコードをスキャンするには、Mollyにカメラへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「カメラ」を有効にしてください。</string>
+    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">QRコードをスキャンするには、Pollyにカメラへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「カメラ」を有効にしてください。</string>
     <string name="VerifyIdentityActivity_you_must_first_exchange_messages_in_order_to_view">%1$s の安全番号を表示するには、初めにメッセージの交換が必要です。</string>
     <!-- Dialog message explaining to user they must exchange messages first to create a safety number -->
     <string name="VerifyIdentityActivity_dialog_exchange_messages_to_create_safety_number_message">相手との間に安全番号を作成するには、メッセージ交換をする必要があります。</string>
@@ -2829,8 +2829,8 @@
 
     <!-- KeyCachingService -->
     <string name="KeyCachingService_signal_passphrase_cached">タッチして開く</string>
-    <string name="KeyCachingService_passphrase_cached">Mollyのロックが解除されています</string>
-    <string name="KeyCachingService_lock">Mollyをロック</string>
+    <string name="KeyCachingService_passphrase_cached">Pollyのロックが解除されています</string>
+    <string name="KeyCachingService_lock">Pollyをロック</string>
 
     <!-- MediaPreviewActivity -->
     <string name="MediaPreviewActivity_media_no_longer_available">メディアが存在しません。</string>
@@ -2868,7 +2868,7 @@
     <string name="MessageNotifier_failed_to_deliver_message">メッセージを配送できませんでした。</string>
     <string name="MessageNotifier_error_delivering_message">メッセージの配送中にエラーが発生しました。</string>
     <string name="MessageNotifier_message_delivery_paused">メッセージの配送が保留されました。</string>
-    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Mollyでのメッセージ送受信を続けるため、認証してください。</string>
+    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Pollyでのメッセージ送受信を続けるため、認証してください。</string>
     <string name="MessageNotifier_mark_all_as_read">すべて既読にする</string>
     <string name="MessageNotifier_mark_read">既読にする</string>
     <string name="MessageNotifier_turn_off_these_notifications">これらの通知を無効にする</string>
@@ -2892,7 +2892,7 @@
     <!-- Body of a notification when someone votes in a poll. First placeholder is the poll emoji, second placeholder is the name of the voter and third is the poll question -->
     <string name="MessageNotifier_s_voted_in_poll">%1$s %2$s が、「%3$s」に投票しました</string>
 
-    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">連絡先のMolly参加時の通知を受け取らないようにしますか？この設定はあとでMolly &gt; 設定 &gt; 通知から元に戻せます。</string>
+    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">連絡先のPolly参加時の通知を受け取らないようにしますか？この設定はあとでPolly &gt; 設定 &gt; 通知から元に戻せます。</string>
 
     <!-- TurnOnNotificationsBottomSheet -->
     <!-- Title for sheet explaining how to turn on app notifications -->
@@ -2964,7 +2964,7 @@
     </plurals>
 
     <!-- Message shown when the app requests permission to save media to the device storage, but that permission has been permanently denied by the user. -->
-    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">外部ストレージにデータを保存するには、Mollyにストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「ストレージ」を有効にしてください。</string>
+    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">外部ストレージにデータを保存するには、Pollyにストレージへのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「ストレージ」を有効にしてください。</string>
 
     <!-- Message explaining that it is not possible to save media to the device storage after the user denied the system save to storage permission. -->
     <string name="AttachmentSaver__unable_to_write_to_external_storage_without_permission">ストレージへのアクセス許可がないと外部ストレージに保存できません</string>
@@ -2974,11 +2974,11 @@
     <!-- Dialog title shown when attempting to save media that has been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_media">メディアを保存できません</string>
     <!-- Dialog message explaining that media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__media_offloaded_message">このメディアは、「Mollyのストレージを最適化」がオンになっているため端末からオフロードされました。個別にダウンロードするか、「Mollyのストレージを最適化」をオフにすると、すべてのメディアを端末にダウンロードできます。</string>
+    <string name="AttachmentSaver__media_offloaded_message">このメディアは、「Pollyのストレージを最適化」がオンになっているため端末からオフロードされました。個別にダウンロードするか、「Pollyのストレージを最適化」をオフにすると、すべてのメディアを端末にダウンロードできます。</string>
     <!-- Dialog title shown when attempting to save multiple media items, some of which have been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_all_items">全てのアイテムを保存できません</string>
     <!-- Dialog message explaining that some selected media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__some_media_offloaded_message">選択した一部のメディアは、「Mollyのストレージを最適化」がオンになっているため端末からオフロードされました。個別に保存するか、「端末上のストレージの最適化」をオフにすると、すべてのメディアを端末にダウンロードできます。</string>
+    <string name="AttachmentSaver__some_media_offloaded_message">選択した一部のメディアは、「Pollyのストレージを最適化」がオンになっているため端末からオフロードされました。個別に保存するか、「端末上のストレージの最適化」をオフにすると、すべてのメディアを端末にダウンロードできます。</string>
     <!-- Button label in the offloaded media dialog that navigates to the storage settings screen. -->
     <string name="AttachmentSaver__view_storage_settings">ストレージ設定を表示</string>
 
@@ -3075,11 +3075,11 @@
     <string name="UnauthorizedReminder_relink_action">端末をリンクし直す</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">この端末上のMollyからログアウトしました。</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">この端末上のPollyからログアウトしました。</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
-    <string name="EnclaveFailureReminder_update_signal">決済機能を引き続きご利用いただくために、Mollyをアップデートしてください。残高が最新の状態ではない可能性があります。</string>
+    <string name="EnclaveFailureReminder_update_signal">決済機能を引き続きご利用いただくために、Pollyをアップデートしてください。残高が最新の状態ではない可能性があります。</string>
     <!-- Banner button to update now -->
 
     <string name="WebRtcCallActivity__answered_on_a_linked_device">リンクした端末で応答しました。</string>
@@ -3121,14 +3121,14 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">新しいパスフレーズを再入力</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Mollyに招待する</string>
+    <string name="contact_selection_activity__invite_to_signal">Pollyに招待する</string>
     <string name="contact_selection_activity__new_group">新規グループ</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">連絡先を更新</string>
     <!-- Row item description for refreshing contacts -->
     <string name="contact_selection_activity__missing_someone">連絡先が見つからない場合は更新してみましょう</string>
     <!-- Row item title for finding people on Signal via your contacts -->
-    <string name="contact_selection_activity__find_people_you_know">Mollyで知り合いを探しましょう</string>
+    <string name="contact_selection_activity__find_people_you_know">Pollyで知り合いを探しましょう</string>
     <!-- Row item description asking users for access to their contacts to find people they know -->
     <string name="contact_selection_activity__allow_access_to_contacts">連絡先へのアクセスを許可する</string>
     <!-- Row header title for more section -->
@@ -3147,7 +3147,7 @@
     <string name="SingleContactSelectionActivity_contact_photo">連絡先の写真</string>
 
     <!-- ContactSelectionListFragment-->
-    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">連絡先を表示するには、Mollyに連絡先へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「連絡先」を有効にしてください。</string>
+    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">連絡先を表示するには、Pollyに連絡先へのアクセス許可が必要ですが、無効になっています。アプリ設定メニューの「アプリの権限」で「連絡先」を有効にしてください。</string>
     <string name="ContactSelectionListFragment_error_retrieving_contacts_check_your_network_connection">連絡先の取得中にエラーが発生しました。ネットワーク接続を確認してください。</string>
     <string name="ContactSelectionListFragment_username_not_found">ユーザーネームが見つかりませんでした</string>
     <string name="ContactSelectionListFragment_s_is_not_a_signal_user">"「%1$s」はSignalユーザーではありません。ユーザーネームを確認してもう一度試してください。"</string>
@@ -3166,7 +3166,7 @@
     <!-- Dialog title asking users for contact permission -->
     <string name="ContactSelectionListFragment_allow_access_contacts">連絡先へのアクセスを許可する</string>
     <!-- Dialog description that will explain the steps needed to give contact permissions -->
-    <string name="ContactSelectionListFragment_to_find_people">Mollyで知り合いを探すには：</string>
+    <string name="ContactSelectionListFragment_to_find_people">Pollyで知り合いを探すには：</string>
     <!-- Text on button prompting users to give Signal contact permissions -->
     <string name="ContactSelectionListFragment__allow_access">アクセスを許可する</string>
     <!-- Text on button to dismiss Signal\'s request for contact permissions -->
@@ -3292,7 +3292,7 @@
 
     <!-- BubbleOptOutTooltip -->
     <!-- Message to inform the user of what Android chat bubbles are -->
-    <string name="BubbleOptOutTooltip__description">バブルはAndroidの機能で、Mollyのチャットでは無効にできます。</string>
+    <string name="BubbleOptOutTooltip__description">バブルはAndroidの機能で、Pollyのチャットでは無効にできます。</string>
     <!-- Button to dismiss the tooltip for opting out of using Android bubbles -->
     <string name="BubbleOptOutTooltip__not_now">今はしない</string>
     <!-- Button to move to the system settings to control the use of Android bubbles -->
@@ -3431,20 +3431,20 @@
     <!-- Bottom sheet title when encryption is auto-verified -->
     <string name="EncryptionVerifiedSheet__title_success">このチャットの暗号化は自動確認されました</string>
     <!-- Bottom sheet body when encryption is auto-verified -->
-    <string name="EncryptionVerifiedSheet__body_success">電話番号を介して繋がっている相手の場合、Mollyはkey transparencyと呼ばれるプロセスを使用して、接続の安全性を自動的に確認します。安全性を強化するには、前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を手動で確認してください。</string>
+    <string name="EncryptionVerifiedSheet__body_success">電話番号を介して繋がっている相手の場合、Pollyはkey transparencyと呼ばれるプロセスを使用して、接続の安全性を自動的に確認します。安全性を強化するには、前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を手動で確認してください。</string>
     <!-- Bottom sheet title when encryption is no longer auto-verified -->
     <string name="EncryptionVerifiedSheet__title_no_longer_unavailable">このチャットの自動確認ができません</string>
     <!-- Bottom sheet body when encryption is no longer auto-verified. Placeholder is the name of the person. -->
-    <string name="EncryptionVerifiedSheet__body_no_longer_unavailable">Mollyは、このチャットの暗号化を自動で確認できません。%1$s が電話番号を変更したか、電話番号のプライバシー設定を変更した可能性があります。前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を手動で確認してください。</string>
+    <string name="EncryptionVerifiedSheet__body_no_longer_unavailable">Pollyは、このチャットの暗号化を自動で確認できません。%1$s が電話番号を変更したか、電話番号のプライバシー設定を変更した可能性があります。前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を手動で確認してください。</string>
     <!-- Bottom sheet title when encryption cannot be auto-verified -->
     <string name="EncryptionVerifiedSheet__title_unavailable">このチャットの自動確認ができません</string>
     <!-- Bottom sheet body when encryption cannot be auto-verified -->
-    <string name="EncryptionVerifiedSheet__body_unavailable">Mollyが暗号化を自動で確認できるのは、相手の電話番号を通じて接続しているチャットのみです。ユーザーネームまたは共通のグループを通じてチャットが開始された場合は、前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を確認してください。</string>
+    <string name="EncryptionVerifiedSheet__body_unavailable">Pollyが暗号化を自動で確認できるのは、相手の電話番号を通じて接続しているチャットのみです。ユーザーネームまたは共通のグループを通じてチャットが開始された場合は、前の画面の番号を相手と比較するか、相手の端末のコードをスキャンして、エンドツーエンドの暗号化を確認してください。</string>
 
     <!-- Title for auto verification education sheet -->
-    <string name="VerifyAutomaticallyEducationSheet__title">Mollyは、暗号化を自動で確認できるようになりました</string>
+    <string name="VerifyAutomaticallyEducationSheet__title">Pollyは、暗号化を自動で確認できるようになりました</string>
     <!-- Body for auto verification education sheet -->
-    <string name="VerifyAutomaticallyEducationSheet__body">電話番号を介して繋がっている連絡先の場合、Mollyはkey transparencyと呼ばれるプロセスを使用して、接続の安全性を自動的に確認します。セキュリティをさらに強化したい場合は、QRコードまたは安全番号を使って、今まで通り手動で接続を確認することもできます。</string>
+    <string name="VerifyAutomaticallyEducationSheet__body">電話番号を介して繋がっている連絡先の場合、Pollyはkey transparencyと呼ばれるプロセスを使用して、接続の安全性を自動的に確認します。セキュリティをさらに強化したい場合は、QRコードまたは安全番号を使って、今まで通り手動で接続を確認することもできます。</string>
     <!-- Button to learn more about automatic verification -->
     <string name="VerifyAutomaticallyEducationSheet__learn_more">詳しく見る</string>
     <!-- Button to go to verification page -->
@@ -3588,7 +3588,7 @@
     <string name="preferences__notifications">通知</string>
     <string name="preferences__led_color_unknown">不明</string>
     <string name="preferences__silent">無音</string>
-    <string name="preferences__donate_to_signal">Mollyへの寄付</string>
+    <string name="preferences__donate_to_signal">Pollyへの寄付</string>
     <!-- Preference label for stories -->
     <string name="preferences__stories">ストーリー</string>
     <string name="preferences__payments">決済機能</string>
@@ -3626,7 +3626,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">決済機能のご紹介</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Mollyを使って、プライバシーを重視した新しいデジタル通貨であるMobileCoinを送受信できます。利用するには機能を有効化してください。</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Pollyを使って、プライバシーを重視した新しいデジタル通貨であるMobileCoinを送受信できます。利用するには機能を有効化してください。</string>
     <string name="PaymentsHomeFragment__activate_payments">決済機能を有効化</string>
     <string name="PaymentsHomeFragment__activating_payments">決済機能を有効化しています…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">決済口座を復元</string>
@@ -3652,7 +3652,7 @@
     <string name="PaymentsHomeFragment__payments_is_not_available_in_your_region">あなたの地域では決済機能は利用できません。</string>
     <string name="PaymentsHomeFragment__could_not_enable_payments">決済機能を有効にできませんでした。あとで再度試してください。</string>
     <string name="PaymentsHomeFragment__deactivate_payments_question">決済機能を停止しますか？</string>
-    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">決済機能を停止すると、MollyでMobileCoinを利用できなくなります。</string>
+    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">決済機能を停止すると、PollyでMobileCoinを利用できなくなります。</string>
     <string name="PaymentsHomeFragment__deactivate">停止する</string>
     <string name="PaymentsHomeFragment__continue">続ける</string>
     <string name="PaymentsHomeFragment__balance_is_not_currently_available">残高は現在利用できません。</string>
@@ -3661,10 +3661,10 @@
     <string name="PaymentsHomeFragment__details">詳細</string>
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__learn_more__activate_payments" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_activate</string> -->
     <!-- Displayed as a description in a dialog when the user tries to activate payments -->
-    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">MobileCoinの送受信にはMollyをご利用ください。すべての決済は、MobileCoinsとMobileCoin Walletの利用規約に準じます。おこなった決済が取り消されたり、残高の回復ができないといった問題などが発生する可能性があります。 </string>
+    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">MobileCoinの送受信にはPollyをご利用ください。すべての決済は、MobileCoinsとMobileCoin Walletの利用規約に準じます。おこなった決済が取り消されたり、残高の回復ができないといった問題などが発生する可能性があります。 </string>
     <string name="PaymentsHomeFragment__activate">有効にする</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">MobileCoinの利用規約</string>
-    <string name="PaymentsHomeFragment__payments_not_available">Mollyの決済機能は、利用できなくなりました。取引所への振替は可能ですが、送金や受け取り、入金はできません。</string>
+    <string name="PaymentsHomeFragment__payments_not_available">Pollyの決済機能は、利用できなくなりました。取引所への振替は可能ですが、送金や受け取り、入金はできません。</string>
 
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__mobile_coin_terms_url" translatable="false">https://www.mobilecoin.com/terms-of-use.html</string> -->
     <!-- Alert dialog title which shows up after a payment to turn on payment lock -->
@@ -3747,9 +3747,9 @@
     <string name="PaymentsTransferFragment__next">次へ</string>
     <string name="PaymentsTransferFragment__invalid_address">無効なアドレスです</string>
     <string name="PaymentsTransferFragment__check_the_wallet_address">振替先のウォレットアドレスを確認して、再度試してください。</string>
-    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">あなた自身のMollyのウォレットアドレスには振替できません。取引所のあなたの口座のウォレットアドレスを入力してください。</string>
-    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">QRコードをスキャンするには、Mollyにカメラへのアクセス許可が必要です。</string>
-    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">QRコードをスキャンするには、Mollyにカメラへのアクセス許可が必要です。</string>
+    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">あなた自身のPollyのウォレットアドレスには振替できません。取引所のあなたの口座のウォレットアドレスを入力してください。</string>
+    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">QRコードをスキャンするには、Pollyにカメラへのアクセス許可が必要です。</string>
+    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">QRコードをスキャンするには、Pollyにカメラへのアクセス許可が必要です。</string>
 
     <!-- PaymentsTransferQrScanFragment -->
     <string name="PaymentsTransferQrScanFragment__scan_address_qr_code">アドレスQRコードのスキャン</string>
@@ -4096,17 +4096,17 @@
 
     <!-- CallNotificationBuilder -->
     <!-- Displayed in a notification when a Signal voice call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_voice_call">Molly音声通話の着信</string>
+    <string name="CallNotificationBuilder__incoming_signal_voice_call">Polly音声通話の着信</string>
     <!-- Displayed in a notification when a Signal video call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_video_call">Mollyビデオ通話の着信</string>
+    <string name="CallNotificationBuilder__incoming_signal_video_call">Pollyビデオ通話の着信</string>
     <!-- Displayed in a notification when a Signal group call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_group_call">Mollyグループ着信</string>
+    <string name="CallNotificationBuilder__incoming_signal_group_call">Pollyグループ着信</string>
     <!-- Displayed in a notification when a Signal voice call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_voice_call">Molly音声通話中</string>
+    <string name="CallNotificationBuilder__ongoing_signal_voice_call">Polly音声通話中</string>
     <!-- Displayed in a notification when a Signal video call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_video_call">Mollyビデオ通話中</string>
+    <string name="CallNotificationBuilder__ongoing_signal_video_call">Pollyビデオ通話中</string>
     <!-- Displayed in a notification when a Signal group call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_group_call">Mollyグループ通話中</string>
+    <string name="CallNotificationBuilder__ongoing_signal_group_call">Pollyグループ通話中</string>
 
     <string name="CallNotificationBuilder_connecting">接続しています…</string>
     <!-- Notification title shown when Signal needs to be opened to use the microphone during a call -->
@@ -4138,9 +4138,9 @@
     <string name="BackupDialog_verify">確認する</string>
     <string name="BackupDialog_you_successfully_entered_your_backup_passphrase">正しいバックアップ用パスフレーズが入力されました</string>
     <string name="BackupDialog_passphrase_was_not_correct">パスフレーズが違います</string>
-    <string name="LocalBackupJob_creating_signal_backup">Mollyのバックアップを作成しています…</string>
+    <string name="LocalBackupJob_creating_signal_backup">Pollyのバックアップを作成しています…</string>
     <!-- Title for progress notification shown in a system notification while verifying a recent backup. -->
-    <string name="LocalBackupJob_verifying_signal_backup">Mollyのバックアップを検証しています…</string>
+    <string name="LocalBackupJob_verifying_signal_backup">Pollyのバックアップを検証しています…</string>
     <string name="LocalBackupJobApi29_backup_failed">バックアップに失敗しました</string>
     <string name="LocalBackupJobApi29_your_backup_directory_has_been_deleted_or_moved">バックアップディレクトリは消去または移動されています。</string>
     <string name="LocalBackupJobApi29_your_backup_file_is_too_large">あなたのバックアップファイルは、このボリュームに保存するには大きすぎます。</string>
@@ -4155,7 +4155,7 @@
     <string name="RegistrationActivity_call_me_instead_available_in">電話で確認 (%1$02d:%2$02d)</string>
     <!--    Countdown to when the user can request a new SMS code during registration.-->
     <string name="RegistrationActivity_resend_sms_available_in">コードの再送信まで (%1$02d:%2$02d)</string>
-    <string name="RegistrationActivity_code_support_subject">Molly登録 - Android用認証コード</string>
+    <string name="RegistrationActivity_code_support_subject">Polly登録 - Android用認証コード</string>
     <string name="RegistrationActivity_incorrect_code">コードが違います</string>
     <string name="BackupUtil_never">なし</string>
     <!-- Subtext below last backup time when we do not know when the last backup was -->
@@ -4169,11 +4169,11 @@
     <string name="preferences_chats__backups">バックアップ</string>
 
     <!-- Title text shown when Signal is locked and needs to be unlocked -->
-    <string name="prompt_passphrase_activity__unlock_signal">Mollyのロックを解除する</string>
+    <string name="prompt_passphrase_activity__unlock_signal">Pollyのロックを解除する</string>
     <!-- Description text explaining how to unlock Signal -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Android端末のロック設定を使用して、Mollyのロックを解除します。</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Android端末のロック設定を使用して、Pollyのロックを解除します。</string>
     <!-- Text shown in a dialog that further explains how to unlock Signal by using the same unlocking methods that are used to unlock their own device -->
-    <string name="prompt_passphrase_activity__screen_lock_is_on">画面ロックはオンになっており、Mollyは端末のロック設定で安全に保護されています。顔認証、指紋、PIN、パスワード、パターンなど、通常のスマートフォンのロック解除と同じ方法でMollyのロック解除ができます。</string>
+    <string name="prompt_passphrase_activity__screen_lock_is_on">画面ロックはオンになっており、Pollyは端末のロック設定で安全に保護されています。顔認証、指紋、PIN、パスワード、パターンなど、通常のスマートフォンのロック解除と同じ方法でPollyのロック解除ができます。</string>
     <!-- Button in a dialog that will contact Signal support if pressed -->
     <string name="prompt_passphrase_activity__contact_support">サポートに問い合わせる</string>
     <!-- Button text to try again after unlocking has previously failed -->
@@ -4192,11 +4192,11 @@
     <!-- Title of an informational card shown on the account settings screen of a linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__this_is_a_linked_device">この端末はリンク済み端末です</string>
     <!-- Body of an informational card explaining that account settings must be managed from the primary device -->
-    <string name="LinkedDeviceAccountSettingsFragment__to_manage_your_account_settings">アカウント設定を管理するには、メイン端末でMollyを開いてください</string>
+    <string name="LinkedDeviceAccountSettingsFragment__to_manage_your_account_settings">アカウント設定を管理するには、メイン端末でPollyを開いてください</string>
     <!-- Title of a settings row that deletes all Signal data from this linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__delete_app_data">アプリのデータを消去</string>
     <!-- Subtitle of the delete app data row explaining what it does -->
-    <string name="LinkedDeviceAccountSettingsFragment__this_will_remove_all_data">この端末上にあるMollyアプリからすべてのデータが削除されます。</string>
+    <string name="LinkedDeviceAccountSettingsFragment__this_will_remove_all_data">この端末上にあるPollyアプリからすべてのデータが削除されます。</string>
     <!-- Title of the confirmation dialog shown when deleting app data from a linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__delete_app_data_question">アプリのデータを消去しますか？</string>
     <!-- Message of the confirmation dialog explaining that only this device\'s data is deleted, not the account -->
@@ -4228,10 +4228,10 @@
 
     <!-- OldDeviceTransferSetupFragment -->
     <string name="OldDeviceTransferSetup__searching_for_new_android_device">新しいAndroid端末を探しています…</string>
-    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">新しいAndroid端末を検出し接続するには、Mollyに位置情報へのアクセス許可が必要です。</string>
+    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">新しいAndroid端末を検出し接続するには、Pollyに位置情報へのアクセス許可が必要です。</string>
     <string name="OldDeviceTransferSetup__signal_needs_location_services_enabled_to_discover_and_connect_with_your_new_device">新しいAndroid端末を検出し接続するには、位置情報サービスを有効にする必要があります。</string>
-    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">Mollyが新しいAndroid端末を検出して接続するには、Wi-Fiが有効になっている必要があります。ただし、Wi-Fiネットワークに接続されている必要はありません。</string>
-    <string name="OldDeviceTransferSetup__sorry_it_appears_your_device_does_not_support_wifi_direct">申し訳ありませんが、この端末はWi-Fi Directに対応していないようです。Mollyは、Wi-Fi Directを使って新しいAndroid端末を検出し、接続します。新しいAndroid端末でアカウントを復元するために、バックアップを作成することは可能です。</string>
+    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">Pollyが新しいAndroid端末を検出して接続するには、Wi-Fiが有効になっている必要があります。ただし、Wi-Fiネットワークに接続されている必要はありません。</string>
+    <string name="OldDeviceTransferSetup__sorry_it_appears_your_device_does_not_support_wifi_direct">申し訳ありませんが、この端末はWi-Fi Directに対応していないようです。Pollyは、Wi-Fi Directを使って新しいAndroid端末を検出し、接続します。新しいAndroid端末でアカウントを復元するために、バックアップを作成することは可能です。</string>
     <string name="OldDeviceTransferSetup__create_a_backup">バックアップを作成</string>
     <string name="OldDeviceTransferSetup__an_unexpected_error_occurred_while_attempting_to_connect_to_your_old_device">新しいAndroid端末への接続時に、予期しないエラーが発生しました。</string>
 
@@ -4271,7 +4271,7 @@
 
     <!-- DeviceTransferFragment -->
     <string name="DeviceTransfer__transferring_data">データを移行しています</string>
-    <string name="DeviceTransfer__keep_both_devices_near_each_other">端末同士を近づけてください。どちらの端末も電源を切らず、Mollyを開いたままにしてください。転送はエンドツーエンドで暗号化されます。</string>
+    <string name="DeviceTransfer__keep_both_devices_near_each_other">端末同士を近づけてください。どちらの端末も電源を切らず、Pollyを開いたままにしてください。転送はエンドツーエンドで暗号化されます。</string>
     <string name="DeviceTransfer__d_messages_so_far">%1$d件のメッセージ…</string>
     <!-- Filled in with total percentage of messages transferred -->
     <string name="DeviceTransfer__s_of_messages_so_far">%1$s%%転送完了</string>
@@ -4285,7 +4285,7 @@
     <!-- OldDeviceTransferInstructionsFragment -->
     <string name="OldDeviceTransferInstructions__transfer_account">アカウントの移行</string>
     <string name="OldDeviceTransferInstructions__first_bullet">1.</string>
-    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">新しいAndroid端末でMollyをダウンロードしてください</string>
+    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">新しいAndroid端末でPollyをダウンロードしてください</string>
     <string name="OldDeviceTransferInstructions__second_bullet">2.</string>
     <string name="OldDeviceTransferInstructions__tap_on_transfer_or_restore_account">"「アカウントの移行または復元」をタップしてください"</string>
     <string name="OldDeviceTransferInstructions__third_bullet">3.</string>
@@ -4366,7 +4366,7 @@
     <!-- GroupLinkBottomSheetDialogFragment -->
     <string name="GroupLinkBottomSheet_share_hint_requiring_approval">誰でもこのリンクから、グループの名前やアイコンを見たり、参加を申請できます。信頼できる人と共有してください。</string>
     <string name="GroupLinkBottomSheet_share_hint_not_requiring_approval">誰でもこのリンクから、グループの名前やアイコンを見たり、グループに参加できます。信頼できる人と共有してください。</string>
-    <string name="GroupLinkBottomSheet_share_via_signal">Molly経由で共有</string>
+    <string name="GroupLinkBottomSheet_share_via_signal">Polly経由で共有</string>
     <string name="GroupLinkBottomSheet_copy">コピー</string>
     <string name="GroupLinkBottomSheet_qr_code">QRコード</string>
     <string name="GroupLinkBottomSheet_share">共有</string>
@@ -4517,7 +4517,7 @@
     <string name="payment_info_card_about_mobilecoin">MobileCoinについて</string>
     <string name="payment_info_card_mobilecoin_is_a_new_privacy_focused_digital_currency">MobileCoinは、プライバシーを重視した新しいデジタル通貨です。</string>
     <string name="payment_info_card_adding_funds">入金</string>
-    <string name="payment_info_card_you_can_add_funds_for_use_in">ウォレットアドレスにMobileCoinを送信することで、Mollyで使う口座に入金できます。</string>
+    <string name="payment_info_card_you_can_add_funds_for_use_in">ウォレットアドレスにMobileCoinを送信することで、Pollyで使う口座に入金できます。</string>
     <string name="payment_info_card_cashing_out">出金</string>
     <string name="payment_info_card_you_can_cash_out_mobilecoin">MobileCoinを扱っている取引所では、その取引所のあなたの口座に振り込むだけで、いつでもMobileCoinを現金化することができます。</string>
     <string name="payment_info_card_hide_this_card">このカードを隠しますか？</string>
@@ -4538,12 +4538,12 @@
     <!-- DeactivateWalletFragment -->
     <string name="DeactivateWalletFragment__deactivate_wallet">ウォレットの停止</string>
     <string name="DeactivateWalletFragment__your_balance">あなたの残高</string>
-    <string name="DeactivateWalletFragment__its_recommended_that_you">決済機能を停止する前に、別のウォレットアドレスに残高を振り替えることをお勧めします。振り替えない残高は、決済機能を再開する場合、Mollyにリンクされたウォレットに残ります。</string>
+    <string name="DeactivateWalletFragment__its_recommended_that_you">決済機能を停止する前に、別のウォレットアドレスに残高を振り替えることをお勧めします。振り替えない残高は、決済機能を再開する場合、Pollyにリンクされたウォレットに残ります。</string>
     <string name="DeactivateWalletFragment__transfer_remaining_balance">残高を振り替える</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring">振り替えずに停止する</string>
     <string name="DeactivateWalletFragment__deactivate">停止する</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring_question">振り替えずに停止しますか？</string>
-    <string name="DeactivateWalletFragment__your_balance_will_remain">残高は、決済機能を再開する場合、Mollyにリンクされたウォレットに残ります。</string>
+    <string name="DeactivateWalletFragment__your_balance_will_remain">残高は、決済機能を再開する場合、Pollyにリンクされたウォレットに残ります。</string>
     <string name="DeactivateWalletFragment__error_deactivating_wallet">ウォレットの停止でエラーが発生しました。</string>
   <!-- Removed by excludeNonTranslatables <string name="DeactivateWalletFragment__learn_more__we_recommend_transferring_your_funds" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_deactivate</string> -->
 
@@ -4686,7 +4686,7 @@
     <string name="ChangeNumberConfirmFragment__edit_number">電話番号を編集</string>
 
     <!-- ChangeNumberRegistrationLockFragment -->
-    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Molly電話番号変更 - AndroidのPINに関するサポートが必要 (v2 PIN)</string>
+    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Polly電話番号変更 - AndroidのPINに関するサポートが必要 (v2 PIN)</string>
 
     <!-- ChangeNumberPinDiffersFragment -->
     <string name="ChangeNumberPinDiffersFragment__pins_do_not_match">PINが一致しません</string>
@@ -5237,7 +5237,7 @@
     <string name="MySupportPreference__checking_subscription">サブスクリプションを確認中…</string>
 
     <!-- Title of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__title">Mollyをアップデートしてください</string>
+    <string name="UpdateSignalExpiredDialog__title">Pollyをアップデートしてください</string>
     <!-- Message of dialog telling user they need to update signal as it expired -->
     <string name="UpdateSignalExpiredDialog__message">このバージョンの Polly は期限が切れています。引き続きご利用いただくために、Polly をアップデートしてください。</string>
     <!-- Button text of expiration dialog, will take user to update the app -->
@@ -5549,7 +5549,7 @@
     <!-- Donation receipts share PNG -->
     <string name="DonationReceiptDetailsFragment__share_receipt">領収書を共有</string>
     <!-- Donation receipts list end note -->
-    <string name="DonationReceiptListFragment__if_you_have">Mollyを再インストールすると、過去にした寄付の領収書を入手できなくなります。</string>
+    <string name="DonationReceiptListFragment__if_you_have">Pollyを再インストールすると、過去にした寄付の領収書を入手できなくなります。</string>
     <!-- Donation receipts document title -->
     <string name="DonationReceiptDetailsFragment__donation_receipt">寄付の領収書</string>
     <!-- Donation receipts amount title -->
@@ -6223,10 +6223,10 @@
     <string name="GatewaySelectorBottomSheet__ideal_wero">iDEAL | Wero</string>
 
     <!-- Dialog title for launching external intent -->
-    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">寄付を確認するためにMollyを離れますか？</string>
-    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">寄付を確認したら、Mollyに戻って寄付の手続きを完了させてください。</string>
+    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">寄付を確認するためにPollyを離れますか？</string>
+    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">寄付を確認したら、Pollyに戻って寄付の手続きを完了させてください。</string>
     <!-- Dialog message shown when leaving Signal to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">%1$sに転送されます。寄付を確認したら、Mollyに戻って寄付の手続きを完了させてください。</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">%1$sに転送されます。寄付を確認したら、Pollyに戻って寄付の手続きを完了させてください。</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
@@ -6679,7 +6679,7 @@
     <!-- Title of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
     <string name="TurnOnSignalBackups__title">Signalセキュアバックアップを有効にする</string>
     <!-- Body of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
-    <string name="TurnOnSignalBackups__body">スマートフォンを買い替えたり、Mollyを再インストールしてもメッセージを失うことはありません。</string>
+    <string name="TurnOnSignalBackups__body">スマートフォンを買い替えたり、Pollyを再インストールしてもメッセージを失うことはありません。</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will take the user to the flow to enable backups -->
     <string name="TurnOnSignalBackups__turn_on">有効にする</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will simply dismiss the megaphone -->
@@ -6740,27 +6740,27 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">すべての設定が完了しています。今すぐバックアップを開始しましょう。</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">これにはしばらく時間がかかる可能性があります。バックアップ中でも、通常通りMollyを使用できます。</string>
+    <string name="BackupSetupCompleteBottomSheet__body">これにはしばらく時間がかかる可能性があります。バックアップ中でも、通常通りPollyを使用できます。</string>
     <!-- Label for the optimize storage toggle -->
-    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Mollyのストレージの最適化</string>
+    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Pollyのストレージの最適化</string>
     <!-- Subtitle for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_subtitle">過去のメディアはオフロードされますが、バックアップからいつでもダウンロードできます。</string>
     <!-- Primary button on the setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__back_up_now">いますぐバックアップする</string>
 
     <!-- Title of a megaphone shown to prompt the user to open Signal on their primary device -->
-    <string name="InactivePrimary__title">ご利用のスマートフォンでMollyを開いてください</string>
+    <string name="InactivePrimary__title">ご利用のスマートフォンでPollyを開いてください</string>
     <!-- Body of a megaphone shown to prompt the user to open Signal on their primary device -->
-    <string name="InactivePrimary__body">アカウントをアクティブに保つには、メイン端末/スマートフォンでMollyを開きます。</string>
+    <string name="InactivePrimary__body">アカウントをアクティブに保つには、メイン端末/スマートフォンでPollyを開きます。</string>
     <!-- Button of a megaphone shown to prompt the user to open Signal on their primary device that will navigate to a support page -->
     <string name="InactivePrimary__learn_more">詳しく見る</string>
     <!-- Button of a megaphone shown to prompt the user to open Signal on their primary device that will snooze the megaphone -->
     <string name="InactivePrimary__got_it">わかりました</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"バックアップを復元するには、新しいMollyをインストールしてください。その後アプリを開き、「バックアップを復元する」をタップしてバックアップファイルの場所を指定します。"</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"バックアップを復元するには、新しいPollyをインストールしてください。その後アプリを開き、「バックアップを復元する」をタップしてバックアップファイルの場所を指定します。"</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Signal storage" is enabled, warning that optimized media won\'t be included -->
-    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">「Mollyのストレージの最適化」がオンになっています。端末内バックアップのすべてのメディアを含めたい場合は、この設定をオフにしてください。</string>
+    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">「Pollyのストレージの最適化」がオンになっています。端末内バックアップのすべてのメディアを含めたい場合は、この設定をオフにしてください。</string>
     <!-- Dialog action that takes the user to the "Optimize Signal storage" setting -->
     <string name="OnDeviceBackupsScreen__view_setting">設定を表示</string>
     <!-- Dialog action to proceed with turning on on-device backups without turning off "Optimize Signal storage" -->
@@ -6849,7 +6849,7 @@
     <!-- Dialog title for invalid phone number -->
     <string name="FindByActivity__invalid_phone_number">無効な電話番号</string>
     <!-- Dialog title when phone number is not a registered signal user -->
-    <string name="FindByActivity__invite_to_signal">Mollyへの招待</string>
+    <string name="FindByActivity__invite_to_signal">Pollyへの招待</string>
     <!-- Dialog title when username is not found -->
     <string name="FindByActivity__username_not_found">ユーザーネームが見つかりませんでした</string>
     <!-- Dialog body for invalid username. Placeholder is the entered username. -->
@@ -6984,7 +6984,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">バックアップのサブスクリプションを有効化することができませんでした</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">エラーが発生し、バックアップを完了できませんでした。Mollyが最新のバージョンであることをご確認の上もう一度お試しください。この問題が解決しない場合は、サポートにお問い合わせください。</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">エラーが発生し、バックアップを完了できませんでした。Pollyが最新のバージョンであることをご確認の上もう一度お試しください。この問題が解決しない場合は、サポートにお問い合わせください。</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">エラーが発生し、バックアップを完了できませんでした。この問題が解決しない場合は、サポートにお問い合わせください。</string>
     <!-- Dialog action button that will allow you to check for any Signal version updates -->
@@ -7066,7 +7066,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">前回のバックアップは完了していません。ご利用中のスマートフォンがWi-Fiに接続されている事をご確認の上、「今すぐバックアップを実行する」をタップしてもう一度お試しください。</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Signal -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">前回のバックアップは完了していません。Mollyが最新のバージョンであることをご確認の上もう一度お試しください。</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">前回のバックアップは完了していません。Pollyが最新のバージョンであることをご確認の上もう一度お試しください。</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">メッセージ数が保存容量の上限を超えています。いくつかのメッセージを削除して、もう一度お試しください。</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7270,7 +7270,7 @@
     <!-- Displays the date the subscription expired. Placeholder is the date. -->
     <string name="RemoteBackupsSettingsFragment__expired_on_s">有効期限：%1$s</string>
     <!-- Displayed at the top of the screen when no backup is currently enabled -->
-    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">メッセージ履歴をバックアップしておくと、電話を買い替えたり、Mollyを再インストールしたりしてもデータが失われることはありません。</string>
+    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">メッセージ履歴をバックアップしておくと、電話を買い替えたり、Pollyを再インストールしたりしてもデータが失われることはありません。</string>
     <!-- Section header for other ways to back up -->
     <string name="RemoteBackupsSettingsFragment__other_ways_to_backup">その他のバックアップ方法</string>
     <!-- Row title for performing on-device backup -->
@@ -7499,7 +7499,7 @@
     <!-- Screen body shown when upgrading on-device backups to a new recovery key (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__local_backup_upgrade_description_bold">このキーは、端末内バックアップキーに置き換わります。</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 1). -->
-    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">回復キーは64文字のコードで、Mollyを再インストールした際には、このコードを使ってバックアップを復元することができます。</string>
+    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">回復キーは64文字のコードで、Pollyを再インストールした際には、このコードを使ってバックアップを復元することができます。</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description_bold">これは、端末内回復キーと同じです。</string>
     <!-- Screen body shown when enabling on-device backups while Signal Secure Backups are already enabled (part 2, bolded). -->
@@ -7537,7 +7537,7 @@
     <!-- Dialog message shown when there is an error saving the recovery key because no compatible password manager was detected. -->
     <string name="MessageBackupsKeyRecordScreen__missing_password_manager_message">パスワードマネージャーが設定されていないか、使用しているパスワードマネージャーがサポートされていません。</string>
     <!-- Dialog message shown when there is an error saving the recovery key because the user previously chose not to save Signal passwords to their password manager. -->
-    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">以前、MollyのパスワードをGoogleパスワードマネージャーに保存しないことを選択しています。Googleパスワードマネージャーの設定で、「不承認のサイトとアプリ」からMollyを削除して、もう一度試してみてください。</string>
+    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">以前、PollyのパスワードをGoogleパスワードマネージャーに保存しないことを選択しています。Googleパスワードマネージャーの設定で、「不承認のサイトとアプリ」からPollyを削除して、もう一度試してみてください。</string>
     <!-- Label for a button that navigates to the device settings -->
     <string name="MessageBackupsKeyRecordScreen__go_to_settings">設定へ</string>
     <!-- Action button label -->
@@ -7545,7 +7545,7 @@
     <!-- Bottom sheet title -->
     <string name="MessageBackupsKeyRecordScreen__keep_your_key_safe">キーの取り扱いは厳重にしてください</string>
     <!-- Bottom sheet subtitle -->
-    <string name="MessageBackupsKeyRecordScreen__signal_will_not">キーを紛失した場合、Mollyはバックアップの復元をサポートできません。保管は安全な場所でおこない、第三者と共有しないでください。</string>
+    <string name="MessageBackupsKeyRecordScreen__signal_will_not">キーを紛失した場合、Pollyはバックアップの復元をサポートできません。保管は安全な場所でおこない、第三者と共有しないでください。</string>
     <!-- Sheet action button label -->
     <string name="MessageBackupsKeyRecordScreen__continue">続行</string>
     <!-- Sheet secondary action button label -->
@@ -7555,13 +7555,13 @@
     <!-- Dialog title for confirming you need to disable optimized storage and download media to rotate AEP key -->
     <string name="MessageBackupsKeyRecordScreen__download_media">メディアをダウンロードする</string>
     <!-- Dialog body for confirming you need to disable optimized storage and download media to rotate AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">新しい回復キーを作成するには、「Mollyのストレージを最適化」をオフにしてメディアがダウンロードされるまでお待ちください。ダウンロード完了後、新しいキーを作成できます。</string>
+    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">新しい回復キーを作成するには、「Pollyのストレージを最適化」をオフにしてメディアがダウンロードされるまでお待ちください。ダウンロード完了後、新しいキーを作成できます。</string>
     <!-- Action label to turn off optimized storage and download media -->
     <string name="MessageBackupsKeyRecordScreen__turn_off_and_download">最適化をオフにしてダウンロードする</string>
     <!-- Bottom Sheet title for creating a new AEP key -->
     <string name="MessageBackupsKeyRecordScreen__create_a_new_backup_key">新しいリカバリーキーを作成する</string>
     <!-- Bottom Sheet body for creating a new AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">新しいキーを作成する必要があるのは、第三者にあなたのキーを知られた場合だけです。メディアを含むバックアップを再アップロードする必要があります。「Mollyのストレージを最適化」をオンにしている場合は、まずオフロードされたメディアをダウンロードする必要があります。</string>
+    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">新しいキーを作成する必要があるのは、第三者にあなたのキーを知られた場合だけです。メディアを含むバックアップを再アップロードする必要があります。「Pollyのストレージを最適化」をオンにしている場合は、まずオフロードされたメディアをダウンロードする必要があります。</string>
     <!-- Dialog title shown when user attempts to exit backup setup before completion -->
     <string name="MessageBackupsKeyRecordScreen__exit_backup_setup">バックアップの設定を終了しますか？</string>
     <!-- Dialog body warning user that backup setup is incomplete -->
@@ -7712,7 +7712,7 @@
     <!-- Old device Transfer account bottom sheet dialog body -->
     <string name="TransferAccount_continue_on_your_other_device_details">引き続き、他の端末でアカウントの移行をおこなってください。</string>
     <!-- Old device Transfer account error dialog body shown when the new device is too old to accept an account that has no phone number -->
-    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">移行しようとした端末のバージョンが古すぎます。その端末でMollyをアップデートしてからもう一度お試しください。</string>
+    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">移行しようとした端末のバージョンが古すぎます。その端末でPollyをアップデートしてからもう一度お試しください。</string>
 
     <!-- Prepare Device screen title for quick restore flow -->
     <string name="PrepareDevice_title">端末の準備をしましょう</string>
@@ -7790,7 +7790,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">バックアップストレージがいっぱいです</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">バックアップストレージの上限に達しました。チャットやメディアのバックアップを続けるには、Mollyの空き容量を増やしてください。</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">バックアップストレージの上限に達しました。チャットやメディアのバックアップを続けるには、Pollyの空き容量を増やしてください。</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">バックアップに失敗しました</string>
     <!-- Notification body for when initial backup failed -->
@@ -8074,7 +8074,7 @@
     <string name="CouldNotCompleteBackupRestoreSheet__body_error">エラーが発生してバックアップを復元できませんでした。復元中にバックアップフォルダが端末上で移動した可能性があります。</string>
 
     <!-- Body of the sheet shown when a local backup restore could not be completed, explaining how to try again -->
-    <string name="CouldNotCompleteBackupRestoreSheet__body_retry">もう一度試すには、この端末でMollyをアンインストールしてから再度インストールし、「復元または移行」を選択してください。</string>
+    <string name="CouldNotCompleteBackupRestoreSheet__body_retry">もう一度試すには、この端末でPollyをアンインストールしてから再度インストールし、「復元または移行」を選択してください。</string>
 
     <!-- Button on the sheet shown when a local backup restore could not be completed, opening a support article about it -->
     <string name="CouldNotCompleteBackupRestoreSheet__learn_more">詳しく見る</string>
@@ -8233,7 +8233,7 @@
     <!-- Context menu entry that copies a shared contact detail to the clipboard -->
     <string name="SharedContactDetailsScreen__copy">コピー</string>
     <!-- Row that invites a shared contact who is not yet on Signal -->
-    <string name="SharedContactDetailsScreen__invite_to_signal">Mollyへの招待</string>
+    <string name="SharedContactDetailsScreen__invite_to_signal">Pollyへの招待</string>
     <!-- Row that saves a shared contact into the device address book -->
     <string name="SharedContactDetailsScreen__add_to_phone_contacts">電話の連絡先に追加する</string>
     <!-- Row that adds a shared contact to a Signal group -->
@@ -8245,14 +8245,14 @@
     <!-- Toast shown when there is no map app to open a shared address in -->
     <string name="SharedContactDetailsScreen__couldnt_open_maps">地図を開けませんでした</string>
     <!-- Subject line of an email invitation to Signal -->
-    <string name="SharedContactDetailsScreen__join_me_on_signal">一緒にMollyに参加しましょう</string>
+    <string name="SharedContactDetailsScreen__join_me_on_signal">一緒にPollyに参加しましょう</string>
 
     <!-- Title of the bottom sheet that confirms the user wants a brand new recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__reset_your_recovery_key">回復キーのリセット</string>
     <!-- First paragraph of the bottom sheet body, explaining what a reset does. -->
     <string name="ResetRecoveryKeyBottomSheet__resetting_your_recovery_key_will_create_a_new_key">回復キーをリセットすると、Signal Login用の新しいキーが作成されます。この操作が必要になるのは、第三者にあなたのキーを知られた場合だけです。</string>
     <!-- Second paragraph of the bottom sheet body, explaining what a reset means for backups. -->
-    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">バックアップが有効になっている場合は、メディアを含めてバックアップを再度アップロードする必要があります。「Mollyのストレージを最適化」をオンにしている場合は、まずオフロードされたメディアをダウンロードする必要があります。</string>
+    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">バックアップが有効になっている場合は、メディアを含めてバックアップを再度アップロードする必要があります。「Pollyのストレージを最適化」をオンにしている場合は、まずオフロードされたメディアをダウンロードする必要があります。</string>
     <!-- Bottom sheet action that continues on to reset the recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__continue">続行</string>
     <!-- Dialog body shown when the recovery key change limit is exhausted and the user does not have backups enabled. -->

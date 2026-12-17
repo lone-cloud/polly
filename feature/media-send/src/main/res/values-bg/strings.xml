@@ -60,13 +60,13 @@
   <!-- Accessibility description for the button that leaves media selection and opens the camera. -->
   <string name="MediaSelectScreen__go_to_camera">Към камерата</string>
   <!-- Message shown in place of the gallery when the user has not granted permission to read their photos and videos. -->
-  <string name="MediaSelectScreen__signal_needs_permission_to_show_your_photos_and_videos">Molly има нужда от разрешение, за да показва вашите снимки и видеа</string>
+  <string name="MediaSelectScreen__signal_needs_permission_to_show_your_photos_and_videos">Polly има нужда от разрешение, за да показва вашите снимки и видеа</string>
   <!-- Label for the button that asks the system for permission to read the user\'s photos and videos. -->
   <string name="MediaSelectScreen__allow_access">Разрешаване на достъп</string>
   <!-- Message shown in place of the gallery when the user only shared selected photos with Signal and none of them can be shown. -->
-  <string name="MediaSelectScreen__no_photos_or_videos_found">Няма намерени снимки или видеоклипове. Molly има достъп само до снимки и видеоклипове, които сте избрали.</string>
+  <string name="MediaSelectScreen__no_photos_or_videos_found">Няма намерени снимки или видеоклипове. Polly има достъп само до снимки и видеоклипове, които сте избрали.</string>
   <!-- Reminder shown above the gallery when the user only shared selected photos with Signal. -->
-  <string name="MediaSelectScreen__signal_has_limited_access">Molly има ограничен достъп до снимки или видеоклипове</string>
+  <string name="MediaSelectScreen__signal_has_limited_access">Polly има ограничен достъп до снимки или видеоклипове</string>
   <!-- Label for the button that opens the menu for changing which photos and videos Signal can see. -->
   <string name="MediaSelectScreen__manage">Управление</string>
   <!-- Menu option that re-opens the system picker so the user can share more photos and videos with Signal. -->
@@ -78,7 +78,7 @@
   <!-- Subtitle of the sheet shown when the permission to read photos and videos has been permanently denied, introducing the steps that follow. -->
   <string name="MediaSelectScreen__to_show_photos_and_videos">За показване на снимки и видеа:</string>
   <!-- Snackbar shown when the user denies the permission to read their photos and videos. -->
-  <string name="MediaSelectScreen__signal_needs_access_to_show_your_photos_and_videos">Molly има нужда от достъп, за да показва вашите снимки и видеа.</string>
+  <string name="MediaSelectScreen__signal_needs_access_to_show_your_photos_and_videos">Polly има нужда от достъп, за да показва вашите снимки и видеа.</string>
 
   <!-- Label for the button that switches the capture screen to taking a photo. -->
   <string name="MediaCaptureScreen__photo">Снимка</string>
@@ -137,23 +137,23 @@
   <!-- Dialog title asking users for microphone permission -->
   <string name="CameraXFragment_allow_access_microphone">Разрешаване на достъп до микрофона ви</string>
   <!-- Text explaining why Signal needs camera access in order to take photos and videos -->
-  <string name="CameraXFragment_to_capture_photos_and_video_allow_camera">За да прави снимки и видеа, Molly се нуждае от достъп до камерата ви.</string>
+  <string name="CameraXFragment_to_capture_photos_and_video_allow_camera">За да прави снимки и видеа, Polly се нуждае от достъп до камерата ви.</string>
   <!-- Text explaining why Signal needs camera and microphone access in order to take photos and videos -->
-  <string name="CameraXFragment_to_capture_photos_and_video_allow_camera_microphone">За да правите снимки и видеоклипове, разрешете на Molly достъп до камерата и микрофона.</string>
+  <string name="CameraXFragment_to_capture_photos_and_video_allow_camera_microphone">За да правите снимки и видеоклипове, разрешете на Polly достъп до камерата и микрофона.</string>
   <!-- Text explaining why Signal needs microphone access to take videos -->
-  <string name="CameraXFragment_to_capture_videos_with_sound">За да снимате видеоклипове със звук, разрешете на Molly достъп до вашия микрофон.</string>
+  <string name="CameraXFragment_to_capture_videos_with_sound">За да снимате видеоклипове със звук, разрешете на Polly достъп до вашия микрофон.</string>
   <!-- Text explaining why Signal needs camera access to scan QR codes -->
-  <string name="CameraXFragment_to_scan_qr_code_allow_camera">За да сканирате QR код, разрешете на Molly достъп до камерата.</string>
+  <string name="CameraXFragment_to_scan_qr_code_allow_camera">За да сканирате QR код, разрешете на Polly достъп до камерата.</string>
   <!-- Toast dialog explaining why Signal needs camera permissions when capturing photos -->
-  <string name="CameraXFragment_signal_needs_camera_access_capture_photos">Molly се нуждае от достъп до камерата, за да прави снимки</string>
+  <string name="CameraXFragment_signal_needs_camera_access_capture_photos">Polly се нуждае от достъп до камерата, за да прави снимки</string>
   <!-- Toast dialog explaining why Signal needs camera permissions when scanning QR codes -->
-  <string name="CameraXFragment_signal_needs_camera_access_scan_qr_code">Molly се нуждае от достъп до камерата, за да сканира QR кодове</string>
+  <string name="CameraXFragment_signal_needs_camera_access_scan_qr_code">Polly се нуждае от достъп до камерата, за да сканира QR кодове</string>
   <!-- Toast dialog explaining why Signal needs microphone permissions -->
-  <string name="CameraXFragment_signal_needs_microphone_access_video">Molly се нуждае от достъп до микрофона, за да заснема видео</string>
+  <string name="CameraXFragment_signal_needs_microphone_access_video">Polly се нуждае от достъп до микрофона, за да заснема видео</string>
   <!-- Dialog description that explains the steps needed to give camera permission -->
-  <string name="CameraXFragment_to_capture_photos">За да правите снимки в Molly:</string>
+  <string name="CameraXFragment_to_capture_photos">За да правите снимки в Polly:</string>
   <!-- Dialog description that explains the steps needed to give camera and microphone permission -->
-  <string name="CameraXFragment_to_capture_photos_videos">За да правите снимки и видеоклипове в Molly:</string>
+  <string name="CameraXFragment_to_capture_photos_videos">За да правите снимки и видеоклипове в Polly:</string>
   <!-- Dialog description that explains the steps needed to give microphone permission -->
   <string name="CameraXFragment_to_capture_videos">За да снимате видеоклипове със звук:</string>
   <!-- Dialog description that explains the steps needed to give Signal camera permissions -->
@@ -167,7 +167,7 @@
   <!-- Accessibility label for the camera toggle that keeps the camera open after each capture so several photos or videos can be taken in a row -->
   <string name="CameraXFragment_multi_capture">Заснемане на няколко</string>
   <!-- Displayed in a permissions dialog when the user has denied access to hardware for image and video capture. -->
-  <string name="CameraXFragment_signal_needs_the_recording_permissions_to_capture_video">Molly се нуждае от достъп до микрофон, за да заснеме видео, но той е отказан. Моля, отидете в настройки и изберете \"Достъп\" и активирайте \"Микрофон\" и \"Камера\".</string>
+  <string name="CameraXFragment_signal_needs_the_recording_permissions_to_capture_video">Polly се нуждае от достъп до микрофон, за да заснеме видео, но той е отказан. Моля, отидете в настройки и изберете \"Достъп\" и активирайте \"Микрофон\" и \"Камера\".</string>
 
   <!-- Displayed when there is an error capturing video -->
   <string name="MediaSendViewModel__error_recording_video">Грешка в записването на видеото</string>
@@ -210,7 +210,7 @@
         <item quantity="other">%1$d елемента са настроени на стандартно качество</item>
     </plurals>
   <!-- Message shown when saving the media being edited requires the storage permission, but that permission has been permanently denied by the user. -->
-  <string name="MediaSendViewModel__signal_needs_the_storage_permission">Molly се нуждае от достъп до хранилището, за да може да запазва на него, но той му е отказан. Моля, отидете в настройки в менюто и изберете \"Разрешения\" и \"Хранилище\".</string>
+  <string name="MediaSendViewModel__signal_needs_the_storage_permission">Polly се нуждае от достъп до хранилището, за да може да запазва на него, но той му е отказан. Моля, отидете в настройки в менюто и изберете \"Разрешения\" и \"Хранилище\".</string>
   <!-- Message shown when the user disables audio on a video -->
   <string name="MediaSendViewModel__video_will_be_sent_without_audio">Видеото ще бъде изпратено без звук</string>
 
@@ -231,7 +231,7 @@
   <!-- The title of a dialog shown when the user scanned a transfer QR code from a device that is too old to accept their account. -->
   <string name="ReRegistrationScannedDialog__transfer_failed_title">Неуспешен трансфер на акаунт</string>
   <!-- The body of a dialog shown when the user scanned a transfer QR code from a device that is too old to accept their account. -->
-  <string name="ReRegistrationScannedDialog__the_device_you_are_transferring_to_is_out_of_date">Устройството, към което трансферирате, е остаряло. Актуализирайте Molly на това устройство и опитайте отново.</string>
+  <string name="ReRegistrationScannedDialog__the_device_you_are_transferring_to_is_out_of_date">Устройството, към което трансферирате, е остаряло. Актуализирайте Polly на това устройство и опитайте отново.</string>
 
     <!-- Gif label displayed in a pill in the editor specifying the type of media being sent. -->
     <plurals name="MediaEditScreen__gif">

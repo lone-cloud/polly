@@ -95,7 +95,7 @@
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">Ak chcete odoslať svoju polohu:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Povoľte Mollyu prístup na odoslanie vašej polohy.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Povoľte Pollyu prístup na odoslanie vašej polohy.</string>
     <!-- Toast text explaining Signal\'s need for location access -->
     <string name="AttachmentManager_signal_needs_location_access">Polly potrebuje prístup, aby mohol odoslať vašu aktuálnu polohu.</string>
     <!-- Dialog title asking users for gallery storage permission -->
@@ -265,7 +265,7 @@
     <string name="ClientDeprecatedActivity_update">Aktualizovať</string>
     <string name="ClientDeprecatedActivity_dont_update">Neaktualizovať</string>
     <string name="ClientDeprecatedActivity_warning">Varovanie</string>
-    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">Vaša verzia Mollyu je zastaraná. Môžete si pozrieť históriu svojich správ, ale nebudete môcť správy ďalej odosielať a prijímať, až kým si aplikáciu neaktualizujete na novšiu verziu.</string>
+    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">Vaša verzia Pollyu je zastaraná. Môžete si pozrieť históriu svojich správ, ale nebudete môcť správy ďalej odosielať a prijímať, až kým si aplikáciu neaktualizujete na novšiu verziu.</string>
 
     <!-- ClockSkewActivity -->
     <!-- Title of the full-screen dialog shown when the device clock is too far off from the real time -->
@@ -435,7 +435,7 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">Ak chcete odosielať hlasové správy:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Ak chcete odoslať hlasové správy, povoľte Mollyu prístup k mikrofónu.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Ak chcete odoslať hlasové správy, povoľte Pollyu prístup k mikrofónu.</string>
     <!-- Toast text explaining Signal\'s need for microphone access -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Polly potrebuje na nahratie hlasovej správy prístup k mikrofónu.</string>
     <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Polly potrebuje prístup k mikrofónu aby mohol posielať zvukové správy, ale prístup bol natrvalo zakázaný. Prosím v nastaveniach aplikácií zvoľte \"Oprávnenia\", a povoľte \"Mikrofón\".</string>
@@ -458,7 +458,7 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">Ak chcete začať hovor:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Ak chcete začať hovor, povoľte Mollyu prístup k mikrofónu.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Ak chcete začať hovor, povoľte Pollyu prístup k mikrofónu.</string>
     <!-- Toast text explaining Signal\'s need for microphone access for a voice call -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Polly potrebuje na začatie hovoru prístup k mikrofónu.</string>
 
@@ -474,11 +474,11 @@
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">Signal už nepodporuje odosielanie SMS správ. Ak chcete konverzáciu zachovať tu, pozvite používateľa %1$s, aby sa pripojil k Signalu.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Signal -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Táto osoba už nepoužíva Polly. Ak chcete pokračovať v konverzácii, pozvite používateľa, aby sa pripojil k Mollyu.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Táto osoba už nepoužíva Polly. Ak chcete pokračovať v konverzácii, pozvite používateľa, aby sa pripojil k Pollyu.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Signal -->
     <string name="ConversationActivity__this_person_is_not_using_signal">Táto osoba nepoužíva Signal. Ak chcete pokračovať v konverzácii, pozvite používateľa, aby sa pripojil.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__invite_to_signal">Pozvať do Mollyu</string>
+    <string name="ConversationActivity__invite_to_signal">Pozvať do Pollyu</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
     <string name="ConversationFragment_cannot_record_voice_message_during_call">Počas hovoru nie je možné nahrávať hlasovú správu.</string>
 
@@ -908,7 +908,7 @@
     <string name="BackupsPreferenceFragment__test_your_backup_passphrase">Otestujte svoje heslo pre zálohy a overte, či sa zhoduje</string>
     <string name="BackupsPreferenceFragment__turn_on">Zapnúť zálohy</string>
     <string name="BackupsPreferenceFragment__turn_off">Vypnúť</string>
-    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Pre obnovenie zálohy nainštalujte novú kópiu Mollyu. Otvorte aplikáciu a ťuknite na \"Obnoviť zálohu\", potom nájdite cestu k súboru so zálohou. %1$s"</string>
+    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Pre obnovenie zálohy nainštalujte novú kópiu Pollyu. Otvorte aplikáciu a ťuknite na \"Obnoviť zálohu\", potom nájdite cestu k súboru so zálohou. %1$s"</string>
     <string name="BackupsPreferenceFragment__learn_more">Dozvedieť sa viac</string>
     <string name="BackupsPreferenceFragment__in_progress">Prebieha…</string>
     <!-- Status text shown in backup preferences when verifying a backup -->
@@ -1110,7 +1110,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">Dokončite prepojenie na druhom zariadení</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">Dokončite prepojenie Mollyu na vašom druhom zariadení.</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">Dokončite prepojenie Pollyu na vašom druhom zariadení.</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">Prepojenie zariadenia zlyhalo</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1155,10 +1155,10 @@
 
     <!-- DozeReminder -->
     <string name="DozeReminder_optimize_for_missing_play_services">Optimalizovať pre chýbajúce služby Google Play</string>
-    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Toto zariadenie nepodporuje služby Google Play. Ťuknite pre vypnutie systémovej optimalizácie batérie, ktorá zabraňuje Mollyu prijímať správy v neaktívnom stave.</string>
+    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Toto zariadenie nepodporuje služby Google Play. Ťuknite pre vypnutie systémovej optimalizácie batérie, ktorá zabraňuje Pollyu prijímať správy v neaktívnom stave.</string>
 
     <!-- ExpiredBuildReminder -->
-    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">Táto verzia Mollyu vypršala. Pre odosielanie a príjem ďalších správ ju aktualizujte.</string>
+    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">Táto verzia Pollyu vypršala. Pre odosielanie a príjem ďalších správ ju aktualizujte.</string>
     <string name="ExpiredBuildReminder_update_now">Aktualizovať teraz</string>
 
     <!-- A message in a banner shown at the top of the screen indicating that the user must upgrade their device to use signal. -->
@@ -1167,7 +1167,7 @@
     <!-- Title of notification telling users to update Signal -->
     <string name="DeprecatedNotificationJob_update_signal">Aktualizujte Polly</string>
     <!-- Message body of notification telling users that this current version of Signal has expired. If pressed, we will direct them to the website APK or PlayStore page -->
-    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Táto verzia Mollyu vypršala. Ak chcete odosielať a prijímať ďalšie správy, ťuknite a aktualizujte aplikáciu.</string>
+    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Táto verzia Pollyu vypršala. Ak chcete odosielať a prijímať ďalšie správy, ťuknite a aktualizujte aplikáciu.</string>
 
     <!-- PendingGroupJoinRequestsReminder -->
     <plurals name="PendingGroupJoinRequestsReminder_d_pending_member_requests">
@@ -2062,7 +2062,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Už nemôžete odosielať SMS správy prostredníctvom Mollyu. Ak chcete konverzáciu zachovať tu, pozvite používateľa %1$s, aby sa pripojil k Mollyu.</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Už nemôžete odosielať SMS správy prostredníctvom Pollyu. Ak chcete konverzáciu zachovať tu, pozvite používateľa %1$s, aby sa pripojil k Pollyu.</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">Platba: %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -2187,12 +2187,12 @@
     <string name="DeviceProvisioningActivity_link_a_signal_device">Pridať zariadenie so Signalom?</string>
     <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Ak chcete prepojiť počítač alebo iPad s týmto Signal účtom, prejdite na Prepojené zariadenia, ťuknite na „Prepojiť nové zariadenie“ a znova naskenujte QR kód. Uistite sa, že skenujete iba QR kódy priamo z aplikácie Signal.</string>
 
-    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">Táto verzia Mollyu dnes vyprší. Aktualizujte ju na najnovšiu verziu.</string>
+    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">Táto verzia Pollyu dnes vyprší. Aktualizujte ju na najnovšiu verziu.</string>
     <plurals name="OutdatedBuildReminder_your_version_of_signal_will_expire_in_n_days">
-        <item quantity="one">Táto verzia Mollyu vyprší zajtra. Aktualizujte ju na najnovšiu verziu.</item>
-        <item quantity="few">Táto verzia Mollyu vyprší za %1$d dni. Aktualizujte ju na najnovšiu verziu.</item>
-        <item quantity="many">Táto verzia Mollyu vyprší za %1$d dňa. Aktualizujte ju na najnovšiu verziu.</item>
-        <item quantity="other">Táto verzia Mollyu vyprší za %1$d dní. Aktualizujte ju na najnovšiu verziu.</item>
+        <item quantity="one">Táto verzia Pollyu vyprší zajtra. Aktualizujte ju na najnovšiu verziu.</item>
+        <item quantity="few">Táto verzia Pollyu vyprší za %1$d dni. Aktualizujte ju na najnovšiu verziu.</item>
+        <item quantity="many">Táto verzia Pollyu vyprší za %1$d dňa. Aktualizujte ju na najnovšiu verziu.</item>
+        <item quantity="other">Táto verzia Pollyu vyprší za %1$d dní. Aktualizujte ju na najnovšiu verziu.</item>
     </plurals>
 
     <!-- PassphrasePromptActivity -->
@@ -2384,11 +2384,11 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">Povoľte prístup k fotoaparátu</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Ak chcete začať hovor alebo sa k nemu pripojiť, povoľte Mollyu prístup k vášmu fotoaparátu a mikrofónu.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Ak chcete začať hovor alebo sa k nemu pripojiť, povoľte Pollyu prístup k vášmu fotoaparátu a mikrofónu.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">Ak chcete začať hovor alebo sa k nemu pripojiť, povoľte Mollyu prístup k vášmu mikrofónu.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">Ak chcete začať hovor alebo sa k nemu pripojiť, povoľte Pollyu prístup k vášmu mikrofónu.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Pre zapnutie videa povoľte Mollyu prístup k fotoaparátu.</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Pre zapnutie videa povoľte Pollyu prístup k fotoaparátu.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
     <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Polly potrebuje na začatie hovoru alebo na pripojenie sa k nemu prístup k mikrofónu.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
@@ -2747,7 +2747,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">Pridať medzi kontakty</string>
-    <string name="SharedContactView_invite_to_signal">Pozvať do Mollyu</string>
+    <string name="SharedContactView_invite_to_signal">Pozvať do Pollyu</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">Správa</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -3050,8 +3050,8 @@
     <string name="ThreadRecord_blocked_group">Zablokovaný</string>
 
     <!-- ApkUpdateNotifications -->
-    <string name="ApkUpdateNotifications_prompt_install_title">Aktualizácia Mollyu</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">K dispozícii je nová verzia Mollyu. Ťuknutím aktualizujte.</string>
+    <string name="ApkUpdateNotifications_prompt_install_title">Aktualizácia Pollyu</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">K dispozícii je nová verzia Pollyu. Ťuknutím aktualizujte.</string>
     <string name="ApkUpdateNotifications_failed_general_title">Polly sa nepodarilo aktualizovať</string>
     <string name="ApkUpdateNotifications_failed_general_body">Skúsime to znova neskôr.</string>
     <string name="ApkUpdateNotifications_auto_update_success_title">Polly bol úspešne aktualizovaný</string>
@@ -3378,7 +3378,7 @@
 
     <!-- UnauthorizedReminder -->
     <!-- Message shown in a reminder banner when the user\'s device is no longer registered -->
-    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Toto zariadenie už nie je registrované. Dôvodom je pravdepodobne to, že ste svoje telefónne číslo zaregistrovali v Mollyi na inom zariadení.</string>
+    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Toto zariadenie už nie je registrované. Dôvodom je pravdepodobne to, že ste svoje telefónne číslo zaregistrovali v Pollyi na inom zariadení.</string>
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">Znova zaregistrujte zariadenie</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
@@ -3433,7 +3433,7 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">Zopakujte nové heslo</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Pozvať do Mollyu</string>
+    <string name="contact_selection_activity__invite_to_signal">Pozvať do Pollyu</string>
     <string name="contact_selection_activity__new_group">Nová skupina</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">Obnoviť kontakty</string>
@@ -3965,7 +3965,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">Predstavujeme platby</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Pomocou Mollyu môžete odosielať a prijímať MobileCoin, novú digitálnu menu zameranú na súkromie. Ak chcete začať, spustite aktiváciu.</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Pomocou Pollyu môžete odosielať a prijímať MobileCoin, novú digitálnu menu zameranú na súkromie. Ak chcete začať, spustite aktiváciu.</string>
     <string name="PaymentsHomeFragment__activate_payments">Aktivovať platby</string>
     <string name="PaymentsHomeFragment__activating_payments">Aktivujú sa platby…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">Obnovte platobný účet</string>
@@ -4521,7 +4521,7 @@
     <string name="RegistrationActivity_call_me_instead_available_in">Zavolajte mi (%1$02d:%2$02d)</string>
     <!--    Countdown to when the user can request a new SMS code during registration.-->
     <string name="RegistrationActivity_resend_sms_available_in">Znova odoslať kód (%1$02d:%2$02d)</string>
-    <string name="RegistrationActivity_code_support_subject">Registrácia v Mollyi – Overovací kód pre Android</string>
+    <string name="RegistrationActivity_code_support_subject">Registrácia v Pollyi – Overovací kód pre Android</string>
     <string name="RegistrationActivity_incorrect_code">Nesprávny kód</string>
     <string name="BackupUtil_never">Nikdy</string>
     <!-- Subtext below last backup time when we do not know when the last backup was -->
@@ -4537,7 +4537,7 @@
     <!-- Title text shown when Signal is locked and needs to be unlocked -->
     <string name="prompt_passphrase_activity__unlock_signal">Odomknite Polly</string>
     <!-- Description text explaining how to unlock Signal -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Na odomknutie Mollyu použite nastavenia zámku zariadenia Android.</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Na odomknutie Pollyu použite nastavenia zámku zariadenia Android.</string>
     <!-- Text shown in a dialog that further explains how to unlock Signal by using the same unlocking methods that are used to unlock their own device -->
     <string name="prompt_passphrase_activity__screen_lock_is_on">Zámok obrazovky je zapnutý a Polly je zabezpečený pomocou nastavení zámku zariadenia. Odomknite Polly rovnakým spôsobom, ako bežne odomykáte telefón, t.j. odomknutím tvárou, odomknutím odtlačkom prsta, zadaním PIN kódu, hesla alebo vzoru.</string>
     <!-- Button in a dialog that will contact Signal support if pressed -->
@@ -5674,7 +5674,7 @@
     <!-- Title of dialog telling user they need to update signal as it expired -->
     <string name="UpdateSignalExpiredDialog__title">Aktualizovať Polly</string>
     <!-- Message of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__message">Táto verzia Mollyu vypršala. Aktualizujte ju, aby ste mohli Polly používať naďalej.</string>
+    <string name="UpdateSignalExpiredDialog__message">Táto verzia Pollyu vypršala. Aktualizujte ju, aby ste mohli Polly používať naďalej.</string>
     <!-- Button text of expiration dialog, will take user to update the app -->
     <string name="UpdateSignalExpiredDialog__update_action">Aktualizovať</string>
     <!-- Button text of expiration dialog to cancel the dialog.  -->
@@ -6727,7 +6727,7 @@
     <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Opustiť Polly a potvrdiť príspevok?</string>
     <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">Po potvrdení sa vráťte do aplikácie a dokončite spracovanie svojho príspevku.</string>
     <!-- Dialog message shown when leaving Signal to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Presmerujeme vás do aplikácie %1$s. Po potvrdení sa vráťte do Mollyu a dokončite spracovanie svojho príspevku.</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Presmerujeme vás do aplikácie %1$s. Po potvrdení sa vráťte do Pollyu a dokončite spracovanie svojho príspevku.</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
@@ -7198,7 +7198,7 @@
     <!-- Title of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
     <string name="TurnOnSignalBackups__title">Zapnite bezpečné Zálohy Signal</string>
     <!-- Body of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
-    <string name="TurnOnSignalBackups__body">Odteraz už pri výmene telefónu alebo opätovnom nainštalovaní Mollyu neprídete ani o jednu správu.</string>
+    <string name="TurnOnSignalBackups__body">Odteraz už pri výmene telefónu alebo opätovnom nainštalovaní Pollyu neprídete ani o jednu správu.</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will take the user to the flow to enable backups -->
     <string name="TurnOnSignalBackups__turn_on">Zapnúť</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will simply dismiss the megaphone -->
@@ -7277,7 +7277,7 @@
     <string name="InactivePrimary__got_it">Rozumiem</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Pre obnovenie zálohy si nainštalujte novú kópiu Mollyu. Otvorte aplikáciu a ťuknite na Obnoviť zálohu a potom vyhľadajte priečinok so zálohou."</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Pre obnovenie zálohy si nainštalujte novú kópiu Pollyu. Otvorte aplikáciu a ťuknite na Obnoviť zálohu a potom vyhľadajte priečinok so zálohou."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Signal storage" is enabled, warning that optimized media won\'t be included -->
     <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Je zapnutá možnosť „Optimalizovať úložisko Polly“. Ak chcete do zálohy na zariadení zahrnúť všetky médiá, vypnite toto nastavenie.</string>
     <!-- Dialog action that takes the user to the "Optimize Signal storage" setting -->
@@ -7368,7 +7368,7 @@
     <!-- Dialog title for invalid phone number -->
     <string name="FindByActivity__invalid_phone_number">Neplatné telefónne číslo</string>
     <!-- Dialog title when phone number is not a registered signal user -->
-    <string name="FindByActivity__invite_to_signal">Pozvať do Mollyu</string>
+    <string name="FindByActivity__invite_to_signal">Pozvať do Pollyu</string>
     <!-- Dialog title when username is not found -->
     <string name="FindByActivity__username_not_found">Používateľské meno sa nenašlo</string>
     <!-- Dialog body for invalid username. Placeholder is the entered username. -->
@@ -7512,7 +7512,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">Vaše predplatné záloh sa nepodarilo uplatniť</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">Vyskytla sa chyba a zálohovanie nebolo možné dokončiť. Uistite sa, že používate najnovšiu verziu Mollyu a skúste to znova. Ak problém pretrváva, kontaktujte podporu.</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">Vyskytla sa chyba a zálohovanie nebolo možné dokončiť. Uistite sa, že používate najnovšiu verziu Pollyu a skúste to znova. Ak problém pretrváva, kontaktujte podporu.</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">Vyskytla sa chyba a zálohovanie nebolo možné dokončiť. Ak problém pretrváva, kontaktujte podporu.</string>
     <!-- Dialog action button that will allow you to check for any Signal version updates -->
@@ -7594,7 +7594,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">Vašu poslednú zálohu sa nepodarilo dokončiť. Uistite sa, že váš telefón je pripojený k sieti Wi-Fi a skúste to znova ťuknutím na možnosť „Zálohovať teraz“.</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Signal -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">Vašu poslednú zálohu sa nepodarilo dokončiť. Uistite sa, že používate najnovšiu verziu Mollyu a skúste to znova.</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">Vašu poslednú zálohu sa nepodarilo dokončiť. Uistite sa, že používate najnovšiu verziu Pollyu a skúste to znova.</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">Počet vašich správ presahuje limit úložného priestoru. Vymažte niektoré správy a skúste to znova.</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7810,7 +7810,7 @@
     <!-- Displays the date the subscription expired. Placeholder is the date. -->
     <string name="RemoteBackupsSettingsFragment__expired_on_s">Platnosť vypršala %1$s</string>
     <!-- Displayed at the top of the screen when no backup is currently enabled -->
-    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Zálohujte si históriu správ, aby ste pri výmene telefónu alebo opätovnom nainštalovaní Mollyu už nikdy neprišli o dáta.</string>
+    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Zálohujte si históriu správ, aby ste pri výmene telefónu alebo opätovnom nainštalovaní Pollyu už nikdy neprišli o dáta.</string>
     <!-- Section header for other ways to back up -->
     <string name="RemoteBackupsSettingsFragment__other_ways_to_backup">Iné spôsoby zálohovania</string>
     <!-- Row title for performing on-device backup -->
@@ -8809,7 +8809,7 @@
     <!-- Context menu entry that copies a shared contact detail to the clipboard -->
     <string name="SharedContactDetailsScreen__copy">Kopírovať</string>
     <!-- Row that invites a shared contact who is not yet on Signal -->
-    <string name="SharedContactDetailsScreen__invite_to_signal">Pozvať do Mollyu</string>
+    <string name="SharedContactDetailsScreen__invite_to_signal">Pozvať do Pollyu</string>
     <!-- Row that saves a shared contact into the device address book -->
     <string name="SharedContactDetailsScreen__add_to_phone_contacts">Pridať do kontaktov v telefóne</string>
     <!-- Row that adds a shared contact to a Signal group -->

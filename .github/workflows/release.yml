@@ -24,6 +24,7 @@ env:
   TAG_REF: "${{ inputs.version || github.ref_name }}"
   BUILD_ENV_FILE: "mini.env"  # Always use mini config
   HAVE_KEYSTORE: ${{ secrets.KEYSTORE_FILE != '' }}
+  EXPECTED_SIGNER_SHA256: "eea9bd414b59573def9a5d4141e38a61bc54b402fa893a6153a54867a718ec2b"
 
 jobs:
   build:
@@ -99,6 +100,41 @@ jobs:
 
       - name: Log APK and AAB checksums
         run: find outputs \( -name "*.aab" -o -name "*.apk" \) -exec sha256sum '{}' +
+        working-directory: reproducible-builds
+
+      - name: Verify APK signer fingerprint
+        if: "env.HAVE_KEYSTORE == 'true'"
+        shell: bash
+        run: |
+          set -euo pipefail
+          apksigner=$(compgen -G "$ANDROID_HOME/build-tools/*/apksigner" | sort -V | tail -1 || true)
+          if [ -z "$apksigner" ] || [ ! -x "$apksigner" ]; then
+            echo "::error::apksigner not found under $ANDROID_HOME/build-tools"
+            exit 1
+          fi
+
+          shopt -s nullglob
+          apks=(outputs/apk/*/release/*.apk)
+          if [ ${#apks[@]} -eq 0 ]; then
+            echo "::error::No APKs found to verify"
+            exit 1
+          fi
+
+          for apk in "${apks[@]}"; do
+            certs=$("$apksigner" verify --print-certs "$apk")
+            mapfile -t signers < <(printf '%s\n' "$certs" \
+              | sed -n 's/^Signer #[0-9][0-9]* certificate SHA-256 digest: //p' \
+              | tr '[:upper:]' '[:lower:]' | tr -d ':')
+            if [ ${#signers[@]} -ne 1 ]; then
+              echo "::error::Expected exactly one signer for $apk, found ${#signers[@]}"
+              exit 1
+            fi
+            if [ "${signers[0]}" != "$EXPECTED_SIGNER_SHA256" ]; then
+              echo "::error::Unexpected APK signer for $apk: ${signers[0]} (expected $EXPECTED_SIGNER_SHA256)"
+              exit 1
+            fi
+            echo "Verified signer for $apk: ${signers[0]}"
+          done
         working-directory: reproducible-builds
 
       - name: Upload APKs

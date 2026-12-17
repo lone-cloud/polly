@@ -13,7 +13,7 @@
     <!-- Displayed as a title at the top of the screen -->
     <string name="GrantPermissionsFragment__allow_permissions">Myönnä käyttöoikeudet</string>
     <!-- Displayed as a subtitle at the top of the screen -->
-    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Molly pyytää näitä käyttöoikeuksia, jotta voisit viestiä tuntemillesi ihmisille helpommin. </string>
+    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Polly pyytää näitä käyttöoikeuksia, jotta voisit viestiä tuntemillesi ihmisille helpommin. </string>
     <!-- Displayed as a text-only action button at the bottom start of the screen -->
     <string name="GrantPermissionsFragment__not_now">Ei nyt</string>
     <!-- Displayed as an action button at the bottom end of the screen -->
@@ -137,7 +137,7 @@
     <!-- Clickable substring linking to contacting support within VerificationCodeScreen__support_bottom_sheet_body_call_to_action -->
     <string name="VerificationCodeScreen__support_bottom_sheet_cta_contact_support_substring">Ota yhteyttä tukeen</string>
     <!-- Email subject used when contacting support from the verification code screen -->
-    <string name="VerificationCodeScreen__contact_support_email_subject">Mollyin rekisteröinti – vahvistuskoodi Androidille</string>
+    <string name="VerificationCodeScreen__contact_support_email_subject">Pollyin rekisteröinti – vahvistuskoodi Androidille</string>
     <!-- Text placed in the body of the support email composed from the verification code screen. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="VerificationCodeScreen__contact_support_email_filter" translatable="false">Signal Registration - Verification Code for Android</string> -->
     <!-- URL opened for troubleshooting steps from the verification code screen -->
@@ -151,7 +151,7 @@
     <!-- Row title for restore/transfer without using a previous device -->
     <string name="WelcomeFragment_restore_action_i_dont_have_my_old_phone">Minulla ei ole vanhaa puhelintani</string>
     <!-- Row subtitle for restore/transfer without using a previous device -->
-    <string name="WelcomeFragment_restore_action_reinstalling">Tai jos asennat Mollyia uudelleen samalle laitteelle</string>
+    <string name="WelcomeFragment_restore_action_reinstalling">Tai jos asennat Pollyia uudelleen samalle laitteelle</string>
 
     <!-- ArchiveRestoreSelectionScreen -->
     <!-- Title text for the archive restore selection screen -->
@@ -320,9 +320,9 @@
     <!-- Title for the invalid backup version dialog -->
     <string name="RemoteRestoreScreen__couldnt_restore_this_backup">Varmuuskopiota ei voitu palauttaa</string>
     <!-- Body for the invalid backup version dialog -->
-    <string name="RemoteRestoreScreen__update_latest">Tämä Molly-versio ei voi palauttaa varmuuskopiota. Päivitä uusimpaan versioon ja yritä uudelleen.</string>
+    <string name="RemoteRestoreScreen__update_latest">Tämä Polly-versio ei voi palauttaa varmuuskopiota. Päivitä uusimpaan versioon ja yritä uudelleen.</string>
     <!-- Button to update Signal -->
-    <string name="RemoteRestoreScreen__update_signal">Päivitä Molly</string>
+    <string name="RemoteRestoreScreen__update_signal">Päivitä Polly</string>
     <!-- Button to dismiss update dialog -->
     <string name="RemoteRestoreScreen__not_now">Ei nyt</string>
     <!-- Title for unrecoverable backup failure dialog -->
@@ -332,7 +332,7 @@
     <!-- Button to contact support -->
     <string name="RemoteRestoreScreen__contact_support">Ota yhteyttä tukeen</string>
     <!-- Subject line of the support email composed when the user contacts support about an unrecoverable backup. -->
-    <string name="RemoteRestoreScreen__contact_support_email_subject">Pysyvä virhe Molly Androidin varmuuskopion palauttamisessa</string>
+    <string name="RemoteRestoreScreen__contact_support_email_subject">Pysyvä virhe Polly Androidin varmuuskopion palauttamisessa</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about an unrecoverable backup. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="RemoteRestoreScreen__contact_support_email_filter" translatable="false">Android SignalBackups Import Permanent Failure</string> -->
     <!-- Shown while downloading the backup from the server -->
@@ -354,7 +354,7 @@
     <string name="AccountLockedScreen__your_account">Tili on lukittu yksityisyytesi ja tietoturvasi suojaamiseksi. Kun %1$d päivää on kulunut, voit rekisteröidä tämän puhelinnumeron uudelleen ilman tunnuslukua. Kaikki sisältö tullaan poistamaan.</string>
 
     <!-- Step 1 to quick restore -->
-    <string name="QuickRestoreQRScreen__step_1">Avaa Molly vanhassa laitteessasi</string>
+    <string name="QuickRestoreQRScreen__step_1">Avaa Polly vanhassa laitteessasi</string>
     <!-- Step 2 to quick restore -->
     <string name="QuickRestoreQRScreen__step_2">Napauta kamerakuvaketta </string>
     <!-- Step 3 to quick restore -->
@@ -428,7 +428,7 @@
     <!-- PIN entry screen title when restoring an account. -->
     <string name="PinEntryScreen__enter_your_pin">Syötä tunnusluku</string>
     <!-- Describes the PIN that needs to be entered. -->
-    <string name="PinEntryScreen__enter_the_pin_you_created">Kirjoita PIN-koodi, jonka loit Mollyin ensimmäisen asennuksen yhteydessä</string>
+    <string name="PinEntryScreen__enter_the_pin_you_created">Kirjoita PIN-koodi, jonka loit Pollyin ensimmäisen asennuksen yhteydessä</string>
     <!-- Error shown when the user enters the code used to verify their phone number instead of their PIN, and it was not their actual PIN. -->
     <string name="PinEntryScreen__reentered_verification_code">Annoit uudelleen koodin, jota oli jo käytetty puhelinnumeron vahvistamiseen. Anna Signalin PIN-koodi, jonka aiemmin valitsit tilillesi.</string>
     <!-- Error shown when an incorrect PIN is entered. %1$d is the number of attempts remaining. -->
@@ -457,14 +457,14 @@
     <!-- Labels the button in the no-data-to-restore dialog that lets the user contact support. -->
     <string name="PinEntryScreen__contact_support">Ota yhteyttä tukeen</string>
     <!-- Subject line of the support email composed when the user contacts support about PIN entry. -->
-    <string name="PinEntryScreen__contact_support_email_subject">Mollyin rekisteröinti - Tarvitsen apua tunnusluvun kanssa Androidilla</string>
+    <string name="PinEntryScreen__contact_support_email_subject">Pollyin rekisteröinti - Tarvitsen apua tunnusluvun kanssa Androidilla</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about PIN entry. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="PinEntryScreen__contact_support_email_filter" translatable="false">Signal Registration - Need Help with PIN for Android</string> -->
 
     <!-- Title for the screen asking the user to grant the notification permission -->
     <string name="AllowNotificationsScreen__allow_notifications">Ilmoitusten salliminen</string>
     <!-- Description for the screen asking the user to grant the notification permission -->
-    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Molly pyytää käyttöoikeutta ilmoitusten näyttämiseen. Näin laitteesi voi näyttää ilmoituksen uudesta viestistä.</string>
+    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Polly pyytää käyttöoikeutta ilmoitusten näyttämiseen. Näin laitteesi voi näyttää ilmoituksen uudesta viestistä.</string>
     <!-- Button label that dismisses the notification permission request without granting it -->
     <string name="AllowNotificationsScreen__not_now">Ei nyt</string>
     <!-- Button label that proceeds with the notification permission request -->
@@ -500,9 +500,9 @@
     <!-- Title for the screen that shows a QR code the user scans with their existing primary device to link this device as a secondary -->
     <string name="LinkAccountScreen__scan_this_code_to_link_your_account">Yhdistä tili skannaamalla koodi</string>
     <!-- Step in the link-account instructions: open Signal on the user\'s existing phone -->
-    <string name="LinkAccountScreen__open_signal_on_your_phone">Avaa Molly puhelimessa</string>
+    <string name="LinkAccountScreen__open_signal_on_your_phone">Avaa Polly puhelimessa</string>
     <!-- Step in the link-account instructions: tap profile picture to open Signal Settings -->
-    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Avaa Molly-asetukset napauttamalla profiilikuvaa</string>
+    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Avaa Polly-asetukset napauttamalla profiilikuvaa</string>
     <!-- Step in the link-account instructions: navigate to the Linked devices section and tap Link new device. The quoted strings should match the button/menu labels in the primary device\'s settings. -->
     <string name="LinkAccountScreen__tap_linked_devices_and_link_new_device">Napauta Yhdistetyt laitteet ja sen jälkeen Yhdistä uusi laite</string>
     <!-- Button label opening help content for users who can\'t complete the link-account steps -->
@@ -514,7 +514,7 @@
     <!-- Error label shown in place of the QR code if it could not be generated -->
     <string name="LinkAccountScreen__failed_to_generate_code">Koodin luominen epäonnistui</string>
     <!-- Footer prompt asking the user if they have another device with Signal. Precedes a separate "Create account" link. -->
-    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Eikö sinulla ole Mollyia toisella laitteella?</string>
+    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Eikö sinulla ole Pollyia toisella laitteella?</string>
     <!-- Inline link in the link-account screen footer that takes the user to the new-account creation flow instead of linking -->
     <string name="LinkAccountScreen__create_account">Luo tili</string>
     <!-- Button to retry generating the QR code after it failed to load -->
@@ -536,7 +536,7 @@
 
     <!-- Device transfer: Instructions screen -->
     <string name="DeviceTransferInstructions__transfer_your_account">Siirrä tili</string>
-    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Voit siirtää tilsi avaamalla Mollyin vanhalla Android-laitteellasi ja valitsemalla siirrä tili.</string>
+    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Voit siirtää tilsi avaamalla Pollyin vanhalla Android-laitteellasi ja valitsemalla siirrä tili.</string>
     <string name="DeviceTransferInstructions__continue">Jatka</string>
 
     <!-- Device transfer: Setup screen -->
@@ -547,11 +547,11 @@
     <string name="DeviceTransferSetup__numbers_match">Kyllä, numerot ovat samat</string>
     <string name="DeviceTransferSetup__numbers_do_not_match">Numerot eivät täsmää</string>
     <string name="DeviceTransferSetup__waiting_for_other_to_verify">Odotetaan vahvistusta vanhasta laitteesta…</string>
-    <string name="DeviceTransferSetup__location_permission_required">Molly tarvitsee luvan käyttää sijaintitietojasi vanhan laitteen löytämiseen ja yhdistämiseen.</string>
+    <string name="DeviceTransferSetup__location_permission_required">Polly tarvitsee luvan käyttää sijaintitietojasi vanhan laitteen löytämiseen ja yhdistämiseen.</string>
     <string name="DeviceTransferSetup__grant_location_permission">Anna lupa</string>
     <string name="DeviceTransferSetup__location_services_required">Sijaintipalveluiden täytyy olla päällä, jotta vanha laitteesi voidaan löytää ja siihen voi yhdistää.</string>
     <string name="DeviceTransferSetup__turn_on_location_services">Laita päälle sijaintipalvelut</string>
-    <string name="DeviceTransferSetup__wifi_required">Molly tarvitsee Wi-Fi-yhteyden vanhan laitteesi löytämiseen ja siihen yhdistämiseen.</string>
+    <string name="DeviceTransferSetup__wifi_required">Polly tarvitsee Wi-Fi-yhteyden vanhan laitteesi löytämiseen ja siihen yhdistämiseen.</string>
     <string name="DeviceTransferSetup__turn_on_wifi">Laita Wi-Fi päälle</string>
     <string name="DeviceTransferSetup__wifi_direct_unavailable">Pahoittelut. Vaikuttaa siltä, että laitteesi ei tue Wi-Fi Direct -toimintoa.</string>
     <string name="DeviceTransferSetup__restore_a_backup">Palauta sen sijaan varmuuskopiosta</string>
@@ -568,7 +568,7 @@
     <string name="DeviceTransferProgress__transferring_data">Siirretään tietoja</string>
     <string name="DeviceTransferProgress__d_messages_so_far">%1$d viestiä tähän mennessä</string>
     <string name="DeviceTransferProgress__unable_to_transfer">Siirto ei onnistu</string>
-    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Siirto uudemmasta Molly-versiosta ei ole mahdollista.</string>
+    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Siirto uudemmasta Polly-versiosta ei ole mahdollista.</string>
     <string name="DeviceTransferProgress__failure_foreign_key">Osaa tiedoista ei voitu siirtää tietokannan rajoituksesta johtuen.</string>
     <string name="DeviceTransferProgress__transfer_failed">Siirto epäonnistui. Yritä uudelleen.</string>
     <string name="DeviceTransferProgress__try_again">Yritä uudelleen</string>

@@ -1277,7 +1277,7 @@
     <!-- Title of a bottom sheet that is shown when the user is having connectivity issues -->
     <string name="ConnectivityWarningBottomSheet_title">Det kan hende at du ikke mottar meldinger</string>
     <!-- Body of a bottom sheet that is shown when the user is having connectivity issues -->
-    <string name="ConnectivityWarningBottomSheet_body">Det kan hende at problemet løser seg hvis du starter enheten på nytt. Hvis det vedvarer, kan du ta kontakt med Mollys brukerstøtte.</string>
+    <string name="ConnectivityWarningBottomSheet_body">Det kan hende at problemet løser seg hvis du starter enheten på nytt. Hvis det vedvarer, kan du ta kontakt med Pollys brukerstøtte.</string>
     <!-- Text for a button in a bottom sheet that is shown when the user is having connectivity issues. Clicking it will dismiss the bottom sheet. -->
     <string name="ConnectivityWarningBottomSheet_dismiss_button">Skjønner</string>
 

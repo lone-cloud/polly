@@ -76,26 +76,26 @@
     <!-- Option in menu to go to settings -->
     <string name="AttachmentKeyboard_go_to_settings">Siirry asetuksiin</string>
     <!-- Text explaining that Signal has limited access to photos -->
-    <string name="AttachmentKeyboard_signal_has_limited_access">Mollyilla on rajoitettu pääsy kuviin tai videoihin</string>
+    <string name="AttachmentKeyboard_signal_has_limited_access">Pollyilla on rajoitettu pääsy kuviin tai videoihin</string>
     <!-- Text shown when user has given no photos for Signal to access and an explanation on how to change those permissions -->
     <string name="AttachmentKeyboard_no_photos_found">Kuvia ei löytynyt. Valitse tässä näytettävät kuvat ja videot tai muuta käyttöoikeuksia</string>
 
     <!-- MediaGalleryFragment -->
     <!-- Text describing that no photos or videos are currently found in the gallery and that Signal can only access media that the user allows -->
-    <string name="MediaGalleryFragment__no_photos_found">Kuvia tai videoita ei löytynyt. Mollyilla on pääsy vain valitsemiisi valokuviin ja videoihin.</string>
+    <string name="MediaGalleryFragment__no_photos_found">Kuvia tai videoita ei löytynyt. Pollyilla on pääsy vain valitsemiisi valokuviin ja videoihin.</string>
 
     <!-- AttachmentManager -->
     <string name="AttachmentManager_cant_open_media_selection">Median valintaan ei löytynyt sovellusta.</string>
-    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">Polly tarvitsee luvan käyttää laitteesi tallennustilaa kuvien, videoiden tai äänitiedostojen liittämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
-    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">Polly tarvitsee luvan käyttää laitteesi yhteystietoja oman yhteystietolistansa käsittelyä varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Yhteystiedot\".</string>
-    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">Polly tarvitsee luvan käyttää sijaintitietoja sijainnin liittämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Sijainti\".</string>
+    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">Polly tarvitsee luvan käyttää laitteesi tallennustilaa kuvien, videoiden tai äänitiedostojen liittämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
+    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">Polly tarvitsee luvan käyttää laitteesi yhteystietoja oman yhteystietolistansa käsittelyä varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Yhteystiedot\".</string>
+    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">Polly tarvitsee luvan käyttää sijaintitietoja sijainnin liittämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Sijainti\".</string>
 
     <!-- Dialog title asking users for location permission -->
     <string name="AttachmentManager_signal_allow_access_location">Myönnä sijaintisi käyttöoikeus</string>
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">Sijaintisi lähettäminen:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Myönnä Mollyille oikeus lähettää sijaintisi.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Myönnä Pollyille oikeus lähettää sijaintisi.</string>
     <!-- Toast text explaining Signal\'s need for location access -->
     <string name="AttachmentManager_signal_needs_location_access">Polly tarvitsee sijaintitietojen oikeudet sijaintisi lähettämiseksi.</string>
     <!-- Dialog title asking users for gallery storage permission -->
@@ -293,7 +293,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">Siirretäänkö tili uudelle laitteelle?</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">Jos haluat siirtää tilin uudelle laitteelle, napauta Jatka ja skannaa QR-koodi uudelleen Mollyin kameralla. Skannaa vain QR-koodeja, jotka ovat suoraan Mollyin lähettämiä.</string>
+    <string name="CommunicationActions__transfer_dialog_message">Jos haluat siirtää tilin uudelle laitteelle, napauta Jatka ja skannaa QR-koodi uudelleen Pollyin kameralla. Skannaa vain QR-koodeja, jotka ovat suoraan Pollyin lähettämiä.</string>
     <string name="CommunicationActions__dont_transfer">Älä siirrä</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -427,10 +427,10 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">Puheviestien lähettäminen:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Myönnä Mollyille mikrofonin käyttöoikeus lähettääksesi ääniviestejä.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Myönnä Pollyille mikrofonin käyttöoikeus lähettääksesi ääniviestejä.</string>
     <!-- Toast text explaining Signal\'s need for microphone access -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Polly tarvitsee mikrofonin käyttöoikeuden ääniviestin tallennusta varten.</string>
-    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Polly tarvitsee luvan käyttää mikrofonia äänitiedostojen lähettämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Mikrofoni\".</string>
+    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Polly tarvitsee luvan käyttää mikrofonia äänitiedostojen lähettämistä varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Mikrofoni\".</string>
 
     <string name="ConversationActivity_quoted_contact_message">%1$s %2$s</string>
     <string name="ConversationActivity_search_position">%1$d / %2$d</string>
@@ -450,7 +450,7 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">Puhelun aloittaminen:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Myönnä Mollyille mikrofonin käyttöoikeus soittaaksesi puhelun.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Myönnä Pollyille mikrofonin käyttöoikeus soittaaksesi puhelun.</string>
     <!-- Toast text explaining Signal\'s need for microphone access for a voice call -->
     <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Polly tarvitsee mikrofonin käyttöoikeuden puhelun aloittamiseksi.</string>
 
@@ -466,11 +466,11 @@
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">Signal ei enää tue tekstiviestejä. Kutsu %1$s Signaliin, niin voit jatkaa keskustelua täällä.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Signal -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Tämä henkilö ei enää käytä Mollyia. Kutsu hänet mukaan Mollyiin, niin voit jatkaa keskustelua täällä.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Tämä henkilö ei enää käytä Pollyia. Kutsu hänet mukaan Pollyiin, niin voit jatkaa keskustelua täällä.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Signal -->
     <string name="ConversationActivity__this_person_is_not_using_signal">Henkilö ei käytä Signalia. Kutsu hänet mukaan, niin voit jatkaa keskustelua täällä.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__invite_to_signal">Kutsu Mollyiin</string>
+    <string name="ConversationActivity__invite_to_signal">Kutsu Pollyiin</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
     <string name="ConversationFragment_cannot_record_voice_message_during_call">Puheviestiä ei voi tallentaa puhelun aikana.</string>
 
@@ -832,9 +832,9 @@
     <!-- Toolbar title for this screen -->
     <string name="WhoCanSeeMyPhoneNumberFragment__who_can_find_me_by_number">Kuka voi löytää minut puhelinnumeron avulla?</string>
     <!-- Description for radio item stating anyone can see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Kuka tahansa, jolla on puhelinnumerosi, näkee, että olet Mollyissa, ja voi aloittaa keskustelut kanssasi.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Kuka tahansa, jolla on puhelinnumerosi, näkee, että olet Pollyissa, ja voi aloittaa keskustelut kanssasi.</string>
     <!-- Description for radio item stating no one will be able to see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Kukaan ei näe, että olet Mollyissa, ellet lähetä heille viestiä tai keskustele heidän kanssaan.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Kukaan ei näe, että olet Pollyissa, ellet lähetä heille viestiä tai keskustele heidän kanssaan.</string>
 
     <!-- ChooseBackupFragment -->
 
@@ -869,7 +869,7 @@
     <string name="BackupsPreferenceFragment__d_so_far">%1$d tähän mennessä…</string>
     <!-- Show percentage of completion of backup -->
     <string name="BackupsPreferenceFragment__s_so_far">%1$s%% tähän mennessä…</string>
-    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">Polly tarvitsee luvan käyttää laitteesi tallennustilaa varmuuskopioiden luomista varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
+    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">Polly tarvitsee luvan käyttää laitteesi tallennustilaa varmuuskopioiden luomista varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
     <!-- Title of dialog shown when picking the time to perform a chat backup -->
     <string name="BackupsPreferenceFragment__set_backup_time">Aseta varmuuskopiointiaika</string>
 
@@ -947,7 +947,7 @@
 
     <!-- DecryptionFailedDialog -->
     <string name="DecryptionFailedDialog_chat_session_refreshed">Keskustelu on päivitetty</string>
-    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Mollyin sisältö salataan päästä päähän. Tästä syystä keskustelu täytyy joskus päivittää. Tämä ei vaikuta tietoturvaan. Tämän yhteyshenkilön viimeisin viesti ei välttämättä näy. Voit pyytää häntä lähettämään sen uudelleen.</string>
+    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Pollyin sisältö salataan päästä päähän. Tästä syystä keskustelu täytyy joskus päivittää. Tämä ei vaikuta tietoturvaan. Tämän yhteyshenkilön viimeisin viesti ei välttämättä näy. Voit pyytää häntä lähettämään sen uudelleen.</string>
 
     <!-- LinkDeviceFragment -->
     <!-- Description for how Signal will work with a linked device (eg desktop, iPad) -->
@@ -1056,7 +1056,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">Viimeistele yhdistäminen toisella laitteellasi</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">Viimeistele Mollyin yhdistäminen toisella laitteellasi.</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">Viimeistele Pollyin yhdistäminen toisella laitteellasi.</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">Laitteen yhdistäminen epäonnistui</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1108,7 +1108,7 @@
     <string name="ExpiredBuildReminder_update_now">Päivitä nyt</string>
 
     <!-- A message in a banner shown at the top of the screen indicating that the user must upgrade their device to use signal. -->
-    <string name="DeprecatedSdkBanner_body">Polly ei enää toimi tässä laitteessa. Jos haluat käyttää Mollyia uudelleen, päivitä laite uudempaan Android-versioon tai vaihda uudempaan laitteeseen.</string>
+    <string name="DeprecatedSdkBanner_body">Polly ei enää toimi tässä laitteessa. Jos haluat käyttää Pollyia uudelleen, päivitä laite uudempaan Android-versioon tai vaihda uudempaan laitteeseen.</string>
 
     <!-- Title of notification telling users to update Signal -->
     <string name="DeprecatedNotificationJob_update_signal">Päivitä Polly</string>
@@ -1263,12 +1263,12 @@
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
     <string name="PromptBatterySaverBottomSheet__title">Akun käytön optimointi voi aiheuttaa viiveitä ilmoituksissa</string>
     <!-- Message explaining that battery saver may delay notifications -->
-    <string name="PromptBatterySaverBottomSheet__message">Voit poistaa akun käytön optimoinnin käytöstä Mollyin osalta varmistaaksesi, etteivät viesti-ilmoitukset viivästy.</string>
+    <string name="PromptBatterySaverBottomSheet__message">Voit poistaa akun käytön optimoinnin käytöstä Pollyin osalta varmistaaksesi, etteivät viesti-ilmoitukset viivästy.</string>
 
     <!-- Title in bottom sheet that states that notifications for this device could be delayed -->
     <string name="DeviceSpecificNotificationBottomSheet__notifications_may_be_delayed">Akun käytön optimointi voi aiheuttaa viiveitä ilmoituksissa</string>
     <!-- Message in bottom sheet prompting users to fix potential issues by disabling battery optimizations -->
-    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Voit poistaa akun käytön optimoinnin käytöstä Mollyin osalta varmistaaksesi, etteivät viesti-ilmoitukset viivästy. Napauta Jatka nähdäksesi laitekohtaiset ohjeet.</string>
+    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Voit poistaa akun käytön optimoinnin käytöstä Pollyin osalta varmistaaksesi, etteivät viesti-ilmoitukset viivästy. Napauta Jatka nähdäksesi laitekohtaiset ohjeet.</string>
     <!-- Button to dismiss notification help prompt -->
     <string name="DeviceSpecificNotificationBottomSheet__no_thanks">Ei kiitos</string>
     <!-- Button to continue and go to Signal support website -->
@@ -1465,7 +1465,7 @@
 
     <!-- GroupJoinUpdateRequiredBottomSheetDialogFragment -->
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">Päivitä Polly käyttääksesi ryhmälinkkejä</string>
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">Käyttämäsi versio Mollyista ei tue ryhmälinkkiä. Päivitä viimeisimpään versioon liittyäksesi tähän ryhmään linkin kautta.</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">Käyttämäsi versio Pollyista ei tue ryhmälinkkiä. Päivitä viimeisimpään versioon liittyäksesi tähän ryhmään linkin kautta.</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Päivitä Polly</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_group_link_is_not_valid">Ryhmälinkki ei ole kelvollinen</string>
 
@@ -1606,8 +1606,8 @@
     <!-- NotificationBarManager -->
     <string name="NotificationBarManager__establishing_signal_call">Muodostetaan Polly-puhelua</string>
     <!-- Temporary notification shown when starting the calling service -->
-    <string name="NotificationBarManager__starting_signal_call_service">Käynnistetään Mollyin puhelupalvelu</string>
-    <string name="NotificationBarManager__stopping_signal_call_service">Pysäytetään Mollyin puhelupalvelua</string>
+    <string name="NotificationBarManager__starting_signal_call_service">Käynnistetään Pollyin puhelupalvelu</string>
+    <string name="NotificationBarManager__stopping_signal_call_service">Pysäytetään Pollyin puhelupalvelua</string>
     <string name="NotificationBarManager__cancel_call">Peru puhelu</string>
 
     <!-- NotificationsMegaphone -->
@@ -1938,7 +1938,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Et voi enää lähettää tekstiviestejä Mollyissa. Kutsu %1$s Mollyiin, niin voit jatkaa keskustelua täällä.</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Et voi enää lähettää tekstiviestejä Pollyissa. Kutsu %1$s Pollyiin, niin voit jatkaa keskustelua täällä.</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">Maksu: %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -2064,7 +2064,7 @@
     <string name="PassphrasePromptActivity_watermark_content_description">Polly-kuvake</string>
     <string name="PassphrasePromptActivity_ok_button_content_description">Syötä salalause</string>
     <string name="PassphrasePromptActivity_invalid_passphrase_exclamation">Salalause ei kelpaa!</string>
-    <string name="PassphrasePromptActivity_unlock_signal">Avaa Mollyin lukitus</string>
+    <string name="PassphrasePromptActivity_unlock_signal">Avaa Pollyin lukitus</string>
     <!-- This is the subject line for the email that is sent to support -->
     <string name="PassphrasePromptActivity_signal_android_lock_screen">Polly Android - Lukitusnäyttö</string>
 
@@ -2092,7 +2092,7 @@
         <item quantity="one">Sinulla on %1$d yritys jäljellä. Jos yritykset loppuvat, voit luoda uuden PIN-koodin. Voit rekisteröidä ja käyttää tiliäsi, mutta menetät tallennetut asetukset, kuten profiilitietosi.</item>
         <item quantity="other">Sinulla on %1$d yritystä jäljellä. Jos yritykset loppuvat, voit luoda uuden tunnusluvun. Voit rekisteröidä ja käyttää tiliäsi, mutta menetät tallennetut asetukset, kuten profiilitietosi.</item>
     </plurals>
-    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Mollyin rekisteröinti - Tarvitsen apua tunnusluvun kanssa Androidilla</string>
+    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Pollyin rekisteröinti - Tarvitsen apua tunnusluvun kanssa Androidilla</string>
 
     <!-- PinRestoreLockedFragment -->
     <string name="PinRestoreLockedFragment_create_your_pin">Valitse tunnusluku</string>
@@ -2124,7 +2124,7 @@
 
     <!-- RecaptchaRequiredBottomSheetFragment -->
     <string name="RecaptchaRequiredBottomSheetFragment_verify_to_continue_messaging">Vahvista jatkaaksesi viestintää</string>
-    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Auta vähentämään roskapostia Mollyissa ja suorita vahvistaminen.</string>
+    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Auta vähentämään roskapostia Pollyissa ja suorita vahvistaminen.</string>
     <string name="RecaptchaRequiredBottomSheetFragment_after_verifying_you_can_continue_messaging">Voit jatkaa viestintää vahvistamisen jälkeen. Kaikki odottavat viestit lähetetään automaattisesti.</string>
 
     <!-- Recipient -->
@@ -2234,11 +2234,11 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">Anna kameran käyttöoikeus</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Myönnä Mollyille kameran ja mikrofonin käyttöoikeus puhelun aloittamiseksi tai siihen liittymiseksi.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Myönnä Pollyille kameran ja mikrofonin käyttöoikeus puhelun aloittamiseksi tai siihen liittymiseksi.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">Myönnä Mollyille mikrofonin käyttöoikeus puhelun aloittamiseksi tai siihen liittymiseksi.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">Myönnä Pollyille mikrofonin käyttöoikeus puhelun aloittamiseksi tai siihen liittymiseksi.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Videon käyttöönotto edellyttää, että annat Mollyille kameran käyttöoikeuden.</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Videon käyttöönotto edellyttää, että annat Pollyille kameran käyttöoikeuden.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
     <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Polly tarvitsee mikrofonin käyttöoikeuden puhelun aloittamiseksi tai siihen liittymiseksi.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
@@ -2565,7 +2565,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">Lisää yhteystietoihin</string>
-    <string name="SharedContactView_invite_to_signal">Kutsu Mollyiin</string>
+    <string name="SharedContactView_invite_to_signal">Kutsu Pollyiin</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">Viesti</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -2692,7 +2692,7 @@
     <!-- Shown when no stickers match the search. The placeholder what was searched. -->
     <string name="StickerManagement_search_no_results_s">Ei tuloksia haulle %1$s</string>
     <!-- Sticker pack button for forwarding a sticker link. -->
-    <string name="StickerManagement_menu_send_signal_pack">Lähetä Mollyilla</string>
+    <string name="StickerManagement_menu_send_signal_pack">Lähetä Pollyilla</string>
     <!-- Sticker pack button that opens a bottom sheet with more share options. -->
     <string name="StickerManagement_menu_link_pack">Linkki</string>
     <!-- Sticker pack sheet option for sharing a sticker pack link using the system share sheet. -->
@@ -2859,10 +2859,10 @@
 
     <!-- ApkUpdateNotifications -->
     <string name="ApkUpdateNotifications_prompt_install_title">Polly-päivitys</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">Uusi versio Mollyista on saatavilla. Päivitä napauttamalla.</string>
-    <string name="ApkUpdateNotifications_failed_general_title">Mollyin päivitys epäonnistui</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">Uusi versio Pollyista on saatavilla. Päivitä napauttamalla.</string>
+    <string name="ApkUpdateNotifications_failed_general_title">Pollyin päivitys epäonnistui</string>
     <string name="ApkUpdateNotifications_failed_general_body">Yritämme myöhemmin uudelleen.</string>
-    <string name="ApkUpdateNotifications_auto_update_success_title">Mollyin päivitys onnistui</string>
+    <string name="ApkUpdateNotifications_auto_update_success_title">Pollyin päivitys onnistui</string>
     <string name="ApkUpdateNotifications_auto_update_success_body">Päivitettiin automaattisesti versioon %1$s.</string>
     <string name="ApkUpdateNotifications_manual_update_success_body">Päivitit versioon %1$s.</string>
 
@@ -2889,7 +2889,7 @@
     <string name="VerifyIdentityActivity_our_signal_safety_number">Signal-turvanumeromme:</string>
     <string name="VerifyIdentityActivity_no_app_to_share_to">Sinulla ole yhtään sovellusta, joihin voi jakaa sisältöä.</string>
     <string name="VerifyIdentityActivity_no_safety_number_to_compare_was_found_in_the_clipboard">Leikepöydältä ei löytynyt turvanumeroa, johon verrata</string>
-    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">Polly tarvitsee luvan käyttää kameraa QR-koodien skannaamista varten, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla Sovelluksen käyttöoikeudet ja laittamalla päälle Kamera.</string>
+    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">Polly tarvitsee luvan käyttää kameraa QR-koodien skannaamista varten, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla Sovelluksen käyttöoikeudet ja laittamalla päälle Kamera.</string>
     <string name="VerifyIdentityActivity_you_must_first_exchange_messages_in_order_to_view">Voit nähdä käyttäjän %1$s turvanumeron viestimällä hänen kanssaan.</string>
     <!-- Dialog message explaining to user they must exchange messages first to create a safety number -->
     <string name="VerifyIdentityActivity_dialog_exchange_messages_to_create_safety_number_message">Tälle henkilölle luodaan turvanumero, kun olet vaihtanut viestejä hänen kanssaan.</string>
@@ -2926,7 +2926,7 @@
 
     <!-- KeyCachingService -->
     <string name="KeyCachingService_signal_passphrase_cached">Siirry takaisin sovellukseen koskettamalla tästä.</string>
-    <string name="KeyCachingService_passphrase_cached">Mollyin lukitus on avattu</string>
+    <string name="KeyCachingService_passphrase_cached">Pollyin lukitus on avattu</string>
     <string name="KeyCachingService_lock">Lukitse Polly</string>
 
     <!-- MediaPreviewActivity -->
@@ -2967,7 +2967,7 @@
     <string name="MessageNotifier_failed_to_deliver_message">Viestin lähetys ei onnistunut.</string>
     <string name="MessageNotifier_error_delivering_message">Virhe viestiä toimitettaessa.</string>
     <string name="MessageNotifier_message_delivery_paused">Viestin toimitus keskeytetty.</string>
-    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Vahvista jatkaaksesi viestintää Mollyissa.</string>
+    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Vahvista jatkaaksesi viestintää Pollyissa.</string>
     <string name="MessageNotifier_mark_all_as_read">Merkitse kaikki luetuiksi</string>
     <string name="MessageNotifier_mark_read">Luettu</string>
     <string name="MessageNotifier_turn_off_these_notifications">Poista nämä ilmoitukset käytöstä</string>
@@ -2991,7 +2991,7 @@
     <!-- Body of a notification when someone votes in a poll. First placeholder is the poll emoji, second placeholder is the name of the voter and third is the poll question -->
     <string name="MessageNotifier_s_voted_in_poll">%1$s %2$s äänesti kyselyssä ”%3$s”</string>
 
-    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Poistetaanko Yhteystietosi liittyi Mollyiin -ilmoitukset käytöstä? Voit ottaa ne uudelleen käyttöön avaamalla Polly &gt; Asetukset &gt; Ilmoitukset.</string>
+    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Poistetaanko Yhteystietosi liittyi Pollyiin -ilmoitukset käytöstä? Voit ottaa ne uudelleen käyttöön avaamalla Polly &gt; Asetukset &gt; Ilmoitukset.</string>
 
     <!-- TurnOnNotificationsBottomSheet -->
     <!-- Title for sheet explaining how to turn on app notifications -->
@@ -3067,7 +3067,7 @@
     </plurals>
 
     <!-- Message shown when the app requests permission to save media to the device storage, but that permission has been permanently denied by the user. -->
-    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">Polly tarvitsee luvan käyttää laitteesi tallennustilaa tallentaakseen sinne, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
+    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">Polly tarvitsee luvan käyttää laitteesi tallennustilaa tallentaakseen sinne, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Tallennustila\".</string>
 
     <!-- Message explaining that it is not possible to save media to the device storage after the user denied the system save to storage permission. -->
     <string name="AttachmentSaver__unable_to_write_to_external_storage_without_permission">Tallennus ulkoiseen tallennustilaan ei onnistu ilman käyttöoikeutta.</string>
@@ -3077,11 +3077,11 @@
     <!-- Dialog title shown when attempting to save media that has been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_media">Mediaa ei voi tallentaa</string>
     <!-- Dialog message explaining that media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__media_offloaded_message">Mediasisältö on siirretty sivuun laitteelta, koska Mollyin tallennustilan optimointi on päällä. Voit tallentaa kohteet yksittäin. Laittamalla Mollyin tallennustilan optimoinnin pois päältä voit ladata kaiken median laitteellesi.</string>
+    <string name="AttachmentSaver__media_offloaded_message">Mediasisältö on siirretty sivuun laitteelta, koska Pollyin tallennustilan optimointi on päällä. Voit tallentaa kohteet yksittäin. Laittamalla Pollyin tallennustilan optimoinnin pois päältä voit ladata kaiken median laitteellesi.</string>
     <!-- Dialog title shown when attempting to save multiple media items, some of which have been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_all_items">Kaikkia kohteita ei voi tallentaa</string>
     <!-- Dialog message explaining that some selected media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__some_media_offloaded_message">Osa valitsemastasi mediasisällöstä on siirretty sivuun laitteelta, koska Mollyin tallennustilan optimointi on päällä. Voit tallentaa kohteet yksittäin. Laittamalla Mollyin tallennustilan optimoinnin pois päältä voit ladata kaiken median laitteellesi.</string>
+    <string name="AttachmentSaver__some_media_offloaded_message">Osa valitsemastasi mediasisällöstä on siirretty sivuun laitteelta, koska Pollyin tallennustilan optimointi on päällä. Voit tallentaa kohteet yksittäin. Laittamalla Pollyin tallennustilan optimoinnin pois päältä voit ladata kaiken median laitteellesi.</string>
     <!-- Button label in the offloaded media dialog that navigates to the storage settings screen. -->
     <string name="AttachmentSaver__view_storage_settings">Näytä tallennustilan asetukset</string>
 
@@ -3170,7 +3170,7 @@
 
     <!-- UnauthorizedReminder -->
     <!-- Message shown in a reminder banner when the user\'s device is no longer registered -->
-    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Tämä laite ei ole enää rekisteröity. Todennäköisesti olet rekisteröinyt puhelinnumerosi Mollyiin toisella laitteella.</string>
+    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Tämä laite ei ole enää rekisteröity. Todennäköisesti olet rekisteröinyt puhelinnumerosi Pollyiin toisella laitteella.</string>
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">Rekisteröi laite uudelleen</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
@@ -3179,11 +3179,11 @@
     <string name="UnauthorizedReminder_relink_action">Yhdistä laite uudelleen</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">Olet kirjautunut ulos Mollyista tällä laitteella.</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">Olet kirjautunut ulos Pollyista tällä laitteella.</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
-    <string name="EnclaveFailureReminder_update_signal">Maksut-toiminto edellyttää Mollyin uusinta versiota. Saldosi ei ehkä ole ajan tasalla.</string>
+    <string name="EnclaveFailureReminder_update_signal">Maksut-toiminto edellyttää Pollyin uusinta versiota. Saldosi ei ehkä ole ajan tasalla.</string>
     <!-- Banner button to update now -->
 
     <string name="WebRtcCallActivity__answered_on_a_linked_device">Vastattu yhdistetyllä laitteella.</string>
@@ -3225,14 +3225,14 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">Toista uusi salalause</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Kutsu Mollyiin</string>
+    <string name="contact_selection_activity__invite_to_signal">Kutsu Pollyiin</string>
     <string name="contact_selection_activity__new_group">Uusi ryhmä</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">Päivitä yhteystiedot</string>
     <!-- Row item description for refreshing contacts -->
     <string name="contact_selection_activity__missing_someone">Puuttuuko joku? Kokeile päivittää</string>
     <!-- Row item title for finding people on Signal via your contacts -->
-    <string name="contact_selection_activity__find_people_you_know">Löydä tuntemiasi ihmisiä Mollyista</string>
+    <string name="contact_selection_activity__find_people_you_know">Löydä tuntemiasi ihmisiä Pollyista</string>
     <!-- Row item description asking users for access to their contacts to find people they know -->
     <string name="contact_selection_activity__allow_access_to_contacts">Salli yhteystietojesi käyttöoikeus</string>
     <!-- Row header title for more section -->
@@ -3251,7 +3251,7 @@
     <string name="SingleContactSelectionActivity_contact_photo">Yhteystiedon kuva</string>
 
     <!-- ContactSelectionListFragment-->
-    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">Polly tarvitsee luvan käyttää laitteesi yhteystietoja voidakseen näyttää ne, mutta tämä käyttöoikeus on pysyvästi evätty Mollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Yhteystiedot\".</string>
+    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">Polly tarvitsee luvan käyttää laitteesi yhteystietoja voidakseen näyttää ne, mutta tämä käyttöoikeus on pysyvästi evätty Pollyilta. Voit muuttaa tätä menemällä sovellusten asetuksiin, valitsemalla \"Sovelluksen käyttöoikeudet\" ja laittamalla päälle \"Yhteystiedot\".</string>
     <string name="ContactSelectionListFragment_error_retrieving_contacts_check_your_network_connection">Yhteystietojen haussa tapahtui virhe. Tarkista verkkoyhteytesi.</string>
     <string name="ContactSelectionListFragment_username_not_found">Käyttäjänimeä ei löydy</string>
     <string name="ContactSelectionListFragment_s_is_not_a_signal_user">"%1$s ei käytä Signalia. Tarkista käyttäjänimi ja yritä uudelleen."</string>
@@ -3271,7 +3271,7 @@
     <!-- Dialog title asking users for contact permission -->
     <string name="ContactSelectionListFragment_allow_access_contacts">Anna yhteystietojen käyttöoikeus</string>
     <!-- Dialog description that will explain the steps needed to give contact permissions -->
-    <string name="ContactSelectionListFragment_to_find_people">Näin löydät tuntemasi ihmiset Mollyista:</string>
+    <string name="ContactSelectionListFragment_to_find_people">Näin löydät tuntemasi ihmiset Pollyista:</string>
     <!-- Text on button prompting users to give Signal contact permissions -->
     <string name="ContactSelectionListFragment__allow_access">Myönnä käyttöoikeus</string>
     <!-- Text on button to dismiss Signal\'s request for contact permissions -->
@@ -3401,7 +3401,7 @@
 
     <!-- BubbleOptOutTooltip -->
     <!-- Message to inform the user of what Android chat bubbles are -->
-    <string name="BubbleOptOutTooltip__description">Kuplat on Android-ominaisuus, jonka voit poistaa käytöstä Mollyin keskusteluista.</string>
+    <string name="BubbleOptOutTooltip__description">Kuplat on Android-ominaisuus, jonka voit poistaa käytöstä Pollyin keskusteluista.</string>
     <!-- Button to dismiss the tooltip for opting out of using Android bubbles -->
     <string name="BubbleOptOutTooltip__not_now">Ei nyt</string>
     <!-- Button to move to the system settings to control the use of Android bubbles -->
@@ -3701,7 +3701,7 @@
     <string name="preferences__notifications">Ilmoitukset</string>
     <string name="preferences__led_color_unknown">Tuntematon</string>
     <string name="preferences__silent">Ei ääntä</string>
-    <string name="preferences__donate_to_signal">Lahjoita Mollyille</string>
+    <string name="preferences__donate_to_signal">Lahjoita Pollyille</string>
     <!-- Preference label for stories -->
     <string name="preferences__stories">Tarinat</string>
     <string name="preferences__payments">Maksut</string>
@@ -3739,7 +3739,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">Esittelyssä maksut</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Voit lähettää ja vastaanottaa Mollyissa uutta, yksityisyyteen panostavaa digitaalista MobileCoin-valuuttaa. Aloita ottamalla se käyttöön.</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Voit lähettää ja vastaanottaa Pollyissa uutta, yksityisyyteen panostavaa digitaalista MobileCoin-valuuttaa. Aloita ottamalla se käyttöön.</string>
     <string name="PaymentsHomeFragment__activate_payments">Aktivoi maksut</string>
     <string name="PaymentsHomeFragment__activating_payments">Aktivoidaan maksut…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">Palauta maksutili</string>
@@ -3765,7 +3765,7 @@
     <string name="PaymentsHomeFragment__payments_is_not_available_in_your_region">Maksutoiminto ei ole saatavilla alueellasi.</string>
     <string name="PaymentsHomeFragment__could_not_enable_payments">Maksutoiminnon käyttöönotto epäonnistui. Yritä myöhemmin uudelleen.</string>
     <string name="PaymentsHomeFragment__deactivate_payments_question">Poistetaanko maksut käytöstä?</string>
-    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">MobileCoin-maksuja ei voi lähettää tai vastaanottaa Mollyissa, jos maksut poistetaan käytöstä.</string>
+    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">MobileCoin-maksuja ei voi lähettää tai vastaanottaa Pollyissa, jos maksut poistetaan käytöstä.</string>
     <string name="PaymentsHomeFragment__deactivate">Poista käytöstä</string>
     <string name="PaymentsHomeFragment__continue">Jatka</string>
     <string name="PaymentsHomeFragment__balance_is_not_currently_available">Saldo ei ole saatavilla tällä hetkellä.</string>
@@ -3774,10 +3774,10 @@
     <string name="PaymentsHomeFragment__details">Lisätietoja</string>
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__learn_more__activate_payments" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_activate</string> -->
     <!-- Displayed as a description in a dialog when the user tries to activate payments -->
-    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">Mollyissa voi lähettää tai vastaanottaa MobileCoineja. Maksujen siirto tapahtuu MobileCoinsin ja MobileCoin Walletin käyttöehtojen mukaisesti. Mahdollisten teknisten ongelmien takia keskeytyneitä siirtoja tai katemenetyksiä ei korvata. </string>
+    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">Pollyissa voi lähettää tai vastaanottaa MobileCoineja. Maksujen siirto tapahtuu MobileCoinsin ja MobileCoin Walletin käyttöehtojen mukaisesti. Mahdollisten teknisten ongelmien takia keskeytyneitä siirtoja tai katemenetyksiä ei korvata. </string>
     <string name="PaymentsHomeFragment__activate">Aktivoi</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">Näytä MobileCoinin ehdot</string>
-    <string name="PaymentsHomeFragment__payments_not_available">Mollyin maksutoiminto ei ole enää käytettävissä. Varat voi yhä siirtää toiseen kauppapaikkaan, mutta varojen lisääminen tai maksujen lähettäminen ja vastaanottaminen ei ole enää mahdollista.</string>
+    <string name="PaymentsHomeFragment__payments_not_available">Pollyin maksutoiminto ei ole enää käytettävissä. Varat voi yhä siirtää toiseen kauppapaikkaan, mutta varojen lisääminen tai maksujen lähettäminen ja vastaanottaminen ei ole enää mahdollista.</string>
 
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__mobile_coin_terms_url" translatable="false">https://www.mobilecoin.com/terms-of-use.html</string> -->
     <!-- Alert dialog title which shows up after a payment to turn on payment lock -->
@@ -3860,7 +3860,7 @@
     <string name="PaymentsTransferFragment__next">Seuraava</string>
     <string name="PaymentsTransferFragment__invalid_address">Virheellinen osoite</string>
     <string name="PaymentsTransferFragment__check_the_wallet_address">Tarkista vastaanottajan lompakko-osoite ja yritä uudelleen.</string>
-    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">Siirtoa ei voi tehdä Mollyin lompakko-osoitteeseen. Syötä yhteensopivan kauppapaikan tilin lompakko-osoite.</string>
+    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">Siirtoa ei voi tehdä Pollyin lompakko-osoitteeseen. Syötä yhteensopivan kauppapaikan tilin lompakko-osoite.</string>
     <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">Jotta voit skannata QR-koodin, Polly tarvitsee luvan käyttää kameraa.</string>
     <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">Jotta voit skannata QR-koodin, Polly tarvitsee luvan käyttää kameraa.</string>
 
@@ -4277,7 +4277,7 @@
     <string name="RegistrationActivity_call_me_instead_available_in">Soita minulle (%1$02d.%2$02d)</string>
     <!--    Countdown to when the user can request a new SMS code during registration.-->
     <string name="RegistrationActivity_resend_sms_available_in">Lähetä koodi uudelleen (%1$02d.%2$02d)</string>
-    <string name="RegistrationActivity_code_support_subject">Mollyin rekisteröinti – vahvistuskoodi Androidille</string>
+    <string name="RegistrationActivity_code_support_subject">Pollyin rekisteröinti – vahvistuskoodi Androidille</string>
     <string name="RegistrationActivity_incorrect_code">Väärä koodi</string>
     <string name="BackupUtil_never">ei koskaan</string>
     <!-- Subtext below last backup time when we do not know when the last backup was -->
@@ -4291,11 +4291,11 @@
     <string name="preferences_chats__backups">Varmuuskopiot</string>
 
     <!-- Title text shown when Signal is locked and needs to be unlocked -->
-    <string name="prompt_passphrase_activity__unlock_signal">Avaa Mollyin lukitus</string>
+    <string name="prompt_passphrase_activity__unlock_signal">Avaa Pollyin lukitus</string>
     <!-- Description text explaining how to unlock Signal -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Käytä Android-laitteen lukitusasetuksia Mollyin lukituksen avaamiseen.</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Käytä Android-laitteen lukitusasetuksia Pollyin lukituksen avaamiseen.</string>
     <!-- Text shown in a dialog that further explains how to unlock Signal by using the same unlocking methods that are used to unlock their own device -->
-    <string name="prompt_passphrase_activity__screen_lock_is_on">Näytön lukitus on päällä ja Polly on suojattu laitteesi lukitusasetuksilla. Mollyin lukitus avataan samalla tavalla kuin tavallisesti avaisit puhelimen lukituksen, esimerkiksi kasvojentunnistuksen, sormenjälkitunnistuksen, PIN-koodin, salasanan tai kuvion avulla.</string>
+    <string name="prompt_passphrase_activity__screen_lock_is_on">Näytön lukitus on päällä ja Polly on suojattu laitteesi lukitusasetuksilla. Pollyin lukitus avataan samalla tavalla kuin tavallisesti avaisit puhelimen lukituksen, esimerkiksi kasvojentunnistuksen, sormenjälkitunnistuksen, PIN-koodin, salasanan tai kuvion avulla.</string>
     <!-- Button in a dialog that will contact Signal support if pressed -->
     <string name="prompt_passphrase_activity__contact_support">Ota yhteyttä tukeen</string>
     <!-- Button text to try again after unlocking has previously failed -->
@@ -4488,7 +4488,7 @@
     <!-- GroupLinkBottomSheetDialogFragment -->
     <string name="GroupLinkBottomSheet_share_hint_requiring_approval">Kuka tahansa, jolla on tämä linkki, näkee ryhmän nimen ja kuvan ja voi pyytää liittymistä jäseneksi. Jaa linkki vain henkilöille, joihin luotat.</string>
     <string name="GroupLinkBottomSheet_share_hint_not_requiring_approval">Kuka tahansa, jolla on tämä linkki, näkee ryhmän nimen ja kuvan ja voi liittyä jäseneksi. Jaa linkki vain henkilöille, joihin luotat.</string>
-    <string name="GroupLinkBottomSheet_share_via_signal">Jaa Mollyin kautta</string>
+    <string name="GroupLinkBottomSheet_share_via_signal">Jaa Pollyin kautta</string>
     <string name="GroupLinkBottomSheet_copy">Kopioi</string>
     <string name="GroupLinkBottomSheet_qr_code">QR-koodi</string>
     <string name="GroupLinkBottomSheet_share">Jaa</string>
@@ -4646,7 +4646,7 @@
     <string name="payment_info_card_about_mobilecoin">Tietoa MobileCoinista</string>
     <string name="payment_info_card_mobilecoin_is_a_new_privacy_focused_digital_currency">MobileCoin on uusi yksityisyyden suojaan keskittyvä digitaalinen valuutta.</string>
     <string name="payment_info_card_adding_funds">Varojen lisääminen</string>
-    <string name="payment_info_card_you_can_add_funds_for_use_in">Voit lisätä rahaa käytettäväksi Mollyissa lähettämällä MobileCoineja lompakko-osoitteeseen.</string>
+    <string name="payment_info_card_you_can_add_funds_for_use_in">Voit lisätä rahaa käytettäväksi Pollyissa lähettämällä MobileCoineja lompakko-osoitteeseen.</string>
     <string name="payment_info_card_cashing_out">Nostaminen</string>
     <string name="payment_info_card_you_can_cash_out_mobilecoin">MobileCoinit voi nostaa rahana milloin tahansa MobileCoin-yhteensopivalla kauppapaikalla siirtämällä rahat sillä sijaitsevalle tilille.</string>
     <string name="payment_info_card_hide_this_card">Piilota tämä kortti?</string>
@@ -4820,7 +4820,7 @@
     <string name="ChangeNumberConfirmFragment__edit_number">Muokkaa numeroa</string>
 
     <!-- ChangeNumberRegistrationLockFragment -->
-    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Mollyin numeronvaihto – Tarvitsen apua tunnusluvun kanssa Androidilla (v2 PIN)</string>
+    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Pollyin numeronvaihto – Tarvitsen apua tunnusluvun kanssa Androidilla (v2 PIN)</string>
 
     <!-- ChangeNumberPinDiffersFragment -->
     <string name="ChangeNumberPinDiffersFragment__pins_do_not_match">Tunnusluvut eivät täsmää</string>
@@ -5384,7 +5384,7 @@
     <!-- Title of dialog telling user they need to update signal as it expired -->
     <string name="UpdateSignalExpiredDialog__title">Päivitä Polly</string>
     <!-- Message of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__message">Tämä Polly-versio on vanhentunut. Päivitä nyt jatkaaksesi Mollyin käyttöä.</string>
+    <string name="UpdateSignalExpiredDialog__message">Tämä Polly-versio on vanhentunut. Päivitä nyt jatkaaksesi Pollyin käyttöä.</string>
     <!-- Button text of expiration dialog, will take user to update the app -->
     <string name="UpdateSignalExpiredDialog__update_action">Päivitä</string>
     <!-- Button text of expiration dialog to cancel the dialog.  -->
@@ -5393,7 +5393,7 @@
     <!-- Title of dialog telling user they need to re-register signal -->
     <string name="ReregisterSignalDialog__title">Laitetta ei ole rekisteröity</string>
     <!-- Message of dialog telling user they need to re-register signal as it is no longer registered -->
-    <string name="ReregisterSignalDialog__message">Tämä laite ei ole enää rekisteröity. Rekisteröi uudelleen jatkaaksesi Mollyin käyttöä tällä laitteella.</string>
+    <string name="ReregisterSignalDialog__message">Tämä laite ei ole enää rekisteröity. Rekisteröi uudelleen jatkaaksesi Pollyin käyttöä tällä laitteella.</string>
     <!-- Button text of re-registration dialog to re-register the device.  -->
     <string name="ReregisterSignalDialog__reregister_action">Rekisteröidy uudelleen</string>
     <!-- Button text of re-registration dialog to cancel the dialog.  -->
@@ -5694,7 +5694,7 @@
     <!-- Donation receipts share PNG -->
     <string name="DonationReceiptDetailsFragment__share_receipt">Jaa kuitti</string>
     <!-- Donation receipts list end note -->
-    <string name="DonationReceiptListFragment__if_you_have">Jos olet asentanut Mollyin uudelleen, kuitit vanhemmista lahjoituksista eivät näy.</string>
+    <string name="DonationReceiptListFragment__if_you_have">Jos olet asentanut Pollyin uudelleen, kuitit vanhemmista lahjoituksista eivät näy.</string>
     <!-- Donation receipts document title -->
     <string name="DonationReceiptDetailsFragment__donation_receipt">Lahjoituskuitti</string>
     <!-- Donation receipts amount title -->
@@ -6390,10 +6390,10 @@
     <string name="GatewaySelectorBottomSheet__ideal_wero">iDEAL | Wero</string>
 
     <!-- Dialog title for launching external intent -->
-    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Siirrytäänkö pois Mollyista lahjoituksen vahvistamiseksi?</string>
-    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">Palaa Mollyiin lahjoituksen vahvistamisen jälkeen, jotta se voidaan käsitellä loppuun.</string>
+    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Siirrytäänkö pois Pollyista lahjoituksen vahvistamiseksi?</string>
+    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">Palaa Pollyiin lahjoituksen vahvistamisen jälkeen, jotta se voidaan käsitellä loppuun.</string>
     <!-- Dialog message shown when leaving Signal to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Lähetämme sinut sovellukseen %1$s. Palaa Mollyiin lahjoituksen vahvistamisen jälkeen, jotta lahjoitus voidaan käsitellä loppuun.</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Lähetämme sinut sovellukseen %1$s. Palaa Pollyiin lahjoituksen vahvistamisen jälkeen, jotta lahjoitus voidaan käsitellä loppuun.</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
@@ -6762,7 +6762,7 @@
     <!-- Toggle to require approval for all members before joining -->
     <string name="CreateCallLinkBottomSheetDialogFragment__require_admin_approval">Vaadi järjestelmänvalvojan hyväksyntä</string>
     <!-- Row label to share the link via Signal -->
-    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Jaa linkki Mollyissa</string>
+    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Jaa linkki Pollyissa</string>
     <!-- Row label to copy the link to the clipboard -->
     <string name="CreateCallLinkBottomSheetDialogFragment__copy_link">Kopioi linkki</string>
     <!-- Row label to share the link with the external share sheet -->
@@ -6852,7 +6852,7 @@
     <!-- Title of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
     <string name="TurnOnSignalBackups__title">Ota Signal Secure -varmuuskopiointi käyttöön</string>
     <!-- Body of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
-    <string name="TurnOnSignalBackups__body">Älä koskaan menetä viestiä, kun hankit uuden puhelimen tai asennat Mollyin uudelleen.</string>
+    <string name="TurnOnSignalBackups__body">Älä koskaan menetä viestiä, kun hankit uuden puhelimen tai asennat Pollyin uudelleen.</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will take the user to the flow to enable backups -->
     <string name="TurnOnSignalBackups__turn_on">Ota käyttöön</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will simply dismiss the megaphone -->
@@ -6913,9 +6913,9 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">Kaikki on valmista. Aloita varmuuskopiointi nyt.</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">Tämä voi kestää hetken. Voit käyttää Mollyia normaalisti varmuuskopioinnin aikana.</string>
+    <string name="BackupSetupCompleteBottomSheet__body">Tämä voi kestää hetken. Voit käyttää Pollyia normaalisti varmuuskopioinnin aikana.</string>
     <!-- Label for the optimize storage toggle -->
-    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimoi Mollyin tallennustila</string>
+    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimoi Pollyin tallennustila</string>
     <!-- Subtitle for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_subtitle">Vanhempi media poistetaan, mutta se voidaan ladata varmuuskopiosta milloin tahansa.</string>
     <!-- Primary button on the setup complete bottom sheet -->
@@ -6931,9 +6931,9 @@
     <string name="InactivePrimary__got_it">Selvä</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Palauta varmuuskopio asentamalla uusi kopio Mollyista. Avaa sovellus, napauta Palauta varmuuskopio ja etsi sitten varmuuskopiokansio."</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Palauta varmuuskopio asentamalla uusi kopio Pollyista. Avaa sovellus, napauta Palauta varmuuskopio ja etsi sitten varmuuskopiokansio."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Signal storage" is enabled, warning that optimized media won\'t be included -->
-    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Mollyin tallennustilan optimointi on päällä. Jos haluat sisällyttää kaiken median laitteessa olevaan varmuuskopioon, laita asetus pois päältä.</string>
+    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Pollyin tallennustilan optimointi on päällä. Jos haluat sisällyttää kaiken median laitteessa olevaan varmuuskopioon, laita asetus pois päältä.</string>
     <!-- Dialog action that takes the user to the "Optimize Signal storage" setting -->
     <string name="OnDeviceBackupsScreen__view_setting">Näytä asetus</string>
     <!-- Dialog action to proceed with turning on on-device backups without turning off "Optimize Signal storage" -->
@@ -7022,7 +7022,7 @@
     <!-- Dialog title for invalid phone number -->
     <string name="FindByActivity__invalid_phone_number">Virheellinen puhelinnumero</string>
     <!-- Dialog title when phone number is not a registered signal user -->
-    <string name="FindByActivity__invite_to_signal">Kutsu Mollyiin</string>
+    <string name="FindByActivity__invite_to_signal">Kutsu Pollyiin</string>
     <!-- Dialog title when username is not found -->
     <string name="FindByActivity__username_not_found">Käyttäjänimeä ei löydy</string>
     <!-- Dialog body for invalid username. Placeholder is the entered username. -->
@@ -7160,7 +7160,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">Varmuuskopiotilausta ei voitu lunastaa</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">Tapahtui virhe, eikä varmuuskopiointia voitu suorittaa loppuun. Varmista, että käytät Mollyin uusinta versiota ja yritä uudelleen. Jos ongelma jatkuu, ota yhteyttä tukeen.</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">Tapahtui virhe, eikä varmuuskopiointia voitu suorittaa loppuun. Varmista, että käytät Pollyin uusinta versiota ja yritä uudelleen. Jos ongelma jatkuu, ota yhteyttä tukeen.</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">Tapahtui virhe, eikä varmuuskopiointia voitu suorittaa loppuun. Jos ongelma jatkuu, ota yhteyttä tukeen.</string>
     <!-- Dialog action button that will allow you to check for any Signal version updates -->
@@ -7242,7 +7242,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">Viimeistä varmuuskopiointia ei voitu suorittaa loppuun. Varmista, että puhelimesi on yhdistetty Wi-Fi-verkkoon, ja yritä uudelleen napauttamalla Varmuuskopioi nyt.</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Signal -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">Viimeistä varmuuskopiointia ei voitu suorittaa loppuun. Varmista, että käytät Mollyin uusinta versiota ja yritä uudelleen.</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">Viimeistä varmuuskopiointia ei voitu suorittaa loppuun. Varmista, että käytät Pollyin uusinta versiota ja yritä uudelleen.</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">Viestien määrä ylittää tallennusrajan. Poista joitakin viestejä ja yritä uudelleen.</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7450,7 +7450,7 @@
     <!-- Displays the date the subscription expired. Placeholder is the date. -->
     <string name="RemoteBackupsSettingsFragment__expired_on_s">Päättyi %1$s</string>
     <!-- Displayed at the top of the screen when no backup is currently enabled -->
-    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Varmuuskopioi viestihistoriasi, jotta et koskaan menetä tietoja, kun hankit uuden puhelimen tai asennat Mollyin uudelleen.</string>
+    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Varmuuskopioi viestihistoriasi, jotta et koskaan menetä tietoja, kun hankit uuden puhelimen tai asennat Pollyin uudelleen.</string>
     <!-- Section header for other ways to back up -->
     <string name="RemoteBackupsSettingsFragment__other_ways_to_backup">Muita tapoja varmuuskopioida</string>
     <!-- Row title for performing on-device backup -->
@@ -7682,7 +7682,7 @@
     <!-- Screen body shown when upgrading on-device backups to a new recovery key (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__local_backup_upgrade_description_bold">Tämä avain korvaa laitteella olevan varmuuskopion avaimen.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 1). -->
-    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">Palautusavain on 64 merkkiä sisältävä koodi, jonka avulla voit palauttaa varmuuskopiot, kun asennat Mollyin uudelleen.</string>
+    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">Palautusavain on 64 merkkiä sisältävä koodi, jonka avulla voit palauttaa varmuuskopiot, kun asennat Pollyin uudelleen.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description_bold">Avain on sama kuin laitteellasi oleva palautusavain.</string>
     <!-- Screen body shown when enabling on-device backups while Signal Secure Backups are already enabled (part 2, bolded). -->
@@ -7720,7 +7720,7 @@
     <!-- Dialog message shown when there is an error saving the recovery key because no compatible password manager was detected. -->
     <string name="MessageBackupsKeyRecordScreen__missing_password_manager_message">Sinulla ei ole salasananhallintaa määritettynä, tai käyttämääsi salasananhallintaa ei tueta.</string>
     <!-- Dialog message shown when there is an error saving the recovery key because the user previously chose not to save Signal passwords to their password manager. -->
-    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">Valitsit aiemmin, ettet halua tallentaa Mollyin salasanaa Google Password Manageriin. Poista Polly Google Password Managerin asetusten kohdasta \"Hylätyt sivustot ja sovellukset\" ja yritä uudelleen.</string>
+    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">Valitsit aiemmin, ettet halua tallentaa Pollyin salasanaa Google Password Manageriin. Poista Polly Google Password Managerin asetusten kohdasta \"Hylätyt sivustot ja sovellukset\" ja yritä uudelleen.</string>
     <!-- Label for a button that navigates to the device settings -->
     <string name="MessageBackupsKeyRecordScreen__go_to_settings">Siirry asetuksiin</string>
     <!-- Action button label -->
@@ -7738,13 +7738,13 @@
     <!-- Dialog title for confirming you need to disable optimized storage and download media to rotate AEP key -->
     <string name="MessageBackupsKeyRecordScreen__download_media">Lataa media</string>
     <!-- Dialog body for confirming you need to disable optimized storage and download media to rotate AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">Uuden palautusavaimen luomiseksi sinun on poistettava käytöstä Optimoi Mollyin tallennustila ja odotettava, kunnes mediasisältö on ladattu. Kun lataus on valmis, voit luoda uuden avaimen.</string>
+    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">Uuden palautusavaimen luomiseksi sinun on poistettava käytöstä Optimoi Pollyin tallennustila ja odotettava, kunnes mediasisältö on ladattu. Kun lataus on valmis, voit luoda uuden avaimen.</string>
     <!-- Action label to turn off optimized storage and download media -->
     <string name="MessageBackupsKeyRecordScreen__turn_off_and_download">Poista käytöstä ja lataa</string>
     <!-- Bottom Sheet title for creating a new AEP key -->
     <string name="MessageBackupsKeyRecordScreen__create_a_new_backup_key">Luo uusi palautusavain</string>
     <!-- Bottom Sheet body for creating a new AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">Uuden avaimen luominen on tarpeen vain, jos joku muu tietää sen. Sinun on ladattava varmuuskopio uudelleen, mediasisältö mukaan lukien. Jos Optimoi Mollyin tallennustila -toiminto on käytössä, sinun on ensin ladattava sivuun siirretty media.</string>
+    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">Uuden avaimen luominen on tarpeen vain, jos joku muu tietää sen. Sinun on ladattava varmuuskopio uudelleen, mediasisältö mukaan lukien. Jos Optimoi Pollyin tallennustila -toiminto on käytössä, sinun on ensin ladattava sivuun siirretty media.</string>
     <!-- Dialog title shown when user attempts to exit backup setup before completion -->
     <string name="MessageBackupsKeyRecordScreen__exit_backup_setup">Poistutaanko varmuuskopioinnin asetuksista?</string>
     <!-- Dialog body warning user that backup setup is incomplete -->
@@ -7975,7 +7975,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">Varmuuskopioinnin tallennustila täynnä</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">Olet saavuttanut varmuuskopioinnin tilarajan. Vapauta tilaa Mollyissa, jotta voit jatkaa keskustelujen ja median varmuuskopiointia.</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">Olet saavuttanut varmuuskopioinnin tilarajan. Vapauta tilaa Pollyissa, jotta voit jatkaa keskustelujen ja median varmuuskopiointia.</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">Varmuuskopio epäonnistui</string>
     <!-- Notification body for when initial backup failed -->
@@ -8425,7 +8425,7 @@
     <!-- Context menu entry that copies a shared contact detail to the clipboard -->
     <string name="SharedContactDetailsScreen__copy">Kopioi</string>
     <!-- Row that invites a shared contact who is not yet on Signal -->
-    <string name="SharedContactDetailsScreen__invite_to_signal">Kutsu Mollyiin</string>
+    <string name="SharedContactDetailsScreen__invite_to_signal">Kutsu Pollyiin</string>
     <!-- Row that saves a shared contact into the device address book -->
     <string name="SharedContactDetailsScreen__add_to_phone_contacts">Lisää puhelimen yhteystietoihin</string>
     <!-- Row that adds a shared contact to a Signal group -->
@@ -8437,14 +8437,14 @@
     <!-- Toast shown when there is no map app to open a shared address in -->
     <string name="SharedContactDetailsScreen__couldnt_open_maps">Karttojen avaaminen epäonnistui</string>
     <!-- Subject line of an email invitation to Signal -->
-    <string name="SharedContactDetailsScreen__join_me_on_signal">Liity Mollyiin</string>
+    <string name="SharedContactDetailsScreen__join_me_on_signal">Liity Pollyiin</string>
 
     <!-- Title of the bottom sheet that confirms the user wants a brand new recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__reset_your_recovery_key">Palauta palautusavain oletusasetuksiin</string>
     <!-- First paragraph of the bottom sheet body, explaining what a reset does. -->
     <string name="ResetRecoveryKeyBottomSheet__resetting_your_recovery_key_will_create_a_new_key">Palautusavaimen palauttaminen oletusasetuksiin luo uuden Signal Login -avaimen. Tämä on tarpeen vain, jos joku muu tietää avaimen.</string>
     <!-- Second paragraph of the bottom sheet body, explaining what a reset means for backups. -->
-    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">Jos varmuuskopiointi on käytössä, sinun on ladattava varmuuskopio uudelleen, mediasisältö mukaan lukien. Jos Optimoi Mollyin tallennustila -toiminto on käytössä, sinun on ensin ladattava sivuun siirretty media.</string>
+    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">Jos varmuuskopiointi on käytössä, sinun on ladattava varmuuskopio uudelleen, mediasisältö mukaan lukien. Jos Optimoi Pollyin tallennustila -toiminto on käytössä, sinun on ensin ladattava sivuun siirretty media.</string>
     <!-- Bottom sheet action that continues on to reset the recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__continue">Jatka</string>
     <!-- Dialog body shown when the recovery key change limit is exhausted and the user does not have backups enabled. -->

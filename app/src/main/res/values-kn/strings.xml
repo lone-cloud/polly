@@ -2565,7 +2565,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">ಸಂಪರ್ಕಗಳಿಗೆ ಸೇರಿಸಿ</string>
-    <string name="SharedContactView_invite_to_signal">Mollyಗೆ ಆಮಂತ್ರಿಸಿ</string>
+    <string name="SharedContactView_invite_to_signal">Pollyಗೆ ಆಮಂತ್ರಿಸಿ</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">ಸಂದೇಶ</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -3225,7 +3225,7 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">ಹೊಸ ಪಾಸ್‌‌ಫ್ರೇಸ್ ಪುನರಾವರ್ತಿಸಿ</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Mollyಗೆ ಆಮಂತ್ರಿಸಿ</string>
+    <string name="contact_selection_activity__invite_to_signal">Pollyಗೆ ಆಮಂತ್ರಿಸಿ</string>
     <string name="contact_selection_activity__new_group">ಹೊಸ ಗುಂಪು</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">ಸಂಪರ್ಕಗಳನ್ನು ರಿಫ್ರೆಶ್ ಮಾಡಿ</string>

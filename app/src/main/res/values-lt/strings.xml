@@ -322,7 +322,7 @@
     <!-- ContactsDatabase -->
     <string name="ContactsDatabase_message_s">Žinutė %1$s</string>
     <string name="ContactsDatabase_signal_call_s">„Polly“ balso skambutis %1$s</string>
-    <string name="ContactsDatabase_signal_video_call_s">Mollyinis vaizdo skambutis %1$s</string>
+    <string name="ContactsDatabase_signal_video_call_s">Pollyinis vaizdo skambutis %1$s</string>
 
     <!-- ContactNameEditActivity -->
     <!-- Toolbar title for contact name edit activity -->
