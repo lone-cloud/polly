@@ -123,8 +123,8 @@ jobs:
           for apk in "${apks[@]}"; do
             certs=$("$apksigner" verify --print-certs "$apk")
             mapfile -t signers < <(printf '%s\n' "$certs" \
-              | sed -n 's/^Signer #[0-9][0-9]* certificate SHA-256 digest: //p' \
-              | tr '[:upper:]' '[:lower:]' | tr -d ':')
+              | sed -nE 's/^.*certificate SHA-256 digest: *//p' \
+              | tr '[:upper:]' '[:lower:]' | tr -d ': ')
             if [ ${#signers[@]} -ne 1 ]; then
               echo "::error::Expected exactly one signer for $apk, found ${#signers[@]}"
               exit 1
