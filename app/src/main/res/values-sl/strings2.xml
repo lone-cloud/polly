@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly je zaklenjen</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly je zaklenjen</string>
     <string name="please_wait">Prosimo, počakajte …</string>
     <string name="UsernameShareBottomSheet__copy_or_share_a_username_link">Kopirajte ali delite povezavo uporabniškega imena</string>
 </resources>

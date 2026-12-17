@@ -415,7 +415,8 @@ fun NotificationsSettingsScreen(
       }
 
       val notificationMethods = NotificationDeliveryMethod.entries.filter { method ->
-        !state.isLinkedDevice || method != NotificationDeliveryMethod.UNIFIEDPUSH
+        method != NotificationDeliveryMethod.FCM &&
+        (!state.isLinkedDevice || method != NotificationDeliveryMethod.UNIFIEDPUSH)
       }
       val showAlertIcon = when (state.preferredNotificationMethod) {
         NotificationDeliveryMethod.FCM -> !state.canReceiveFcm

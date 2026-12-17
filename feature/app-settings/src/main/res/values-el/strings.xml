@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">Επανεγγραφή στον λογαριασμό</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">Αναβάθμιση του Molly</string>
+    <string name="preferences_account_update_signal">Αναβάθμιση του Polly</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">Διαγραφή όλων των δεδομένων</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">Δημιουργία αναφοράς…</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Η αναφορά σου δημιουργείται μόνο κατά την εξαγωγή και δεν αποθηκεύεται από το Molly στη συσκευή σου.</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Η αναφορά σου δημιουργείται μόνο κατά την εξαγωγή και δεν αποθηκεύεται από το Polly στη συσκευή σου.</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -535,7 +535,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">Χρήση κλειδώματος οθόνης</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">Οι ρυθμίσεις κλειδώματος της συσκευής σου Android θα πρέπει να ξεκλειδώνουν το Molly όταν φεύγεις ή αλλάζεις εφαρμογές. Όταν είναι κλειδωμένη, οι προεπισκοπήσεις ειδοποιήσεων δεν θα εμφανίζουν το περιεχόμενο του μηνύματος.</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">Οι ρυθμίσεις κλειδώματος της συσκευής σου Android θα πρέπει να ξεκλειδώνουν το Polly όταν φεύγεις ή αλλάζεις εφαρμογές. Όταν είναι κλειδωμένη, οι προεπισκοπήσεις ειδοποιήσεων δεν θα εμφανίζουν το περιεχόμενο του μηνύματος.</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">Έναρξη κλειδώματος οθόνης</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -547,9 +547,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">Προσαρμοσμένος χρόνος</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Χρήση κλειδώματος οθόνης Molly</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Χρήση κλειδώματος οθόνης Polly</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Απενεργοποίησε το κλείδωμα οθόνης Molly</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Απενεργοποίησε το κλείδωμα οθόνης Polly</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">Βοήθεια</string>
@@ -562,7 +562,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">Άδειες</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">Όροι &amp; Πολιτική Απορρήτου</string>
-    <string name="HelpFragment__copyright_signal_messenger">Copyright Molly Messenger</string>
+    <string name="HelpFragment__copyright_signal_messenger">Copyright Polly Messenger</string>
     <string name="HelpFragment__licenced_under_the_agplv3">Υπό τους όρους της άδειας GNU AGPLv3</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Το Signal είναι ένας μη κερδοσκοπικός οργανισμός</string>
@@ -571,7 +571,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">Τα εικονίδια και τα ονόματα εφαρμογών είναι ορατά στην αρχική οθόνη και στο συρτάρι εφαρμογών.</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Molly.</string>
+    <string name="preferences__app_icon_notification_warning">Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Polly.</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">Γραφικό που δείχνει πού θα είναι ορατό το εικονίδιο της εφαρμογής αντικατάστασης.</string>
 
@@ -591,9 +591,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">Αλλαγή του εικονιδίου και ονόματος της εφαρμογής σε \"%1$s\"</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">Θα πρέπει να κλείσεις το Molly για να αλλάξεις το εικονίδιο και το όνομα της εφαρμογής. Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Molly.</string>
+    <string name="preferences__app_icon_dialog_description">Θα πρέπει να κλείσεις το Polly για να αλλάξεις το εικονίδιο και το όνομα της εφαρμογής. Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Polly.</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">Επίλεξε ένα εικονίδιο και ένα όνομα της εφαρμογής, τα οποία θα είναι ορατά στην αρχική οθόνη και στο συρτάρι εφαρμογών του τηλεφώνου σου. Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Molly. Μάθε περισσότερα</string>
+    <string name="preferences__app_icon_warning_learn_more">Επίλεξε ένα εικονίδιο και ένα όνομα της εφαρμογής, τα οποία θα είναι ορατά στην αρχική οθόνη και στο συρτάρι εφαρμογών του τηλεφώνου σου. Οι ειδοποιήσεις θα εμφανίζουν πάντα το προεπιλεγμένο εικονίδιο και το όνομα Polly. Μάθε περισσότερα</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">Μάθε περισσότερα</string>
 
@@ -623,7 +623,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">Δεν έχεις ορίσει ακόμα συνθηματικό!</string>
     <string name="ApplicationPreferencesActivity_disable">Απενεργοποίηση</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">Απενεργοποίηση συνθηματικού;</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Αυτό θα ξεκλειδώσει μόνιμα το Molly και τις ειδοποιήσεις μηνυμάτων.</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Αυτό θα ξεκλειδώσει μόνιμα το Polly και τις ειδοποιήσεις μηνυμάτων.</string>
     <string name="PrivacySettingsFragment__app_security">Ασφάλεια εφαρμογής</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">Να μην επιτρέπονται τα στιγμιότυπα οθόνης στη λίστα με τα πρόσφατα και μέσα στην εφαρμογή</string>
@@ -669,7 +669,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">Αυτή η ρύθμιση δεν αποτελεί εγγύηση, και το πληκτρολόγιό σου μπορεί να την αγνοήσει.</string>
     <string name="preferences__typing_indicators">Δείκτες πληκτρολόγησης</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">Επίλεξε ποια άτομα μπορούν να δουν τον αριθμό τηλεφώνου σου και ποια μπορούν να τον χρησιμοποιήσουν για να επικοινωνήσουν μαζί σου στο Molly.</string>
+    <string name="preferences_app_protection__choose_who_can_see">Επίλεξε ποια άτομα μπορούν να δουν τον αριθμό τηλεφώνου σου και ποια μπορούν να τον χρησιμοποιήσουν για να επικοινωνήσουν μαζί σου στο Polly.</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">Πληρωμές</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -685,7 +685,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">Όχι τώρα</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">Μάθε περισσότερα</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -736,7 +736,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">Δεν ήταν δυνατή η εξαργύρωση της συνδρομής σου για δημιουργία αντιγράφων ασφαλείας</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">Κάνε μια δωρεά στο Molly</string>
+    <string name="AppSettingsScreen__donate_to_signal">Κάνε μια δωρεά στο Polly</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">Εσωτερικές προτιμήσεις</string>
     <!-- App settings row that opens linked devices -->
@@ -924,9 +924,9 @@
     <!-- Explanation below the name, about and badges rows on the profile screen, saying who can see your profile -->
     <string name="CreateProfileActivity_signal_profiles_are_end_to_end_encrypted">Το προφίλ σου και οι αλλαγές σε αυτό θα είναι ορατά στα άτομα στα οποία στέλνεις μηνύματα, στις επαφές και στις ομάδες σου.</string>
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_title">Αναβάθμιση του Molly</string>
+    <string name="EditProfileFragment_deprecated_dialog_title">Αναβάθμιση του Polly</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">Αυτή η έκδοση Molly έχει λήξει. Αναβάθμισε τώρα για να συνεχίσεις να χρησιμοποιείς το Molly.</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">Αυτή η έκδοση Polly έχει λήξει. Αναβάθμισε τώρα για να συνεχίσεις να χρησιμοποιείς το Polly.</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">Ενημέρωση</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1066,19 +1066,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">Δεν βρέθηκε αυτός ο χρήστης.</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Για να σαρώσεις έναν κωδικό QR, δώσε στο Molly πρόσβαση στην κάμερά.</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Για να σαρώσεις έναν κωδικό QR, δώσε στο Polly πρόσβαση στην κάμερά.</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">Να δοθεί πρόσβαση</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">Το Molly χρειάζεται πρόσβαση στην κάμερα για τη σάρωση κωδικών QR</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">Το Polly χρειάζεται πρόσβαση στην κάμερα για τη σάρωση κωδικών QR</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">Αποθηκευτικός χώρος</string>
     <string name="preferences_storage__storage_usage">Χρήση αποθηκευτικού χώρου</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Αποθηκευτικός χώρος Molly</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Αποθηκευτικός χώρος Polly</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Βελτιστοποίηση αποθηκευτικού χώρου Molly</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Βελτιστοποίηση αποθηκευτικού χώρου Polly</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">Τα αχρησιμοποίητα πολυμέσα θα μειωθούν, αλλά μπορούν να ληφθούν από το αντίγραφο ασφαλείας σου ανά πάσα στιγμή.</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1104,7 +1104,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">Τα αρχεία πολυμέσων θα διαγραφούν από το αντίγραφο ασφαλείας που βρίσκεται στη συσκευή σου</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Η ενεργοποίηση της επιλογής «Βελτιστοποίηση αποθηκευτικού χώρου Molly» θα διαγράψει τα παλιά αρχεία πολυμέσων από τη συσκευή σου. Μπορείς να τα κατεβάσεις ξανά ανά πάσα στιγμή. Επίσης, θα διαγράψει τα παλιά αρχεία πολυμέσων από το αντίγραφο ασφαλείας στη συσκευή σου.</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Η ενεργοποίηση της επιλογής «Βελτιστοποίηση αποθηκευτικού χώρου Polly» θα διαγράψει τα παλιά αρχεία πολυμέσων από τη συσκευή σου. Μπορείς να τα κατεβάσεις ξανά ανά πάσα στιγμή. Επίσης, θα διαγράψει τα παλιά αρχεία πολυμέσων από το αντίγραφο ασφαλείας στη συσκευή σου.</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">Ενεργοποίηση</string>
 
@@ -1134,7 +1134,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">Αποτυχία ανοίγματος επιλογέα.</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">Για να ενεργοποιήσεις τις ειδοποιήσεις, το Molly χρειάζεται άδεια για να τις εμφανίσει.</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">Για να ενεργοποιήσεις τις ειδοποιήσεις, το Polly χρειάζεται άδεια για να τις εμφανίσει.</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">Ενεργοποίηση</string>
     <string name="NotificationsSettingsFragment__calls">Κλήσεις</string>
@@ -1233,7 +1233,7 @@
     <string name="preferences_communication__category_censorship_circumvention">Παράκαμψη λογοκρισίας</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">Παράκαμψη λογοκρισίας</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Αν είναι ενεργοποιημένο, το Molly θα προσπαθήσει να παρακάμψει την λογοκρισία. Μην ενεργοποιήσεις αυτή την επιλογή εκτός και αν βρίσκεσαι σε περιοχή όπου το Molly έχει λογοκριθεί/μπλοκαριστεί.</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Αν είναι ενεργοποιημένο, το Polly θα προσπαθήσει να παρακάμψει την λογοκρισία. Μην ενεργοποιήσεις αυτή την επιλογή εκτός και αν βρίσκεσαι σε περιοχή όπου το Polly έχει λογοκριθεί/μπλοκαριστεί.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">Η παράκαμψη λογοκρισίας ενεργοποιήθηκε βάσει του αριθμού τηλεφώνου του λογαριασμού σου.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1250,7 +1250,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">Αυτόματη επαλήθευση κλειδιού</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">Όταν είναι ενεργοποιημένο, το Molly θα επιχειρήσει να επαληθεύσει αυτόματα την κρυπτογράφηση των προσωπικών συνομιλιών.</string>
+    <string name="preferences_automatic_key_verification_body">Όταν είναι ενεργοποιημένο, το Polly θα επιχειρήσει να επαληθεύσει αυτόματα την κρυπτογράφηση των προσωπικών συνομιλιών.</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

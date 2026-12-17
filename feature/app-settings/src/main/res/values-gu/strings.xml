@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">એકાઉન્ટને ફરીથી રજીસ્ટર કરો</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">Mollyને અપડેટ કરો</string>
+    <string name="preferences_account_update_signal">Pollyને અપડેટ કરો</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">બધા ડેટા ડિલીટ કરો</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">રિપોર્ટ જનરેટ કરી રહ્યાં છીએ…</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">તમારો રિપોર્ટ ફક્ત એક્સપોર્ટ વખતે જ જનરેટ થાય છે અને Molly દ્વારા તમારા ડિવાઇસ પર સ્ટોર થતો નથી.</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">તમારો રિપોર્ટ ફક્ત એક્સપોર્ટ વખતે જ જનરેટ થાય છે અને Polly દ્વારા તમારા ડિવાઇસ પર સ્ટોર થતો નથી.</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -535,7 +535,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">સ્ક્રીન લૉક વાપરો</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">જ્યારે તમે ઍપમાંથી બહાર નીકળો અથવા સ્વિચ કરો ત્યારે Mollyને અનલૉક કરવા માટે તમારા Android ડિવાઇસના લૉક સેટિંગ્સ હોવા જરૂરી છે. જ્યારે લૉક હોય, ત્યારે નોટિફિકેશન પ્રિવ્યૂ મેસેજની વિષયવસ્તુ બતાવશે નહીં.</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">જ્યારે તમે ઍપમાંથી બહાર નીકળો અથવા સ્વિચ કરો ત્યારે Pollyને અનલૉક કરવા માટે તમારા Android ડિવાઇસના લૉક સેટિંગ્સ હોવા જરૂરી છે. જ્યારે લૉક હોય, ત્યારે નોટિફિકેશન પ્રિવ્યૂ મેસેજની વિષયવસ્તુ બતાવશે નહીં.</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">સ્ક્રીન લૉક શરૂ કરો</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -547,9 +547,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">કસ્ટમ સમય</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Molly સ્ક્રીન લૉક વાપરો</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Polly સ્ક્રીન લૉક વાપરો</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Molly સ્ક્રીન લૉક બંધ કરો</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Polly સ્ક્રીન લૉક બંધ કરો</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">મદદ</string>
@@ -562,7 +562,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">લાઇસન્સ</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">શરતો &amp; ગોપનીયતા નીતિ</string>
-    <string name="HelpFragment__copyright_signal_messenger">કોપીરાઇટ Molly મેસેન્જર</string>
+    <string name="HelpFragment__copyright_signal_messenger">કોપીરાઇટ Polly મેસેન્જર</string>
     <string name="HelpFragment__licenced_under_the_agplv3">GNU AGPLv3 હેઠળ લાઇસન્સ પ્રાપ્ત</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Signal બિનનફાકારક સંસ્થા છે</string>
@@ -571,7 +571,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">ઍપ આઇકન અને નામ હોમ સ્ક્રીન અને ઍપ ડ્રોઅર પર દેખાય છે.</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">નોટિફિકેશન હંમેશા ડિફોલ્ટ Molly આઇકન અને નામ પ્રદર્શિત કરશે.</string>
+    <string name="preferences__app_icon_notification_warning">નોટિફિકેશન હંમેશા ડિફોલ્ટ Polly આઇકન અને નામ પ્રદર્શિત કરશે.</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">રિપ્લેસમેન્ટ ઍપ આઇકન ક્યાં દેખાશે તે દર્શાવતું ગ્રાફિક.</string>
 
@@ -591,9 +591,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">ઍપ આઇકન અને નામને બદલીને \"%1$s\" કરો</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">ઍપ આઇકન અને નામ બદલવા માટે Mollyને બંધ કરવાની જરૂર પડશે. નોટિફિકેશન હંમેશા ડિફોલ્ટ Molly આઇકન અને નામ પ્રદર્શિત કરશે.</string>
+    <string name="preferences__app_icon_dialog_description">ઍપ આઇકન અને નામ બદલવા માટે Pollyને બંધ કરવાની જરૂર પડશે. નોટિફિકેશન હંમેશા ડિફોલ્ટ Polly આઇકન અને નામ પ્રદર્શિત કરશે.</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">એવું ઍપ આઇકન અને નામ પસંદ કરો, જે તમારા ફોનની હોમ સ્ક્રીન અને ઍપ ડ્રોઅર પર દેખાશે. નોટિફિકેશન હંમેશા ડિફોલ્ટ Molly આઇકન અને નામ પ્રદર્શિત કરશે. વધુ જાણો</string>
+    <string name="preferences__app_icon_warning_learn_more">એવું ઍપ આઇકન અને નામ પસંદ કરો, જે તમારા ફોનની હોમ સ્ક્રીન અને ઍપ ડ્રોઅર પર દેખાશે. નોટિફિકેશન હંમેશા ડિફોલ્ટ Polly આઇકન અને નામ પ્રદર્શિત કરશે. વધુ જાણો</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">વધુ જાણો</string>
 
@@ -623,7 +623,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">તમે પાસફ્રેઝ હજુ સુધી સેટ કર્યો નથી!</string>
     <string name="ApplicationPreferencesActivity_disable">અક્ષમ કરો</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">પાસફ્રેઝ અક્ષમ કરવો છે?</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">આ કાયમી ધોરણે Molly અને મેસેજ નોટિફિકેશનને અનલૉક કરશે.</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">આ કાયમી ધોરણે Polly અને મેસેજ નોટિફિકેશનને અનલૉક કરશે.</string>
     <string name="PrivacySettingsFragment__app_security">ઍપની સુરક્ષા</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">તાજેતરના લિસ્ટમાં અને ઍપમાંના સ્ક્રીનશૉટને બ્લૉક કરો</string>
@@ -669,7 +669,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">આ સેટિંગની ગેરંટી નથી અને તમારું કીબોર્ડ તેને અવગણી શકે છે.</string>
     <string name="preferences__typing_indicators">ટાઇપિંગ સૂચક</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">તમારો ફોન નંબર કોણ જોઈ શકે અને Molly પર તેના વડે કોણ તમારો સંપર્ક કરી શકે તે પસંદ કરો.</string>
+    <string name="preferences_app_protection__choose_who_can_see">તમારો ફોન નંબર કોણ જોઈ શકે અને Polly પર તેના વડે કોણ તમારો સંપર્ક કરી શકે તે પસંદ કરો.</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">પેમેન્ટ્સ</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -685,7 +685,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">અત્યારે નહીં</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">વધુ જાણો</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -736,7 +736,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">તમારું બેકઅપ સબ્સ્ક્રિપ્શન રિડીમ કરી શકાયું નથી</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">Molly માટે ફાળો આપો</string>
+    <string name="AppSettingsScreen__donate_to_signal">Polly માટે ફાળો આપો</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">આંતરિક પસંદગીઓ</string>
     <!-- App settings row that opens linked devices -->
@@ -926,7 +926,7 @@
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
     <string name="EditProfileFragment_deprecated_dialog_title">સિગ્નલ ને અપડેટ કરો</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">Mollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. Mollyનો ઉપયોગ ચાલુ રાખવા માટે હમણાં જ અપડેટ કરો.</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">Pollyનું આ વર્ઝન સમાપ્ત થઈ ગયું છે. Pollyનો ઉપયોગ ચાલુ રાખવા માટે હમણાં જ અપડેટ કરો.</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">અપડેટ</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1066,19 +1066,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">આ ઉપયોગકર્તા મળી શક્યા નહીં.</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">QR કોડ સ્કેન કરવા માટે, કૅમેરા પર Molly ઍક્સેસની મંજૂરી આપો.</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">QR કોડ સ્કેન કરવા માટે, કૅમેરા પર Polly ઍક્સેસની મંજૂરી આપો.</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">ઍક્સેસ આપો</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">QR કોડ સ્કેન કરવા માટે Mollyને કૅમેરા ઍક્સેસની જરૂર છે</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">QR કોડ સ્કેન કરવા માટે Pollyને કૅમેરા ઍક્સેસની જરૂર છે</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">સ્ટોરેજ</string>
     <string name="preferences_storage__storage_usage">સ્ટોરેજ વપરાશ</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Molly સ્ટોરેજ</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Polly સ્ટોરેજ</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Molly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Polly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">ન વપરાયેલ મીડિયાને ઓફલોડ કરવામાં આવશે, પરંતુ તમારા બેકઅપમાંથી ગમે ત્યારે ડાઉનલોડ કરી શકાય છે.</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1104,7 +1104,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">તમારા ડિવાઇસ પરના બેકઅપ પરથી મીડિયા દૂર થઈ જશે</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">\"Molly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો\" ચાલુ કરવાથી તમારા ડિવાઇસ પરથી જૂના મીડિયા ઓફલોડ થઈ જશે. તમે તેને કોઈ પણ સમયે ફરીથી ડાઉનલોડ કરી શકો છો. તે તમારા ડિવાઇસ પરના બેકઅપ પરથી જૂના મીડિયા પણ દૂર કરશે.</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">\"Polly સ્ટોરેજ ઑપ્ટિમાઇઝ કરો\" ચાલુ કરવાથી તમારા ડિવાઇસ પરથી જૂના મીડિયા ઓફલોડ થઈ જશે. તમે તેને કોઈ પણ સમયે ફરીથી ડાઉનલોડ કરી શકો છો. તે તમારા ડિવાઇસ પરના બેકઅપ પરથી જૂના મીડિયા પણ દૂર કરશે.</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">ચાલુ કરો</string>
 
@@ -1134,7 +1134,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">પીકર ખોલવામાં નિષ્ફળ.</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">નોટિફિકેશનને સક્ષમ કરવા માટે, Mollyને તેમને પ્રદર્શિત કરવાની પરવાનગીની જરૂર છે.</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">નોટિફિકેશનને સક્ષમ કરવા માટે, Pollyને તેમને પ્રદર્શિત કરવાની પરવાનગીની જરૂર છે.</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">ચાલુ કરો</string>
     <string name="NotificationsSettingsFragment__calls">કૉલ</string>
@@ -1233,7 +1233,7 @@
     <string name="preferences_communication__category_censorship_circumvention">સેન્સરશિપ ઉપાય</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">સેન્સરશિપ ઉપાય</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">જો સક્ષમ હોય, તો Molly સેન્સરશીપને અવળું કરવાનો પ્રયાસ કરશે. જ્યાં સુધી તમે Molly સેન્સર કરેલ નથી ત્યાં સુધી આ સુવિધાને સક્ષમ કરશો નહીં.</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">જો સક્ષમ હોય, તો Polly સેન્સરશીપને અવળું કરવાનો પ્રયાસ કરશે. જ્યાં સુધી તમે Polly સેન્સર કરેલ નથી ત્યાં સુધી આ સુવિધાને સક્ષમ કરશો નહીં.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">તમારા એકાઉન્ટના ફોન નંબરના આધારે સેન્સરશિપ ઉપાય સક્રિય કરવામાં આવી છે.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1250,7 +1250,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">ઓટોમેટિક કી વેરિફિકેશન</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">જ્યારે સક્ષમ હશે, ત્યારે Molly 1:1 ચેટના એન્ક્રિપ્શનને આપમેળે વેરિફાય કરવાનો પ્રયાસ કરશે.</string>
+    <string name="preferences_automatic_key_verification_body">જ્યારે સક્ષમ હશે, ત્યારે Polly 1:1 ચેટના એન્ક્રિપ્શનને આપમેળે વેરિફાય કરવાનો પ્રયાસ કરશે.</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

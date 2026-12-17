@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly ได้ถูกล็อก</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly ได้ถูกล็อก</string>
     <string name="please_wait">โปรดรอ…</string>
     <string name="UsernameShareBottomSheet__copy_or_share_a_username_link">คัดลอกหรือแชร์ลิงก์ชื่อผู้ใช้</string>
 </resources>

@@ -31,7 +31,7 @@
   <!-- Removed by excludeNonTranslatables <string name="AlbumThumbnailView_plus" translatable="false">\+%d</string> -->
 
     <!-- ApplicationMigrationActivity -->
-    <string name="ApplicationMigrationActivity__signal_is_updating">Molly se ažurira …</string>
+    <string name="ApplicationMigrationActivity__signal_is_updating">Polly se ažurira …</string>
 
     <!-- ApplicationPreferencesActivity -->
     <string name="ApplicationPreferencesActivity_error_connecting_to_server">Greška pri povezivanju sa serverom!</string>
@@ -65,7 +65,7 @@
     <string name="AttachmentKeyboard_location">Lokacija</string>
     <!-- Text for a button that will allow users to create a poll -->
     <string name="AttachmentKeyboard_poll">Anketa</string>
-    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">Mollyu je potrebno dopuštenje da prikaže vaše slike i videozapise</string>
+    <string name="AttachmentKeyboard_Signal_needs_permission_to_show_your_photos_and_videos">Pollyu je potrebno dopuštenje da prikaže vaše slike i videozapise</string>
     <!-- Text for a button prompting users to allow Signal access to their gallery storage -->
     <string name="AttachmentKeyboard_allow_access">Dozvoli pristup</string>
     <string name="AttachmentKeyboard_payment">Plaćanje</string>
@@ -76,34 +76,34 @@
     <!-- Option in menu to go to settings -->
     <string name="AttachmentKeyboard_go_to_settings">Go to Settings</string>
     <!-- Text explaining that Signal has limited access to photos -->
-    <string name="AttachmentKeyboard_signal_has_limited_access">Molly ima ograničen pristup fotografijama ili videozapisima</string>
+    <string name="AttachmentKeyboard_signal_has_limited_access">Polly ima ograničen pristup fotografijama ili videozapisima</string>
     <!-- Text shown when user has given no photos for Signal to access and an explanation on how to change those permissions -->
     <string name="AttachmentKeyboard_no_photos_found">Fotografije nisu pronađene, odaberite fotografije i videozapise koji će se pojaviti ovdje ili promijenite dozvole</string>
 
     <!-- MediaGalleryFragment -->
     <!-- Text describing that no photos or videos are currently found in the gallery and that Signal can only access media that the user allows -->
-    <string name="MediaGalleryFragment__no_photos_found">Nisu pronađene fotografije ili videozapisi. Molly ima pristup samo fotografijama i videozapisima koje ste odabrali.</string>
+    <string name="MediaGalleryFragment__no_photos_found">Nisu pronađene fotografije ili videozapisi. Polly ima pristup samo fotografijama i videozapisima koje ste odabrali.</string>
 
     <!-- AttachmentManager -->
     <string name="AttachmentManager_cant_open_media_selection">Nije pronađena aplikacija za biranje priloga.</string>
-    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">Mollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao priložiti slike, video i audiozapise, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
-    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">Mollyu je potrebno dopuštenje da pristupi kontaktima kako bi mogao priložiti informacije o njima, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kontakti\".</string>
-    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">Mollyu je potrebno dopuštenje da sazna lokaciju uređaja, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Lokacija\".</string>
+    <string name="AttachmentManager_signal_requires_the_external_storage_permission_in_order_to_attach_photos_videos_or_audio">Pollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao priložiti slike, video i audiozapise, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
+    <string name="AttachmentManager_signal_requires_contacts_permission_in_order_to_attach_contact_information">Pollyu je potrebno dopuštenje da pristupi kontaktima kako bi mogao priložiti informacije o njima, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kontakti\".</string>
+    <string name="AttachmentManager_signal_requires_location_information_in_order_to_attach_a_location">Pollyu je potrebno dopuštenje da sazna lokaciju uređaja, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Lokacija\".</string>
 
     <!-- Dialog title asking users for location permission -->
     <string name="AttachmentManager_signal_allow_access_location">Dozvolite pristup vašoj lokaciji</string>
     <!-- Dialog description that will explain the steps needed to give location permission -->
     <string name="AttachmentManager_signal_to_send_location">Da pošaljete lokaciju:</string>
     <!-- Alert dialog description asking for location permission -->
-    <string name="AttachmentManager_signal_allow_signal_access_location">Dozvolite pristup Mollyu za slanje vaše lokacije.</string>
+    <string name="AttachmentManager_signal_allow_signal_access_location">Dozvolite pristup Pollyu za slanje vaše lokacije.</string>
     <!-- Toast text explaining Signal\'s need for location access -->
-    <string name="AttachmentManager_signal_needs_location_access">Molly treba pristup lokaciji da pošalje vašu lokaciju.</string>
+    <string name="AttachmentManager_signal_needs_location_access">Polly treba pristup lokaciji da pošalje vašu lokaciju.</string>
     <!-- Dialog title asking users for gallery storage permission -->
     <string name="AttachmentManager_signal_allow_storage">Dozvolite pristup pohrani</string>
     <!-- Dialog description that will explain the steps needed to give gallery storage permission -->
     <string name="AttachmentManager_signal_to_show_photos">Za prikaz fotografija i video zapisa:</string>
     <!-- Toast text explaining Signal\'s need for storage access -->
-    <string name="AttachmentManager_signal_needs_storage_access">Molly treba pristup za prikazivanje vaših fotografija i videozapisa.</string>
+    <string name="AttachmentManager_signal_needs_storage_access">Polly treba pristup za prikazivanje vaših fotografija i videozapisa.</string>
 
     <!-- Alert dialog title to show the recipient has not activated payments -->
     <string name="AttachmentManager__not_activated_payments">%1$s nije aktivirao/la Plaćanja </string>
@@ -260,12 +260,12 @@
     <string name="CensorshipCircumventionMegaphone_no_thanks">Ne, hvala</string>
 
     <!-- ClientDeprecatedActivity -->
-    <string name="ClientDeprecatedActivity_update_signal">Ažurirajte Molly</string>
+    <string name="ClientDeprecatedActivity_update_signal">Ažurirajte Polly</string>
     <string name="ClientDeprecatedActivity_this_version_of_the_app_is_no_longer_supported">Ova verzija aplikacije više nije podržana. Da biste mogli slati i primati poruke, instalirajte zadnju verziju.</string>
     <string name="ClientDeprecatedActivity_update">Ažuriraj</string>
     <string name="ClientDeprecatedActivity_dont_update">Ne ažuriraj</string>
     <string name="ClientDeprecatedActivity_warning">Upozorenje</string>
-    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">Vaša verzija Mollya je istekla. Možete pristupiti ranijim porukama, ali nećete moći slati ni primati nove poruke dok ne ažurirate aplikaciju.</string>
+    <string name="ClientDeprecatedActivity_your_version_of_signal_has_expired_you_can_view_your_message_history">Vaša verzija Pollya je istekla. Možete pristupiti ranijim porukama, ali nećete moći slati ni primati nove poruke dok ne ažurirate aplikaciju.</string>
 
     <!-- ClockSkewActivity -->
     <!-- Title of the full-screen dialog shown when the device clock is too far off from the real time -->
@@ -297,7 +297,7 @@
     <!-- Title on dialog when quick restore qr code is scanned in system camera -->
     <string name="CommunicationActions__transfer_dialog_title">Prenijeti račun na novi uređaj?</string>
     <!-- Message on dialog when quick restore qr code is scanned in system camera -->
-    <string name="CommunicationActions__transfer_dialog_message">Da biste prenijeli ovaj račun na novi uređaj, dodirnite \"Nastavi\" i ponovo skenirajte QR kod Molly kamerom. Vodite računa da skenirate samo QR kodove koji dolaze direktno iz Mollya.</string>
+    <string name="CommunicationActions__transfer_dialog_message">Da biste prenijeli ovaj račun na novi uređaj, dodirnite \"Nastavi\" i ponovo skenirajte QR kod Polly kamerom. Vodite računa da skenirate samo QR kodove koji dolaze direktno iz Pollya.</string>
     <string name="CommunicationActions__dont_transfer">Ne prenosi</string>
 
     <!-- ConfirmIdentityDialog -->
@@ -321,8 +321,8 @@
 
     <!-- ContactsDatabase -->
     <string name="ContactsDatabase_message_s">Poruka %1$s</string>
-    <string name="ContactsDatabase_signal_call_s">Molly glasovni poziv %1$s</string>
-    <string name="ContactsDatabase_signal_video_call_s">Molly video poziv %1$s</string>
+    <string name="ContactsDatabase_signal_call_s">Polly glasovni poziv %1$s</string>
+    <string name="ContactsDatabase_signal_video_call_s">Polly video poziv %1$s</string>
 
     <!-- ContactNameEditActivity -->
     <!-- Toolbar title for contact name edit activity -->
@@ -435,10 +435,10 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="ConversationActivity_signal_to_send_audio_messages">Za slanje glasovnih poruka:</string>
     <!-- Alert dialog description asking for microphone permission in order to send voice messages -->
-    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Za slanje glasovnih poruka, dozvolite da Molly pristupi vašem mikrofonu.</string>
+    <string name="ConversationActivity_to_send_voice_messages_allow_signal_access_to_your_microphone">Za slanje glasovnih poruka, dozvolite da Polly pristupi vašem mikrofonu.</string>
     <!-- Toast text explaining Signal\'s need for microphone access -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Molly treba pristup mikrofonu za snimanje glasovne poruke.</string>
-    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Mollyu je potrebno dopuštenje da pristupi mikrofonu kako bi mogao slati zvučne poruke, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Mikrofon\".</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_message">Polly treba pristup mikrofonu za snimanje glasovne poruke.</string>
+    <string name="ConversationActivity_signal_requires_the_microphone_permission_in_order_to_send_audio_messages">Pollyu je potrebno dopuštenje da pristupi mikrofonu kako bi mogao slati zvučne poruke, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Mikrofon\".</string>
 
     <string name="ConversationActivity_quoted_contact_message">%1$s %2$s</string>
     <string name="ConversationActivity_search_position">%1$d od %2$d</string>
@@ -458,9 +458,9 @@
     <!-- Dialog description that will explain the steps needed to give microphone permissions for a voice call -->
     <string name="ConversationActivity__to_start_call">Da započnete poziv:</string>
     <!-- Alert dialog description asking for microphone permission in order to start a voice call -->
-    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Da započnete poziv, dozvolite da Molly pristupi vašem mikrofonu.</string>
+    <string name="ConversationActivity__to_call_signal_needs_access_to_your_microphone">Da započnete poziv, dozvolite da Polly pristupi vašem mikrofonu.</string>
     <!-- Toast text explaining Signal\'s need for microphone access for a voice call -->
-    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Molly treba pristup mikrofonu da započne poziv.</string>
+    <string name="ConversationActivity_signal_needs_microphone_access_voice_call">Polly treba pristup mikrofonu da započne poziv.</string>
 
 
     <string name="ConversationActivity_join">Pristupi</string>
@@ -470,15 +470,15 @@
     <string name="ConversationActivity_error_sending_media">Greška prilikom slanja priloga</string>
 
     <!-- Message shown when opening an MMS group conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">Razmjena SMS poruka više nije podržana u Mollyu.</string>
+    <string name="ConversationActivity__sms_messaging_is_no_longer_supported">Razmjena SMS poruka više nije podržana u Pollyu.</string>
     <!-- Message shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
     <string name="ConversationActivity__sms_messaging_is_no_longer_supported_in_signal_invite_s_to_to_signal_to_keep_the_conversation_here">Razmjena SMS poruka više nije podržana u Signalu. Pozovite korisnika %1$s u Signal da zadržite razgovor ovdje.</string>
     <!-- Message shown when opening a conversation with an unregistered user who used to be on Signal -->
-    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ova osoba više ne koristi Molly. Pozovite korisnika u Molly da zadržite razgovor ovdje.</string>
+    <string name="ConversationActivity__this_person_is_no_longer_using_signal">Ova osoba više ne koristi Polly. Pozovite korisnika u Polly da zadržite razgovor ovdje.</string>
     <!-- Message shown when opening a conversation with an unregistered user who is not on Signal -->
     <string name="ConversationActivity__this_person_is_not_using_signal">Ova osoba ne koristi Signal. Pozovite tu osobu da nastavite razgovor ovdje.</string>
     <!-- Action button shown when opening an SMS conversation with SMS disabled and there are no exported messages -->
-    <string name="ConversationActivity__invite_to_signal">Pozovite na Molly</string>
+    <string name="ConversationActivity__invite_to_signal">Pozovite na Polly</string>
     <!-- Toast message shown when trying to record a voice message during an ongoing call -->
     <string name="ConversationFragment_cannot_record_voice_message_during_call">Nije moguće snimiti glasovnu poruku tokom poziva.</string>
 
@@ -587,15 +587,15 @@
     <!-- Message shown after successfully blocking join requests for a user -->
     <string name="ConversationFragment__blocked">Blokirano</string>
     <!-- Action shown to allow a user to update their application because it has expired -->
-    <string name="ConversationFragment__update_build">Ažurirajte Molly</string>
+    <string name="ConversationFragment__update_build">Ažurirajte Polly</string>
     <!-- Action shown to allow a user to re-register as they are no longer registered -->
-    <string name="ConversationFragment__reregister_signal">Ponovo registrirajte Molly</string>
+    <string name="ConversationFragment__reregister_signal">Ponovo registrirajte Polly</string>
     <!-- Action shown in the conversation input area to allow a user to re-link this device as it is no longer linked -->
     <string name="ConversationFragment__relink_signal">Ponovo poveži</string>
     <!-- Label for a button displayed in the conversation toolbar to return to the previous screen. -->
     <string name="ConversationFragment__content_description_back_button">Navigiraj nazad.</string>
     <!-- Label for a button displayed in the conversation toolbar to open the main screen of the app. -->
-    <string name="ConversationFragment__content_description_launch_signal_button">Otvori Molly</string>
+    <string name="ConversationFragment__content_description_launch_signal_button">Otvori Polly</string>
     <!-- Dialog title shown when more than one contact in a group conversation is no longer verified -->
     <string name="ConversationFragment__no_longer_verified">Više nije potvrđeno</string>
     <!-- Button shown in conversation header when in a message request state and no groups in common to show new message safety tips -->
@@ -644,7 +644,7 @@
     <!-- Title of the dialog shown when re-requesting an expired attachment from your primary device fails -->
     <string name="ConversationFragment_attachment_backfill_failed_title">Nije moguće preuzeti medijski sadržaj</string>
     <!-- Body of the dialog shown when your phone didn\'t respond to a request to re-send an expired attachment -->
-    <string name="ConversationFragment_attachment_backfill_timeout">Provjerite internetsku vezu na ovom uređaju i telefonu. Otvorite Molly na telefonu, a zatim pokušajte ponovo preuzeti.</string>
+    <string name="ConversationFragment_attachment_backfill_timeout">Provjerite internetsku vezu na ovom uređaju i telefonu. Otvorite Polly na telefonu, a zatim pokušajte ponovo preuzeti.</string>
     <!-- Body of the dialog shown when your phone no longer has the attachment you tried to download -->
     <string name="ConversationFragment_attachment_backfill_not_found">Ovaj medijski sadržaj više nije dostupan na vašem telefonu i ne može se preuzeti.</string>
     <!-- Dialog for how to long to keep a messaged pinned for -->
@@ -714,7 +714,7 @@
     <!-- Bottom sheet text explaining that profile names are chosen by the account holder. Placeholder will be \'Profile names\' -->
     <string name="ProfileNameBottomSheet__profile_names_on_signal">%1$s na Signalu bira vlasnik računa.</string>
     <!-- Bottom sheet text explaining that Signal can\'t verify names and photos -->
-    <string name="ProfileNameBottomSheet__signal_cant_verify">Molly ne može potvrditi imena i fotografije</string>
+    <string name="ProfileNameBottomSheet__signal_cant_verify">Polly ne može potvrditi imena i fotografije</string>
     <!-- Bottom sheet text explaining that Signal will never contact you for registration code, PIN, or recovery key -->
     <string name="ProfileNameBottomSheet__signal_will_never_contact">Signal vas nikada neće kontaktirati tražeći vaš registracijski kod, PIN ili ključ za oporavak</string>
     <!-- Bottom sheet text explaining that accounts can impersonate other people and to be cautious -->
@@ -880,9 +880,9 @@
     <!-- Toolbar title for this screen -->
     <string name="WhoCanSeeMyPhoneNumberFragment__who_can_find_me_by_number">Ko me može pronaći po broju?</string>
     <!-- Description for radio item stating anyone can see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Svako ko ima vaš broj telefona vidjet će da ste na Mollyu i može započeti razgovor s vama.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__anyone_who_has_your">Svako ko ima vaš broj telefona vidjet će da ste na Pollyu i može započeti razgovor s vama.</string>
     <!-- Description for radio item stating no one will be able to see your phone number -->
-    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Niko neće moći vidjeti da ste na Mollyu osim ako toj osobi ne pošaljete poruku ili ne razgovarate s njom.</string>
+    <string name="WhoCanSeeMyPhoneNumberFragment__nobody_will_be_able">Niko neće moći vidjeti da ste na Pollyu osim ako toj osobi ne pošaljete poruku ili ne razgovarate s njom.</string>
 
     <!-- ChooseBackupFragment -->
 
@@ -908,7 +908,7 @@
     <string name="BackupsPreferenceFragment__test_your_backup_passphrase">Provjerite svoju lozinku za rezervne kopije i potvrdite da je tačna</string>
     <string name="BackupsPreferenceFragment__turn_on">Uključite sigurnosne kopije</string>
     <string name="BackupsPreferenceFragment__turn_off">Isključi</string>
-    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Da biste vratili podatke, instalirajte Molly iznova. Otvorite aplikaciju i odaberite \"Vrati podatke\", a potom pronađite rezervnu kopiju. %1$s"</string>
+    <string name="BackupsPreferenceFragment__to_restore_a_backup">"Da biste vratili podatke, instalirajte Polly iznova. Otvorite aplikaciju i odaberite \"Vrati podatke\", a potom pronađite rezervnu kopiju. %1$s"</string>
     <string name="BackupsPreferenceFragment__learn_more">Saznajte više</string>
     <string name="BackupsPreferenceFragment__in_progress">U toku…</string>
     <!-- Status text shown in backup preferences when verifying a backup -->
@@ -917,7 +917,7 @@
     <string name="BackupsPreferenceFragment__d_so_far">%1$d do sada…</string>
     <!-- Show percentage of completion of backup -->
     <string name="BackupsPreferenceFragment__s_so_far">%1$s%% do sada…</string>
-    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">Mollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao kreirati rezervne kopije, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
+    <string name="BackupsPreferenceFragment_signal_requires_external_storage_permission_in_order_to_create_backups">Pollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao kreirati rezervne kopije, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
     <!-- Title of dialog shown when picking the time to perform a chat backup -->
     <string name="BackupsPreferenceFragment__set_backup_time">Podesite vrijeme rezervne kopije</string>
 
@@ -1001,7 +1001,7 @@
 
     <!-- DecryptionFailedDialog -->
     <string name="DecryptionFailedDialog_chat_session_refreshed">Sesija chata je osvježena</string>
-    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Molly koristi enkripciju s kraja na kraj (end-to-end) i možda će ponekad biti potrebno konverzaciju/sesiju chata osvježiti. Ovo ne utječe na sigurnost chata, ali se može dogoditi da propustite poruku koju vam je kontakt poslao. Možete ga zamoliti da vam poruku pošalje ponovo.</string>
+    <string name="DecryptionFailedDialog_signal_uses_end_to_end_encryption">Polly koristi enkripciju s kraja na kraj (end-to-end) i možda će ponekad biti potrebno konverzaciju/sesiju chata osvježiti. Ovo ne utječe na sigurnost chata, ali se može dogoditi da propustite poruku koju vam je kontakt poslao. Možete ga zamoliti da vam poruku pošalje ponovo.</string>
 
     <!-- LinkDeviceFragment -->
     <!-- Description for how Signal will work with a linked device (eg desktop, iPad) -->
@@ -1110,7 +1110,7 @@
     <!-- Bottom sheet title telling users to complete the linking process on the other device  -->
     <string name="AddLinkDeviceFragment__finish_linking_on_other_device">Završite povezivanje na drugom uređaju</string>
     <!-- Bottom sheet description telling users to complete the linking process -->
-    <string name="AddLinkDeviceFragment__finish_linking_signal">Završite povezivanje Mollya na svom drugom uređaju.</string>
+    <string name="AddLinkDeviceFragment__finish_linking_signal">Završite povezivanje Pollya na svom drugom uređaju.</string>
     <!-- Title of dialog when the QR code being scanned is invalid -->
     <string name="AddLinkDeviceFragment__linking_device_failed">Uvezivanje uređaja nije uspjelo</string>
     <!-- Text shown in a dialog when the QR code being scanned is invalid -->
@@ -1155,19 +1155,19 @@
 
     <!-- DozeReminder -->
     <string name="DozeReminder_optimize_for_missing_play_services">Optimizuj za nepostojanje Play Services</string>
-    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Ovaj uređaj ne podržava Play Services. Pritisnite ovdje kako biste onemogućili sistemske optimizacije korištenja baterije koje sprečavaju Molly da prima poruke dok je aplikacija zatvorena.</string>
+    <string name="DozeReminder_this_device_does_not_support_play_services_tap_to_disable_system_battery">Ovaj uređaj ne podržava Play Services. Pritisnite ovdje kako biste onemogućili sistemske optimizacije korištenja baterije koje sprečavaju Polly da prima poruke dok je aplikacija zatvorena.</string>
 
     <!-- ExpiredBuildReminder -->
-    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">Ova verzija Mollya je istekla. Ažurirajte aplikaciju sada da biste mogli slati i primati poruke.</string>
+    <string name="ExpiredBuildReminder_this_version_of_signal_has_expired">Ova verzija Pollya je istekla. Ažurirajte aplikaciju sada da biste mogli slati i primati poruke.</string>
     <string name="ExpiredBuildReminder_update_now">Ažuriraj sada</string>
 
     <!-- A message in a banner shown at the top of the screen indicating that the user must upgrade their device to use signal. -->
-    <string name="DeprecatedSdkBanner_body">Molly više ne funkcionira na ovom uređaju. Da ponovo koristite Molly, ažurirajte uređaj na noviju verziju Androida ili se prebacite na noviji uređaj.</string>
+    <string name="DeprecatedSdkBanner_body">Polly više ne funkcionira na ovom uređaju. Da ponovo koristite Polly, ažurirajte uređaj na noviju verziju Androida ili se prebacite na noviji uređaj.</string>
 
     <!-- Title of notification telling users to update Signal -->
-    <string name="DeprecatedNotificationJob_update_signal">Ažurirajte Molly</string>
+    <string name="DeprecatedNotificationJob_update_signal">Ažurirajte Polly</string>
     <!-- Message body of notification telling users that this current version of Signal has expired. If pressed, we will direct them to the website APK or PlayStore page -->
-    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Ova verzija Mollya je istekla. Dodirnite za ažuriranje kako biste slali i primali poruke.</string>
+    <string name="DeprecatedNotificationJob_this_version_of_signal_has_expired">Ova verzija Pollya je istekla. Dodirnite za ažuriranje kako biste slali i primali poruke.</string>
 
     <!-- PendingGroupJoinRequestsReminder -->
     <plurals name="PendingGroupJoinRequestsReminder_d_pending_member_requests">
@@ -1333,7 +1333,7 @@
     <!-- Message for dialog asking user to submit logs for debugging a crash -->
     <string name="PromptLogsSlowNotificationsDialog__message">Evidencije o otklanjanju grešaka nam pomažu da utvrdimo i riješimo problem, te ne sadrže informacije za identifikaciju.</string>
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
-    <string name="PromptLogsSlowNotificationsDialog__title_crash">Molly je naišao na problem. Poslati evidenciju o otklanjanju grešaka?</string>
+    <string name="PromptLogsSlowNotificationsDialog__title_crash">Polly je naišao na problem. Poslati evidenciju o otklanjanju grešaka?</string>
     <!-- Title for dialog asking user to submit logs for a situation where they\'re not able to connect to the signal service -->
     <string name="PromptLogsSlowNotificationsDialog__title_connectivity_warning">Možda ne primate poruke. Pošalji zapisnik o otklanjanju grešaka?</string>
 
@@ -1341,12 +1341,12 @@
     <!-- Title for dialog asking user to submit logs for debugging slow notification issues -->
     <string name="PromptBatterySaverBottomSheet__title">Obavijesti mogu kasniti zbog optimizacije baterije</string>
     <!-- Message explaining that battery saver may delay notifications -->
-    <string name="PromptBatterySaverBottomSheet__message">Možete onemogućiti optimizaciju baterije kako bi Molly osigurao da obavijesti o porukama neće kasniti.</string>
+    <string name="PromptBatterySaverBottomSheet__message">Možete onemogućiti optimizaciju baterije kako bi Polly osigurao da obavijesti o porukama neće kasniti.</string>
 
     <!-- Title in bottom sheet that states that notifications for this device could be delayed -->
     <string name="DeviceSpecificNotificationBottomSheet__notifications_may_be_delayed">Obavijesti mogu kasniti zbog optimizacije baterije</string>
     <!-- Message in bottom sheet prompting users to fix potential issues by disabling battery optimizations -->
-    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Možete onemogućiti optimizaciju baterije kako bi Molly osigurao da obavijesti o porukama neće kasniti. Dodirnite \"Nastavi\" da vidite uputstva za određeni uređaj.</string>
+    <string name="DeviceSpecificNotificationBottomSheet__disable_battery_optimizations">Možete onemogućiti optimizaciju baterije kako bi Polly osigurao da obavijesti o porukama neće kasniti. Dodirnite \"Nastavi\" da vidite uputstva za određeni uređaj.</string>
     <!-- Button to dismiss notification help prompt -->
     <string name="DeviceSpecificNotificationBottomSheet__no_thanks">Ne, hvala</string>
     <!-- Button to continue and go to Signal support website -->
@@ -1355,7 +1355,7 @@
     <!-- Title of a bottom sheet that is shown when the user is having connectivity issues -->
     <string name="ConnectivityWarningBottomSheet_title">Možda ne primate poruke</string>
     <!-- Body of a bottom sheet that is shown when the user is having connectivity issues -->
-    <string name="ConnectivityWarningBottomSheet_body">Ponovno pokretanje uređaja može pomoći u rješavanju problema s isporukom poruka. Ako se ovaj problem nastavi, kontaktirajte podršku Mollya.</string>
+    <string name="ConnectivityWarningBottomSheet_body">Ponovno pokretanje uređaja može pomoći u rješavanju problema s isporukom poruka. Ako se ovaj problem nastavi, kontaktirajte podršku Pollya.</string>
     <!-- Text for a button in a bottom sheet that is shown when the user is having connectivity issues. Clicking it will dismiss the bottom sheet. -->
     <string name="ConnectivityWarningBottomSheet_dismiss_button">Razumijem</string>
 
@@ -1558,9 +1558,9 @@
     </plurals>
 
     <!-- GroupJoinUpdateRequiredBottomSheetDialogFragment -->
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">Ažurirajte Molly da biste mogli koristiti grupne linkove</string>
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">Verzija Mollya koju koristite ne podržava ovaj link za grupu. Instalirajte zadnju verziju da biste se mogli priključiti ovoj grupi putem linka.</string>
-    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Ažurirajte Molly</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal_to_use_group_links">Ažurirajte Polly da biste mogli koristiti grupne linkove</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_message">Verzija Pollya koju koristite ne podržava ovaj link za grupu. Instalirajte zadnju verziju da biste se mogli priključiti ovoj grupi putem linka.</string>
+    <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_update_signal">Ažurirajte Polly</string>
     <string name="GroupJoinUpdateRequiredBottomSheetDialogFragment_group_link_is_not_valid">Link za grupu nije ispravan</string>
 
     <!-- GroupInviteLinkEnableAndShareBottomSheetDialogFragment -->
@@ -1606,7 +1606,7 @@
     <string name="LongMessageActivity_your_message">Vaša poruka</string>
 
     <!-- MessageRetrievalService -->
-    <string name="MessageRetrievalService_signal">Molly</string>
+    <string name="MessageRetrievalService_signal">Polly</string>
     <string name="MessageRetrievalService_background_connection_enabled">Aktivirana konekcija u pozadini</string>
 
     <!-- MediaOverviewActivity -->
@@ -1708,10 +1708,10 @@
   <!-- Removed by excludeNonTranslatables <string name="StarredMessages__s_chevron_s" translatable="false">%1$s \u203A %2$s</string> -->
 
     <!-- NotificationBarManager -->
-    <string name="NotificationBarManager__establishing_signal_call">Uspostavljam Molly poziv</string>
+    <string name="NotificationBarManager__establishing_signal_call">Uspostavljam Polly poziv</string>
     <!-- Temporary notification shown when starting the calling service -->
-    <string name="NotificationBarManager__starting_signal_call_service">Pokretanje usluge poziva Mollya</string>
-    <string name="NotificationBarManager__stopping_signal_call_service">Zaustavljam servis za Molly pozive</string>
+    <string name="NotificationBarManager__starting_signal_call_service">Pokretanje usluge poziva Pollya</string>
+    <string name="NotificationBarManager__stopping_signal_call_service">Zaustavljam servis za Polly pozive</string>
     <string name="NotificationBarManager__cancel_call">Prekini poziv</string>
 
     <!-- NotificationsMegaphone -->
@@ -2062,7 +2062,7 @@
     </plurals>
 
     <!-- In-conversation update message to indicate that the current contact is sms only and will need to migrate to signal to continue the conversation in signal. -->
-    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Više ne možete slati SMS poruke pomoću Mollya. Pozovite korisnika %1$s u Molly da zadržite razgovor ovdje.</string>
+    <string name="MessageRecord__you_can_no_longer_send_sms_messages_in_signal">Više ne možete slati SMS poruke pomoću Pollya. Pozovite korisnika %1$s u Polly da zadržite razgovor ovdje.</string>
     <!-- Body for quote when message being quoted is an in-app payment message -->
     <string name="MessageRecord__payment_s">Plaćanje: %1$s</string>
     <!-- Body for quote when message being quoted is an in-app payment message tombstone without an amount -->
@@ -2187,22 +2187,22 @@
     <string name="DeviceProvisioningActivity_link_a_signal_device">Povezati Signal uređaj?</string>
     <string name="DeviceProvisioningActivity_to_link_a_desktop_or_ipad_to_this_signal_account">Da povežete desktop ili iPad sa ovim Signal računom, idite na Povezani uređaji i dodirnite \"Poveži novi uređaj\" i ponovo skenirajte QR kod. Vodite računa da skenirate samo QR kodove koji dolaze direktno iz Signala.</string>
 
-    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">Ova verzija Mollya ističe danas. Ažurirajte aplikaciju na posljednju verziju.</string>
+    <string name="OutdatedBuildReminder_your_version_of_signal_will_expire_today">Ova verzija Pollya ističe danas. Ažurirajte aplikaciju na posljednju verziju.</string>
     <plurals name="OutdatedBuildReminder_your_version_of_signal_will_expire_in_n_days">
-        <item quantity="one">Ova verzija Mollya ističe sutra. Ažurirajte aplikaciju na posljednju verziju.</item>
-        <item quantity="few">Ova verzija Mollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
-        <item quantity="many">Ova verzija Mollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
-        <item quantity="other">Ova verzija Mollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
+        <item quantity="one">Ova verzija Pollya ističe sutra. Ažurirajte aplikaciju na posljednju verziju.</item>
+        <item quantity="few">Ova verzija Pollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
+        <item quantity="many">Ova verzija Pollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
+        <item quantity="other">Ova verzija Pollya ističe za %1$d dana. Ažurirajte aplikaciju na posljednju verziju.</item>
     </plurals>
 
     <!-- PassphrasePromptActivity -->
     <string name="PassphrasePromptActivity_enter_passphrase">Unesite lozinku</string>
-    <string name="PassphrasePromptActivity_watermark_content_description">Molly sličica</string>
+    <string name="PassphrasePromptActivity_watermark_content_description">Polly sličica</string>
     <string name="PassphrasePromptActivity_ok_button_content_description">Unesite lozinku</string>
     <string name="PassphrasePromptActivity_invalid_passphrase_exclamation">Pogrešna lozinka!</string>
-    <string name="PassphrasePromptActivity_unlock_signal">Otključajte Molly</string>
+    <string name="PassphrasePromptActivity_unlock_signal">Otključajte Polly</string>
     <!-- This is the subject line for the email that is sent to support -->
-    <string name="PassphrasePromptActivity_signal_android_lock_screen">Molly Android – Zaključan ekran</string>
+    <string name="PassphrasePromptActivity_signal_android_lock_screen">Polly Android – Zaključan ekran</string>
 
     <!-- PlacePickerActivity -->
     <string name="PlacePickerActivity_title">Karta</string>
@@ -2230,7 +2230,7 @@
         <item quantity="many">Preostalo vam je %1$d pokušaja. Ako svi vaši pokušaji budu neuspješni, možete kreirati novi PIN. Moći ćete se registrovati i koristiti svoj račun, ali će neke postavke računa, poput informacija o profilu, biti poništene.</item>
         <item quantity="other">Preostalo vam je %1$d pokušaja. Ako svi vaši pokušaji budu neuspješni, možete kreirati novi PIN. Moći ćete se registrovati i koristiti svoj račun, ali će neke postavke računa, poput informacija o profilu, biti poništene.</item>
     </plurals>
-    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Molly registracija – trebate pomoć u vezi s PIN-om za Android</string>
+    <string name="PinRestoreEntryFragment_signal_registration_need_help_with_pin">Polly registracija – trebate pomoć u vezi s PIN-om za Android</string>
 
     <!-- PinRestoreLockedFragment -->
     <string name="PinRestoreLockedFragment_create_your_pin">Kreirajte svoj PIN</string>
@@ -2262,7 +2262,7 @@
 
     <!-- RecaptchaRequiredBottomSheetFragment -->
     <string name="RecaptchaRequiredBottomSheetFragment_verify_to_continue_messaging">Potvrdite da biste nastavili slanje poruka</string>
-    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Radi sprečavanja neželjenih poruka na Mollyu, molimo dovršite proces verifikacije.</string>
+    <string name="RecaptchaRequiredBottomSheetFragment_to_help_prevent_spam_on_signal">Radi sprečavanja neželjenih poruka na Pollyu, molimo dovršite proces verifikacije.</string>
     <string name="RecaptchaRequiredBottomSheetFragment_after_verifying_you_can_continue_messaging">Nakon verifikacije, možete nastaviti sa slanjem poruka. Pauzirane poruke automatski će se poslati.</string>
 
     <!-- Recipient -->
@@ -2270,7 +2270,7 @@
     <!-- Name of recipient representing user\'s \'My Story\' -->
     <string name="Recipient_my_story">Moja priča</string>
     <!-- Name of recipient for a call link without a name -->
-    <string name="Recipient_signal_call">Molly poziv</string>
+    <string name="Recipient_signal_call">Polly poziv</string>
 
     <!-- RecipientPreferencesActivity -->
     <string name="RecipientPreferenceActivity_block">Blokiraj</string>
@@ -2307,7 +2307,7 @@
     <!-- WebRtcCallActivity -->
     <string name="WebRtcCallActivity__tap_here_to_turn_on_your_video">Pritisnite ovdje da uključite video</string>
     <!-- Subtitle shown at top of call where %s is the elapsed time of the call -->
-    <string name="WebRtcCallActivity__signal_s">Molly %1$s</string>
+    <string name="WebRtcCallActivity__signal_s">Polly %1$s</string>
     <string name="WebRtcCallActivity__calling">Pozivam…</string>
     <!-- Title for dialog warning about lacking bluetooth permissions during a call -->
     <string name="WebRtcCallActivity__bluetooth_permission_denied">Odbijen pristup Bluetoothu</string>
@@ -2322,7 +2322,7 @@
     <!-- Title for dialog shown when returning to a call after the system muted the microphone because Signal\'s battery setting is "Restricted" -->
     <string name="WebRtcCallActivity__others_couldnt_hear_you">Drugi vas nisu mogli čuti</string>
     <!-- Message for dialog shown when returning to a call after the system muted the microphone because Signal\'s battery setting is "Restricted" -->
-    <string name="WebRtcCallActivity__your_microphone_was_muted_while_signal_was_in_the_background">Mikrofon vam je bio utišan dok je Molly bio u pozadini. Da to popravite, dodirnite Postavke i omogućite aktivnost u pozadini u postavkama \"Baterija\".</string>
+    <string name="WebRtcCallActivity__your_microphone_was_muted_while_signal_was_in_the_background">Mikrofon vam je bio utišan dok je Polly bio u pozadini. Da to popravite, dodirnite Postavke i omogućite aktivnost u pozadini u postavkama \"Baterija\".</string>
     <!-- Title for dialog to approve all requests -->
     <plurals name="WebRtcCallActivity__approve_d_requests">
         <item quantity="one">Odobriti %1$d zahtjev?</item>
@@ -2384,15 +2384,15 @@
     <!-- Dialog title asking users for camera permission -->
     <string name="WebRtcCallActivity__allow_access_camera">Dozvolite pristup kameri</string>
     <!-- Dialog description explaining why camera and microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Da započnete poziv ili mu se pridružite, dozvolite da Molly pristupi vašoj kameri i mikrofonu.</string>
+    <string name="WebRtcCallActivity__to_start_call_camera_microphone">Da započnete poziv ili mu se pridružite, dozvolite da Polly pristupi vašoj kameri i mikrofonu.</string>
     <!-- Dialog description explaining why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__to_start_call_microphone">Da započnete poziv ili mu se pridružite, dozvolite Mollyu da pristupi vašem mikrofonu.</string>
+    <string name="WebRtcCallActivity__to_start_call_microphone">Da započnete poziv ili mu se pridružite, dozvolite Pollyu da pristupi vašem mikrofonu.</string>
     <!-- Dialog description explaining why camera permissions are needed to enable a user\'s video in a call -->
-    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Da omogućite svoj video, dozvolite da Molly pristupi vašoj kameri.</string>
+    <string name="WebRtcCallActivity__to_enable_video_allow_camera">Da omogućite svoj video, dozvolite da Polly pristupi vašoj kameri.</string>
     <!-- Toast describing why microphone permissions are needed to start or join a call -->
-    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Molly treba odobrenje mikrofona da započne poziv ili da se pridruži pozivu.</string>
+    <string name="WebRtcCallActivity__signal_needs_microphone_start_call">Polly treba odobrenje mikrofona da započne poziv ili da se pridruži pozivu.</string>
     <!-- Toast describing why camera permissions are needed to enable a video in a call -->
-    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">Molly treba pristup kameri da omogući vaš video</string>
+    <string name="WebRtcCallActivity__signal_needs_camera_access_enable_video">Polly treba pristup kameri da omogući vaš video</string>
     <!-- Dialog description that will explain the steps needed to give microphone permissions -->
     <string name="WebRtcCallActivity__to_start_call">Da započnete ili se pridružite pozivu:</string>
     <!-- Dialog description that will explain the steps needed to give camera permissions -->
@@ -2405,8 +2405,8 @@
     <string name="MoveableLocalVideoRenderer__expand_local_video">Proširi lokalni video</string>
 
     <!-- WebRtcCallView -->
-    <string name="WebRtcCallView__signal_call">Molly poziv</string>
-    <string name="WebRtcCallView__signal_video_call">Molly videopoziv</string>
+    <string name="WebRtcCallView__signal_call">Polly poziv</string>
+    <string name="WebRtcCallView__signal_video_call">Polly videopoziv</string>
     <string name="WebRtcCallView__start_call">Nazovi</string>
     <string name="WebRtcCallView__join_call">Pridruži se pozivu</string>
     <string name="WebRtcCallView__call_is_full">Poziv je popunjen</string>
@@ -2747,7 +2747,7 @@
 
     <!-- SharedContactView -->
     <string name="SharedContactView_add_to_contacts">Dodaj među kontakte</string>
-    <string name="SharedContactView_invite_to_signal">Pozovite na Molly</string>
+    <string name="SharedContactView_invite_to_signal">Pozovite na Polly</string>
     <!-- Button on a shared contact card that opens a chat with that contact. It can share a row with other buttons, so a short label is preferred -->
     <string name="SharedContactView_message_button">Poruka</string>
     <!-- Button on a contact card shared in a group chat that adds the person on the card to that group -->
@@ -2884,7 +2884,7 @@
     <!-- Shown when no stickers match the search. The placeholder what was searched. -->
     <string name="StickerManagement_search_no_results_s">Nema rezultata za \'%1$s\'</string>
     <!-- Sticker pack button for forwarding a sticker link. -->
-    <string name="StickerManagement_menu_send_signal_pack">Pošalji putem Mollya</string>
+    <string name="StickerManagement_menu_send_signal_pack">Pošalji putem Pollya</string>
     <!-- Sticker pack button that opens a bottom sheet with more share options. -->
     <string name="StickerManagement_menu_link_pack">Poveznica</string>
     <!-- Sticker pack sheet option for sharing a sticker pack link using the system share sheet. -->
@@ -3050,11 +3050,11 @@
     <string name="ThreadRecord_blocked_group">Blokirano</string>
 
     <!-- ApkUpdateNotifications -->
-    <string name="ApkUpdateNotifications_prompt_install_title">Nova verzija Mollya</string>
-    <string name="ApkUpdateNotifications_prompt_install_body">Dostupna je nova verzija Mollya. Dodirnite za ažuriranje.</string>
+    <string name="ApkUpdateNotifications_prompt_install_title">Nova verzija Pollya</string>
+    <string name="ApkUpdateNotifications_prompt_install_body">Dostupna je nova verzija Pollya. Dodirnite za ažuriranje.</string>
     <string name="ApkUpdateNotifications_failed_general_title">Ažuriranje signala nije uspjelo</string>
     <string name="ApkUpdateNotifications_failed_general_body">Pokušat ćemo ponovo kasnije.</string>
-    <string name="ApkUpdateNotifications_auto_update_success_title">Molly je uspješno ažuriran</string>
+    <string name="ApkUpdateNotifications_auto_update_success_title">Polly je uspješno ažuriran</string>
     <string name="ApkUpdateNotifications_auto_update_success_body">Automatski ste ažurirani na verziju %1$s.</string>
     <string name="ApkUpdateNotifications_manual_update_success_body">Ažurirali ste na verziju %1$s.</string>
 
@@ -3083,7 +3083,7 @@
     <string name="VerifyIdentityActivity_our_signal_safety_number">Naš Signal sigurnosni broj:</string>
     <string name="VerifyIdentityActivity_no_app_to_share_to">Izgleda da nemate nijednu aplikaciju s kojom je moguće dijeljenje.</string>
     <string name="VerifyIdentityActivity_no_safety_number_to_compare_was_found_in_the_clipboard">U spremniku nije pronađen sigurnosni broj za upoređivanje</string>
-    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">Mollyu je potrebno dopuštenje da pristupi kameri kako bi mogao skenirati QR kōd, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kamera\".</string>
+    <string name="VerifyIdentityActivity_signal_needs_the_camera_permission_in_order_to_scan_a_qr_code_but_it_has_been_permanently_denied">Pollyu je potrebno dopuštenje da pristupi kameri kako bi mogao skenirati QR kōd, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kamera\".</string>
     <string name="VerifyIdentityActivity_you_must_first_exchange_messages_in_order_to_view">Morate prvo razmijeniti poruke sa %1$s da biste vidjeli njegov ili njen sigurnosni broj.</string>
     <!-- Dialog message explaining to user they must exchange messages first to create a safety number -->
     <string name="VerifyIdentityActivity_dialog_exchange_messages_to_create_safety_number_message">Sa ovom osobom će se kreirati sigurnosni broj nakon što s vama razmijeni poruke.</string>
@@ -3120,8 +3120,8 @@
 
     <!-- KeyCachingService -->
     <string name="KeyCachingService_signal_passphrase_cached">Dotaknite da otvorite.</string>
-    <string name="KeyCachingService_passphrase_cached">Molly je otključan</string>
-    <string name="KeyCachingService_lock">Zaključaj Molly</string>
+    <string name="KeyCachingService_passphrase_cached">Polly je otključan</string>
+    <string name="KeyCachingService_lock">Zaključaj Polly</string>
 
     <!-- MediaPreviewActivity -->
     <string name="MediaPreviewActivity_media_no_longer_available">Datoteka više nije dostupna.</string>
@@ -3165,7 +3165,7 @@
     <string name="MessageNotifier_failed_to_deliver_message">Neuspjelo isporučenje poruke.</string>
     <string name="MessageNotifier_error_delivering_message">Greška u isporučenju poruke.</string>
     <string name="MessageNotifier_message_delivery_paused">Pauzirana isporuka poruke.</string>
-    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Potvrdite da biste nastavili slanje poruka kroz Molly.</string>
+    <string name="MessageNotifier_verify_to_continue_messaging_on_signal">Potvrdite da biste nastavili slanje poruka kroz Polly.</string>
     <string name="MessageNotifier_mark_all_as_read">Sve označi kao pročitano</string>
     <string name="MessageNotifier_mark_read">Označi kao pročitano</string>
     <string name="MessageNotifier_turn_off_these_notifications">Isključi ova obavještenja</string>
@@ -3189,7 +3189,7 @@
     <!-- Body of a notification when someone votes in a poll. First placeholder is the poll emoji, second placeholder is the name of the voter and third is the poll question -->
     <string name="MessageNotifier_s_voted_in_poll">%1$s %2$s je glasao/la u anketi \"%3$s\"</string>
 
-    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Isključiti obavještenja o tome da se kontakt prijavio na Molly? Možete ih ponovo aktivirati kroz Molly &gt; Podešavanja &gt; Obavještenja.</string>
+    <string name="TurnOffContactJoinedNotificationsActivity__turn_off_contact_joined_signal">Isključiti obavještenja o tome da se kontakt prijavio na Polly? Možete ih ponovo aktivirati kroz Polly &gt; Podešavanja &gt; Obavještenja.</string>
 
     <!-- TurnOnNotificationsBottomSheet -->
     <!-- Title for sheet explaining how to turn on app notifications -->
@@ -3273,7 +3273,7 @@
     </plurals>
 
     <!-- Message shown when the app requests permission to save media to the device storage, but that permission has been permanently denied by the user. -->
-    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">Mollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao pohranjivati podatke, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
+    <string name="AttachmentSaver__signal_needs_the_storage_permission_in_order_to_write_to_external_storage_but_it_has_been_permanently_denied">Pollyu je potrebno dopuštenje da pristupi memoriji uređaja kako bi mogao pohranjivati podatke, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Prostor za pohranu\".</string>
 
     <!-- Message explaining that it is not possible to save media to the device storage after the user denied the system save to storage permission. -->
     <string name="AttachmentSaver__unable_to_write_to_external_storage_without_permission">Nije moguće bez dopuštenja pohraniti podatke u memoriju uređaja</string>
@@ -3283,11 +3283,11 @@
     <!-- Dialog title shown when attempting to save media that has been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_media">Nije moguće sačuvati medije</string>
     <!-- Dialog message explaining that media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__media_offloaded_message">Ovaj medijski sadržaj je premješten s vašeg uređaja jer je opcija \"Optimiziraj pohranu na Mollyu\" uključena. Možete sačuvati stavke jednu po jednu ili isključiti \"Optimiziraj pohranu na Mollyu\" kako biste preuzeli sve medije na uređaj.</string>
+    <string name="AttachmentSaver__media_offloaded_message">Ovaj medijski sadržaj je premješten s vašeg uređaja jer je opcija \"Optimiziraj pohranu na Pollyu\" uključena. Možete sačuvati stavke jednu po jednu ili isključiti \"Optimiziraj pohranu na Pollyu\" kako biste preuzeli sve medije na uređaj.</string>
     <!-- Dialog title shown when attempting to save multiple media items, some of which have been offloaded from the device by the storage optimization feature. -->
     <string name="AttachmentSaver__cant_save_all_items">Nije moguće sačuvati sve stavke</string>
     <!-- Dialog message explaining that some selected media cannot be saved because it has been offloaded from the device by the storage optimization feature. -->
-    <string name="AttachmentSaver__some_media_offloaded_message">Određeni medijski sadržaj koji ste odabrali je premješten s vašeg uređaja jer je opcija \"Optimiziraj pohranu na Mollyu\" uključena. Možete sačuvati stavke jednu po jednu ili isključiti \"Optimiziraj pohranu na Mollyu\" kako biste preuzeli sve medije na uređaj.</string>
+    <string name="AttachmentSaver__some_media_offloaded_message">Određeni medijski sadržaj koji ste odabrali je premješten s vašeg uređaja jer je opcija \"Optimiziraj pohranu na Pollyu\" uključena. Možete sačuvati stavke jednu po jednu ili isključiti \"Optimiziraj pohranu na Pollyu\" kako biste preuzeli sve medije na uređaj.</string>
     <!-- Button label in the offloaded media dialog that navigates to the storage settings screen. -->
     <string name="AttachmentSaver__view_storage_settings">Prikaži postavke pohrane</string>
 
@@ -3300,7 +3300,7 @@
     <string name="ShortcutLauncherActivity_invalid_shortcut">Nevažeća kratica</string>
 
     <!-- SingleRecipientNotificationBuilder -->
-    <string name="SingleRecipientNotificationBuilder_signal">Molly</string>
+    <string name="SingleRecipientNotificationBuilder_signal">Polly</string>
     <string name="SingleRecipientNotificationBuilder_new_message">Nova poruka</string>
     <string name="SingleRecipientNotificationBuilder_message_request">Zahtjev za komunikaciju</string>
     <string name="SingleRecipientNotificationBuilder_you">Vi</string>
@@ -3378,20 +3378,20 @@
 
     <!-- UnauthorizedReminder -->
     <!-- Message shown in a reminder banner when the user\'s device is no longer registered -->
-    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ovaj uređaj više nije registriran. To je vjerovatno zato što ste registrovali broj telefona u Mollyu na drugom uređaju.</string>
+    <string name="UnauthorizedReminder_this_is_likely_because_you_registered_your_phone_number_with_Signal_on_a_different_device">Ovaj uređaj više nije registriran. To je vjerovatno zato što ste registrovali broj telefona u Pollyu na drugom uređaju.</string>
     <!-- Action in reminder banner that will take user to re-register -->
     <string name="UnauthorizedReminder_reregister_action">Ponovo registrirajte uređaj</string>
     <!-- Message shown in a reminder banner when this linked device is no longer linked to a primary device -->
-    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">Ovaj uređaj više nije povezan. Ponovo povežite Molly s telefonom da nastavite slati poruke.</string>
+    <string name="UnauthorizedReminder_this_device_is_no_longer_linked_relink_to_continue_messaging">Ovaj uređaj više nije povezan. Ponovo povežite Polly s telefonom da nastavite slati poruke.</string>
     <!-- Action in reminder banner that will take the user to re-link this device -->
     <string name="UnauthorizedReminder_relink_action">Ponovo poveži uređaj</string>
 
     <!-- Push notification when the app is forcibly logged out by the server. -->
-    <string name="LoggedOutNotification_you_have_been_logged_out">Odjavljeni ste sa Mollya na ovom uređaju.</string>
+    <string name="LoggedOutNotification_you_have_been_logged_out">Odjavljeni ste sa Pollya na ovom uređaju.</string>
 
     <!-- EnclaveFailureReminder -->
     <!-- Banner message to update app to use payments -->
-    <string name="EnclaveFailureReminder_update_signal">Ažurirajte Molly da nastavite koristiti Plaćanja. Stanje vašeg računa možda nije ažurirano.</string>
+    <string name="EnclaveFailureReminder_update_signal">Ažurirajte Polly da nastavite koristiti Plaćanja. Stanje vašeg računa možda nije ažurirano.</string>
     <!-- Banner button to update now -->
 
     <string name="WebRtcCallActivity__answered_on_a_linked_device">Odgovoreno na povezanom uređaju.</string>
@@ -3433,14 +3433,14 @@
     <string name="change_passphrase_activity__repeat_new_passphrase">Ponovite novu lozinku</string>
 
     <!-- contact_selection_activity -->
-    <string name="contact_selection_activity__invite_to_signal">Pozovite u Molly</string>
+    <string name="contact_selection_activity__invite_to_signal">Pozovite u Polly</string>
     <string name="contact_selection_activity__new_group">Nova grupa</string>
     <!-- Row item title for refreshing contacts -->
     <string name="contact_selection_activity__refresh_contacts">Osvježite kontakte</string>
     <!-- Row item description for refreshing contacts -->
     <string name="contact_selection_activity__missing_someone">Neko nedostaje? Pokušajte osvježiti</string>
     <!-- Row item title for finding people on Signal via your contacts -->
-    <string name="contact_selection_activity__find_people_you_know">Pronađite ljude koje poznajete na Mollyu</string>
+    <string name="contact_selection_activity__find_people_you_know">Pronađite ljude koje poznajete na Pollyu</string>
     <!-- Row item description asking users for access to their contacts to find people they know -->
     <string name="contact_selection_activity__allow_access_to_contacts">Dozvolite pristup kontaktima</string>
     <!-- Row header title for more section -->
@@ -3459,7 +3459,7 @@
     <string name="SingleContactSelectionActivity_contact_photo">Slika kontakta</string>
 
     <!-- ContactSelectionListFragment-->
-    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">Mollyu je potrebno dopuštenje da pristupi kontaktima kako bi mogao prikazati Vaše kontakte, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kontakti\".</string>
+    <string name="ContactSelectionListFragment_signal_requires_the_contacts_permission_in_order_to_display_your_contacts">Pollyu je potrebno dopuštenje da pristupi kontaktima kako bi mogao prikazati Vaše kontakte, ali je ono trajno uskraćeno. Molimo nastavite do postavki aplikacije, odaberite \"Dozvole\" i aktivirajte stavku \"Kontakti\".</string>
     <string name="ContactSelectionListFragment_error_retrieving_contacts_check_your_network_connection">Greška prilikom preuzimanja kontakta, provjerite internet-konekciju</string>
     <string name="ContactSelectionListFragment_username_not_found">Korisničko ime nije pronađeno</string>
     <string name="ContactSelectionListFragment_s_is_not_a_signal_user">"\"%1$s\" ne koristi Signal. Provjerite korisničko ime i pokušajte ponovo."</string>
@@ -3481,7 +3481,7 @@
     <!-- Dialog title asking users for contact permission -->
     <string name="ContactSelectionListFragment_allow_access_contacts">Dozvolite pristup kontaktima</string>
     <!-- Dialog description that will explain the steps needed to give contact permissions -->
-    <string name="ContactSelectionListFragment_to_find_people">Da pronađete osobe koje poznajete na Mollyu:</string>
+    <string name="ContactSelectionListFragment_to_find_people">Da pronađete osobe koje poznajete na Pollyu:</string>
     <!-- Text on button prompting users to give Signal contact permissions -->
     <string name="ContactSelectionListFragment__allow_access">Dozvoli pristup</string>
     <!-- Text on button to dismiss Signal\'s request for contact permissions -->
@@ -3619,7 +3619,7 @@
 
     <!-- BubbleOptOutTooltip -->
     <!-- Message to inform the user of what Android chat bubbles are -->
-    <string name="BubbleOptOutTooltip__description">Balončići su opcija Androida koju možete isključiti u Molly-porukama.</string>
+    <string name="BubbleOptOutTooltip__description">Balončići su opcija Androida koju možete isključiti u Polly-porukama.</string>
     <!-- Button to dismiss the tooltip for opting out of using Android bubbles -->
     <string name="BubbleOptOutTooltip__not_now">Ne sada</string>
     <!-- Button to move to the system settings to control the use of Android bubbles -->
@@ -3764,20 +3764,20 @@
     <!-- Bottom sheet title when encryption is auto-verified -->
     <string name="EncryptionVerifiedSheet__title_success">Šifriranje je automatski potvrđeno za ovaj chat</string>
     <!-- Bottom sheet body when encryption is auto-verified -->
-    <string name="EncryptionVerifiedSheet__body_success">Za osobe s kojima ste povezani putem telefonskog broja, Molly može automatski potvrditi da li je veza sigurna pomoću procesa koji se naziva transparentnost ključa. Za dodatnu sigurnost, ručno provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
+    <string name="EncryptionVerifiedSheet__body_success">Za osobe s kojima ste povezani putem telefonskog broja, Polly može automatski potvrditi da li je veza sigurna pomoću procesa koji se naziva transparentnost ključa. Za dodatnu sigurnost, ručno provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
     <!-- Bottom sheet title when encryption is no longer auto-verified -->
     <string name="EncryptionVerifiedSheet__title_no_longer_unavailable">Automatska potvrda nije dostupna za ovaj chat</string>
     <!-- Bottom sheet body when encryption is no longer auto-verified. Placeholder is the name of the person. -->
-    <string name="EncryptionVerifiedSheet__body_no_longer_unavailable">Molly ne može automatski potvrditi šifriranje za ovaj chat. To može biti zato što je %1$s promijenio/la broj telefona ili postavke privatnosti svog broja telefona. Ručno provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
+    <string name="EncryptionVerifiedSheet__body_no_longer_unavailable">Polly ne može automatski potvrditi šifriranje za ovaj chat. To može biti zato što je %1$s promijenio/la broj telefona ili postavke privatnosti svog broja telefona. Ručno provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
     <!-- Bottom sheet title when encryption cannot be auto-verified -->
     <string name="EncryptionVerifiedSheet__title_unavailable">Automatska potvrda nije dostupna za ovaj chat</string>
     <!-- Bottom sheet body when encryption cannot be auto-verified -->
-    <string name="EncryptionVerifiedSheet__body_unavailable">Molly može automatski provjeriti šifriranje samo u chatovima u kojima ste povezani s nekim putem telefonskog broja. Ako je chat započet s korisničkim imenom ili zajedničkom grupom, provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
+    <string name="EncryptionVerifiedSheet__body_unavailable">Polly može automatski provjeriti šifriranje samo u chatovima u kojima ste povezani s nekim putem telefonskog broja. Ako je chat započet s korisničkim imenom ili zajedničkom grupom, provjerite sveobuhvatno šifriranje upoređivanjem brojeva na prethodnom ekranu ili skeniranjem koda na njihovom uređaju.</string>
 
     <!-- Title for auto verification education sheet -->
-    <string name="VerifyAutomaticallyEducationSheet__title">Molly sada može automatski provjeriti šifriranje</string>
+    <string name="VerifyAutomaticallyEducationSheet__title">Polly sada može automatski provjeriti šifriranje</string>
     <!-- Body for auto verification education sheet -->
-    <string name="VerifyAutomaticallyEducationSheet__body">Za kontakte s kojima ste povezani putem telefonskog broja, Molly može automatski potvrditi da li je veza sigurna pomoću procesa koji se naziva transparentnost ključa. Za dodatnu sigurnost, i dalje možete ručno provjeriti veze pomoću QR koda ili sigurnosnog broja.</string>
+    <string name="VerifyAutomaticallyEducationSheet__body">Za kontakte s kojima ste povezani putem telefonskog broja, Polly može automatski potvrditi da li je veza sigurna pomoću procesa koji se naziva transparentnost ključa. Za dodatnu sigurnost, i dalje možete ručno provjeriti veze pomoću QR koda ili sigurnosnog broja.</string>
     <!-- Button to learn more about automatic verification -->
     <string name="VerifyAutomaticallyEducationSheet__learn_more">Saznaj više</string>
     <!-- Button to go to verification page -->
@@ -3851,7 +3851,7 @@
   <!-- Removed by excludeNonTranslatables <string name="HelpFragment__link__faq" translatable="false">https://support.signal.org</string> -->
     <!-- Heading used within support email that lists additional information to help with debugging -->
     <string name="HelpFragment__support_info">Informacije o podršci</string>
-    <string name="HelpFragment__signal_android_support_request">Zahtjev za pomoć (Molly Android)</string>
+    <string name="HelpFragment__signal_android_support_request">Zahtjev za pomoć (Polly Android)</string>
   <!-- Removed by excludeNonTranslatables <string name="HelpFragment__debug_log" translatable="false">Debug Log:</string> -->
     <string name="HelpFragment__could_not_upload_logs">Neuspješan prenos zapisa</string>
     <string name="HelpFragment__please_be_as_descriptive_as_possible">Molimo budite što detaljniji kako biste nam pomogli u razumijevanju problema.</string>
@@ -3927,7 +3927,7 @@
     <string name="preferences__notifications">Obavještenja</string>
     <string name="preferences__led_color_unknown">Nepoznato</string>
     <string name="preferences__silent">Stišan</string>
-    <string name="preferences__donate_to_signal">Donirajte za Molly</string>
+    <string name="preferences__donate_to_signal">Donirajte za Polly</string>
     <!-- Preference label for stories -->
     <string name="preferences__stories">Priče</string>
     <string name="preferences__payments">Plaćanja</string>
@@ -3965,7 +3965,7 @@
 
     <!-- Displayed on a welcome screen for payments -->
     <string name="PaymentsHomeFragment_introducing_payments">Predstavljamo plaćanja</string>
-    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Koristite Molly za slanje i primanje MobileCoina, nove digitalne valute s fokusom na privatnost. Aktivirajte da započnete.</string>
+    <string name="PaymentsHomeFragment__use_signal_to_send_and_receive">Koristite Polly za slanje i primanje MobileCoina, nove digitalne valute s fokusom na privatnost. Aktivirajte da započnete.</string>
     <string name="PaymentsHomeFragment__activate_payments">Aktiviraj plaćanja</string>
     <string name="PaymentsHomeFragment__activating_payments">Aktiviram plaćanja…</string>
     <string name="PaymentsHomeFragment__restore_payments_account">Obnovi račun s uplatama i isplatama</string>
@@ -3991,7 +3991,7 @@
     <string name="PaymentsHomeFragment__payments_is_not_available_in_your_region">Plaćanja nisu dostupna u Vašem regionu.</string>
     <string name="PaymentsHomeFragment__could_not_enable_payments">Neuspjelo aktiviranje plaćanja. Pokušajte ponovo kasnije.</string>
     <string name="PaymentsHomeFragment__deactivate_payments_question">Deaktivirati plaćanja?</string>
-    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">Nećete moći slati ni primati MobileCoin preko Mollya ako deaktivirate plaćanja.</string>
+    <string name="PaymentsHomeFragment__you_will_not_be_able_to_send">Nećete moći slati ni primati MobileCoin preko Pollya ako deaktivirate plaćanja.</string>
     <string name="PaymentsHomeFragment__deactivate">Deaktiviraj</string>
     <string name="PaymentsHomeFragment__continue">Nastavi</string>
     <string name="PaymentsHomeFragment__balance_is_not_currently_available">Stanje na računu trenutno nije dostupno.</string>
@@ -4000,10 +4000,10 @@
     <string name="PaymentsHomeFragment__details">Detalji</string>
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__learn_more__activate_payments" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_activate</string> -->
     <!-- Displayed as a description in a dialog when the user tries to activate payments -->
-    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">Molly možete koristiti za slanje i primanje MobileCoina. Sva plaćanja podliježu Uslovima korištenja za MobileCoins i MobileCoin Wallet. Možda ćete naići na neke probleme i uplate ili stanja koja možete izgubiti se ne mogu vratiti. </string>
+    <string name="PaymentsHomeFragment__you_can_use_signal_to_send_and">Polly možete koristiti za slanje i primanje MobileCoina. Sva plaćanja podliježu Uslovima korištenja za MobileCoins i MobileCoin Wallet. Možda ćete naići na neke probleme i uplate ili stanja koja možete izgubiti se ne mogu vratiti. </string>
     <string name="PaymentsHomeFragment__activate">Aktiviraj</string>
     <string name="PaymentsHomeFragment__view_mobile_coin_terms">Pregledaj uslove korištenja MobileCoina</string>
-    <string name="PaymentsHomeFragment__payments_not_available">Plaćanja preko Mollya više nisu dostupna. Još uvijek možete prenijeti sredstva na berzu, ali više ne možete vršiti isplate i uplate niti dodavati sredstva.</string>
+    <string name="PaymentsHomeFragment__payments_not_available">Plaćanja preko Pollya više nisu dostupna. Još uvijek možete prenijeti sredstva na berzu, ali više ne možete vršiti isplate i uplate niti dodavati sredstva.</string>
 
   <!-- Removed by excludeNonTranslatables <string name="PaymentsHomeFragment__mobile_coin_terms_url" translatable="false">https://www.mobilecoin.com/terms-of-use.html</string> -->
     <!-- Alert dialog title which shows up after a payment to turn on payment lock -->
@@ -4086,9 +4086,9 @@
     <string name="PaymentsTransferFragment__next">Dalje</string>
     <string name="PaymentsTransferFragment__invalid_address">Adresa nije valjana</string>
     <string name="PaymentsTransferFragment__check_the_wallet_address">Provjerite adresu novčanika na koju pokušavate prenijeti sredstva i pokušajte ponovo.</string>
-    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">Ne možete izvršiti prenos sredstava na adresu vlastitog Molly novčanika. Unesite adresu novčanika sa svoga računa na podržanoj berzi.</string>
-    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">Da bi mogao skenirati QR kōd, Mollyu je potreban pristup kameri.</string>
-    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">Da bi mogao skenirati QR kōd, Mollyu je potreban pristup kameri.</string>
+    <string name="PaymentsTransferFragment__you_cant_transfer_to_your_own_signal_wallet_address">Ne možete izvršiti prenos sredstava na adresu vlastitog Polly novčanika. Unesite adresu novčanika sa svoga računa na podržanoj berzi.</string>
+    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs">Da bi mogao skenirati QR kōd, Pollyu je potreban pristup kameri.</string>
+    <string name="PaymentsTransferFragment__to_scan_a_qr_code_signal_needs_access_to_the_camera">Da bi mogao skenirati QR kōd, Pollyu je potreban pristup kameri.</string>
 
     <!-- PaymentsTransferQrScanFragment -->
     <string name="PaymentsTransferQrScanFragment__scan_address_qr_code">Skeniraj QR kōd adrese</string>
@@ -4462,17 +4462,17 @@
 
     <!-- CallNotificationBuilder -->
     <!-- Displayed in a notification when a Signal voice call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_voice_call">Dolazni Molly glasovni poziv</string>
+    <string name="CallNotificationBuilder__incoming_signal_voice_call">Dolazni Polly glasovni poziv</string>
     <!-- Displayed in a notification when a Signal video call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_video_call">Dolazni Molly video poziv</string>
+    <string name="CallNotificationBuilder__incoming_signal_video_call">Dolazni Polly video poziv</string>
     <!-- Displayed in a notification when a Signal group call is ringing -->
-    <string name="CallNotificationBuilder__incoming_signal_group_call">Dolazni grupni Molly poziv</string>
+    <string name="CallNotificationBuilder__incoming_signal_group_call">Dolazni grupni Polly poziv</string>
     <!-- Displayed in a notification when a Signal voice call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_voice_call">U toku Molly glasovni poziv</string>
+    <string name="CallNotificationBuilder__ongoing_signal_voice_call">U toku Polly glasovni poziv</string>
     <!-- Displayed in a notification when a Signal video call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_video_call">U toku Molly video poziv</string>
+    <string name="CallNotificationBuilder__ongoing_signal_video_call">U toku Polly video poziv</string>
     <!-- Displayed in a notification when a Signal group call is in progress -->
-    <string name="CallNotificationBuilder__ongoing_signal_group_call">U toku Molly grupni poziv</string>
+    <string name="CallNotificationBuilder__ongoing_signal_group_call">U toku Polly grupni poziv</string>
 
     <string name="CallNotificationBuilder_connecting">Povezivanje…</string>
     <!-- Notification title shown when Signal needs to be opened to use the microphone during a call -->
@@ -4504,9 +4504,9 @@
     <string name="BackupDialog_verify">Verifikuj</string>
     <string name="BackupDialog_you_successfully_entered_your_backup_passphrase">Uspješno ste unijeli svoju lozinku za rezervne kopije</string>
     <string name="BackupDialog_passphrase_was_not_correct">Lozinka nije tačna</string>
-    <string name="LocalBackupJob_creating_signal_backup">Kreiram rezervnu kopiju Mollyovih podataka…</string>
+    <string name="LocalBackupJob_creating_signal_backup">Kreiram rezervnu kopiju Pollyovih podataka…</string>
     <!-- Title for progress notification shown in a system notification while verifying a recent backup. -->
-    <string name="LocalBackupJob_verifying_signal_backup">Provjera sigurnosne kopije Mollya…</string>
+    <string name="LocalBackupJob_verifying_signal_backup">Provjera sigurnosne kopije Pollya…</string>
     <string name="LocalBackupJobApi29_backup_failed">Neuspjelo kreiranje rezervne kopije</string>
     <string name="LocalBackupJobApi29_your_backup_directory_has_been_deleted_or_moved">Direktorij sa sigurnosnim kopijama je izbrisan ili premješten.</string>
     <string name="LocalBackupJobApi29_your_backup_file_is_too_large">Vaša rezervna kopija prevelika je za pohranjivanje na ovoj lokaciji.</string>
@@ -4521,7 +4521,7 @@
     <string name="RegistrationActivity_call_me_instead_available_in">Pozovi me (%1$02d:%2$02d)</string>
     <!--    Countdown to when the user can request a new SMS code during registration.-->
     <string name="RegistrationActivity_resend_sms_available_in">Ponovo pošalji kȏd ( %1$02d : %2$02d )</string>
-    <string name="RegistrationActivity_code_support_subject">Molly registracija – potvrda kōda za Android</string>
+    <string name="RegistrationActivity_code_support_subject">Polly registracija – potvrda kōda za Android</string>
     <string name="RegistrationActivity_incorrect_code">Pogrešan kôd</string>
     <string name="BackupUtil_never">Nikad</string>
     <!-- Subtext below last backup time when we do not know when the last backup was -->
@@ -4535,11 +4535,11 @@
     <string name="preferences_chats__backups">Rezervne kopije</string>
 
     <!-- Title text shown when Signal is locked and needs to be unlocked -->
-    <string name="prompt_passphrase_activity__unlock_signal">Otključajte Molly</string>
+    <string name="prompt_passphrase_activity__unlock_signal">Otključajte Polly</string>
     <!-- Description text explaining how to unlock Signal -->
-    <string name="prompt_passphrase_activity__use_your_android_device">Koristite Android postavke zaključavanja uređaja da otključate Molly.</string>
+    <string name="prompt_passphrase_activity__use_your_android_device">Koristite Android postavke zaključavanja uređaja da otključate Polly.</string>
     <!-- Text shown in a dialog that further explains how to unlock Signal by using the same unlocking methods that are used to unlock their own device -->
-    <string name="prompt_passphrase_activity__screen_lock_is_on">Zaključavanje ekrana je uključeno i Molly je sigurno zaštićen postavkama zaključavanja vašeg uređaja. Otključajte Molly na isti način kao što biste inače otključali svoj telefon, to može biti pomoću otključavanja licem, otključavanja otiskom prsta, PIN-a, lozinke ili uzorka.</string>
+    <string name="prompt_passphrase_activity__screen_lock_is_on">Zaključavanje ekrana je uključeno i Polly je sigurno zaštićen postavkama zaključavanja vašeg uređaja. Otključajte Polly na isti način kao što biste inače otključali svoj telefon, to može biti pomoću otključavanja licem, otključavanja otiskom prsta, PIN-a, lozinke ili uzorka.</string>
     <!-- Button in a dialog that will contact Signal support if pressed -->
     <string name="prompt_passphrase_activity__contact_support">Kontaktirajte podršku</string>
     <!-- Button text to try again after unlocking has previously failed -->
@@ -4558,11 +4558,11 @@
     <!-- Title of an informational card shown on the account settings screen of a linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__this_is_a_linked_device">Ovo je povezani uređaj</string>
     <!-- Body of an informational card explaining that account settings must be managed from the primary device -->
-    <string name="LinkedDeviceAccountSettingsFragment__to_manage_your_account_settings">Da upravljate postavkama računa, otvorite Molly na primarnom uređaju.</string>
+    <string name="LinkedDeviceAccountSettingsFragment__to_manage_your_account_settings">Da upravljate postavkama računa, otvorite Polly na primarnom uređaju.</string>
     <!-- Title of a settings row that deletes all Signal data from this linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__delete_app_data">Izbriši podatke aplikacije</string>
     <!-- Subtitle of the delete app data row explaining what it does -->
-    <string name="LinkedDeviceAccountSettingsFragment__this_will_remove_all_data">Time će se ukloniti svi podaci iz aplikacije Molly na ovom uređaju.</string>
+    <string name="LinkedDeviceAccountSettingsFragment__this_will_remove_all_data">Time će se ukloniti svi podaci iz aplikacije Polly na ovom uređaju.</string>
     <!-- Title of the confirmation dialog shown when deleting app data from a linked device -->
     <string name="LinkedDeviceAccountSettingsFragment__delete_app_data_question">Obrisati podatke aplikacije?</string>
     <!-- Message of the confirmation dialog explaining that only this device\'s data is deleted, not the account -->
@@ -4594,10 +4594,10 @@
 
     <!-- OldDeviceTransferSetupFragment -->
     <string name="OldDeviceTransferSetup__searching_for_new_android_device">Tražim novi Android uređaj…</string>
-    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">Mollyu je potrebno dopuštenje za pristup lokaciji kako bi pronašao i povezao se s Vašim novim Android uređajem.</string>
-    <string name="OldDeviceTransferSetup__signal_needs_location_services_enabled_to_discover_and_connect_with_your_new_device">Mollyu je potrebno da lokacija na telefonu bude aktivna kako bi mogao pronaći i povezati se s Vašim novim Android uređajem.</string>
-    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">Mollyu je potrebno da Wi-Fi konekcija bude aktivna kako bi mogao pronaći i povezati se sa Vašim novim Android uređajem. Wi-Fi treba biti uključen, ali ne mora biti povezan na Wi-Fi mrežu.</string>
-    <string name="OldDeviceTransferSetup__sorry_it_appears_your_device_does_not_support_wifi_direct">Nažalost, izgleda da ovaj uređaj ne podržava Wi-Fi Direct. Molly koristi Wi-Fi Direct da pronađe i poveže se s Vašim novim Android uređajem. I dalje možete kreirati rezervnu kopiju podataka kako biste prenijeli račun na svoj novi Android uređaj.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_the_location_permission_to_discover_and_connect_with_your_new_device">Pollyu je potrebno dopuštenje za pristup lokaciji kako bi pronašao i povezao se s Vašim novim Android uređajem.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_location_services_enabled_to_discover_and_connect_with_your_new_device">Pollyu je potrebno da lokacija na telefonu bude aktivna kako bi mogao pronaći i povezati se s Vašim novim Android uređajem.</string>
+    <string name="OldDeviceTransferSetup__signal_needs_wifi_on_to_discover_and_connect_with_your_new_device">Pollyu je potrebno da Wi-Fi konekcija bude aktivna kako bi mogao pronaći i povezati se sa Vašim novim Android uređajem. Wi-Fi treba biti uključen, ali ne mora biti povezan na Wi-Fi mrežu.</string>
+    <string name="OldDeviceTransferSetup__sorry_it_appears_your_device_does_not_support_wifi_direct">Nažalost, izgleda da ovaj uređaj ne podržava Wi-Fi Direct. Polly koristi Wi-Fi Direct da pronađe i poveže se s Vašim novim Android uređajem. I dalje možete kreirati rezervnu kopiju podataka kako biste prenijeli račun na svoj novi Android uređaj.</string>
     <string name="OldDeviceTransferSetup__create_a_backup">Kreiraj rezervnu kopiju</string>
     <string name="OldDeviceTransferSetup__an_unexpected_error_occurred_while_attempting_to_connect_to_your_old_device">Došlo je do neočekivane greške prilikom pokušaja da se poveže s Vašim novim Android uređajem.</string>
 
@@ -4637,7 +4637,7 @@
 
     <!-- DeviceTransferFragment -->
     <string name="DeviceTransfer__transferring_data">Prenos podataka</string>
-    <string name="DeviceTransfer__keep_both_devices_near_each_other">Držite oba uređaja u blizini. Ne isključujte uređaje i držite Molly otvorenim. Prenos podataka je šifriran.</string>
+    <string name="DeviceTransfer__keep_both_devices_near_each_other">Držite oba uređaja u blizini. Ne isključujte uređaje i držite Polly otvorenim. Prenos podataka je šifriran.</string>
     <string name="DeviceTransfer__d_messages_so_far">%1$d poruka do sada…</string>
     <!-- Filled in with total percentage of messages transferred -->
     <string name="DeviceTransfer__s_of_messages_so_far">%1$s%% poruka do sada…</string>
@@ -4651,7 +4651,7 @@
     <!-- OldDeviceTransferInstructionsFragment -->
     <string name="OldDeviceTransferInstructions__transfer_account">Prenos računa</string>
     <string name="OldDeviceTransferInstructions__first_bullet">1.</string>
-    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">Instalirajte Molly na svoj novi Android uređaj</string>
+    <string name="OldDeviceTransferInstructions__download_signal_on_your_new_android_device">Instalirajte Polly na svoj novi Android uređaj</string>
     <string name="OldDeviceTransferInstructions__second_bullet">2.</string>
     <string name="OldDeviceTransferInstructions__tap_on_transfer_or_restore_account">"Pritisnite \"Prenesi ili vrati račun\""</string>
     <string name="OldDeviceTransferInstructions__third_bullet">3.</string>
@@ -4732,7 +4732,7 @@
     <!-- GroupLinkBottomSheetDialogFragment -->
     <string name="GroupLinkBottomSheet_share_hint_requiring_approval">Svako ko dobije ovaj link može vidjeti naziv i sliku grupe, kao i zatražiti da se pridruži grupi. Podijelite ga samo s osobama u koje imate povjerenja.</string>
     <string name="GroupLinkBottomSheet_share_hint_not_requiring_approval">Svako ko dobije ovaj link može vidjeti naziv i sliku grupe, a može se i pridružiti grupi. Podijelite ga samo s osobama u koje imate povjerenja.</string>
-    <string name="GroupLinkBottomSheet_share_via_signal">Podijeli preko Mollya</string>
+    <string name="GroupLinkBottomSheet_share_via_signal">Podijeli preko Pollya</string>
     <string name="GroupLinkBottomSheet_copy">Kopiraj</string>
     <string name="GroupLinkBottomSheet_qr_code">QR kōd</string>
     <string name="GroupLinkBottomSheet_share">Dijeli</string>
@@ -4904,7 +4904,7 @@
     <string name="payment_info_card_about_mobilecoin">O MobileCoinu</string>
     <string name="payment_info_card_mobilecoin_is_a_new_privacy_focused_digital_currency">MobileCoin je nova digitalna valuta s fokusom na privatnost.</string>
     <string name="payment_info_card_adding_funds">Uplata sredstava</string>
-    <string name="payment_info_card_you_can_add_funds_for_use_in">Možete dodati sredstva za korištenje putem Mollya tako što ćete poslati MobileCoin na adresu svoga novčanika.</string>
+    <string name="payment_info_card_you_can_add_funds_for_use_in">Možete dodati sredstva za korištenje putem Pollya tako što ćete poslati MobileCoin na adresu svoga novčanika.</string>
     <string name="payment_info_card_cashing_out">Unovčavanje</string>
     <string name="payment_info_card_you_can_cash_out_mobilecoin">U svakom trenutku možete unovčiti MobileCoin na nekoj od berzi koje ga podržavaju. Jednostavno izvršite prenos na svoj račun koji imate otvoren na toj berzi.</string>
     <string name="payment_info_card_hide_this_card">Sakriti ovu karticu?</string>
@@ -4925,12 +4925,12 @@
     <!-- DeactivateWalletFragment -->
     <string name="DeactivateWalletFragment__deactivate_wallet">Deaktivirajte novčanik</string>
     <string name="DeactivateWalletFragment__your_balance">Vaša sredstva</string>
-    <string name="DeactivateWalletFragment__its_recommended_that_you">Preporučuje se da svoja sredstva prenesete na adresu drugog novčanika prije nego što deaktivirate plaćanja. Ako odlučite da nećete sada prenijeti sredstva, ona će ostati u vašem novčaniku koji je povezan sa Mollyom i biti dostupna kad ponovo aktivirate plaćanja.</string>
+    <string name="DeactivateWalletFragment__its_recommended_that_you">Preporučuje se da svoja sredstva prenesete na adresu drugog novčanika prije nego što deaktivirate plaćanja. Ako odlučite da nećete sada prenijeti sredstva, ona će ostati u vašem novčaniku koji je povezan sa Pollyom i biti dostupna kad ponovo aktivirate plaćanja.</string>
     <string name="DeactivateWalletFragment__transfer_remaining_balance">Prenesi ostatak sredstava</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring">Deaktiviraj bez prenosa sredstava</string>
     <string name="DeactivateWalletFragment__deactivate">Deaktiviraj</string>
     <string name="DeactivateWalletFragment__deactivate_without_transferring_question">Deaktivirati bez prenosa sredstava?</string>
-    <string name="DeactivateWalletFragment__your_balance_will_remain">Vaša će sredstva ostati u vašem novčaniku povezanom sa Mollyom, ako odlučite ponovo aktivirati plaćanja.</string>
+    <string name="DeactivateWalletFragment__your_balance_will_remain">Vaša će sredstva ostati u vašem novčaniku povezanom sa Pollyom, ako odlučite ponovo aktivirati plaćanja.</string>
     <string name="DeactivateWalletFragment__error_deactivating_wallet">Greška prilikom deaktiviranja novčanika.</string>
   <!-- Removed by excludeNonTranslatables <string name="DeactivateWalletFragment__learn_more__we_recommend_transferring_your_funds" translatable="false">https://support.signal.org/hc/articles/360057625692#payments_deactivate</string> -->
 
@@ -5088,7 +5088,7 @@
     <string name="ChangeNumberConfirmFragment__edit_number">Ispravite broj</string>
 
     <!-- ChangeNumberRegistrationLockFragment -->
-    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Molly promjena broja – trebate pomoć u vezi s PIN-om za Android (v2 PIN)</string>
+    <string name="ChangeNumberRegistrationLockFragment__signal_change_number_need_help_with_pin_for_android_v2_pin">Polly promjena broja – trebate pomoć u vezi s PIN-om za Android (v2 PIN)</string>
 
     <!-- ChangeNumberPinDiffersFragment -->
     <string name="ChangeNumberPinDiffersFragment__pins_do_not_match">PIN-ovi se ne podudaraju</string>
@@ -5672,9 +5672,9 @@
     <string name="MySupportPreference__checking_subscription">Provjera pretplate…</string>
 
     <!-- Title of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__title">Ažurirajte Molly</string>
+    <string name="UpdateSignalExpiredDialog__title">Ažurirajte Polly</string>
     <!-- Message of dialog telling user they need to update signal as it expired -->
-    <string name="UpdateSignalExpiredDialog__message">Ova verzija Mollya je istekla. Ažurirajte sada da nastavite koristiti Molly.</string>
+    <string name="UpdateSignalExpiredDialog__message">Ova verzija Pollya je istekla. Ažurirajte sada da nastavite koristiti Polly.</string>
     <!-- Button text of expiration dialog, will take user to update the app -->
     <string name="UpdateSignalExpiredDialog__update_action">Ažuriraj</string>
     <!-- Button text of expiration dialog to cancel the dialog.  -->
@@ -5683,7 +5683,7 @@
     <!-- Title of dialog telling user they need to re-register signal -->
     <string name="ReregisterSignalDialog__title">Uređaj nije registriran</string>
     <!-- Message of dialog telling user they need to re-register signal as it is no longer registered -->
-    <string name="ReregisterSignalDialog__message">Ovaj uređaj više nije registriran. Ponovo se registrirajte da nastavite koristiti Molly na ovom uređaju.</string>
+    <string name="ReregisterSignalDialog__message">Ovaj uređaj više nije registriran. Ponovo se registrirajte da nastavite koristiti Polly na ovom uređaju.</string>
     <!-- Button text of re-registration dialog to re-register the device.  -->
     <string name="ReregisterSignalDialog__reregister_action">Re-register</string>
     <!-- Button text of re-registration dialog to cancel the dialog.  -->
@@ -5984,7 +5984,7 @@
     <!-- Donation receipts share PNG -->
     <string name="DonationReceiptDetailsFragment__share_receipt">Podijeli priznanicu</string>
     <!-- Donation receipts list end note -->
-    <string name="DonationReceiptListFragment__if_you_have">Ako ste iznova instalirali Molly, priznanice za prethodne donacije neće biti dostupne.</string>
+    <string name="DonationReceiptListFragment__if_you_have">Ako ste iznova instalirali Polly, priznanice za prethodne donacije neće biti dostupne.</string>
     <!-- Donation receipts document title -->
     <string name="DonationReceiptDetailsFragment__donation_receipt">Priznanica za donaciju</string>
     <!-- Donation receipts amount title -->
@@ -6724,10 +6724,10 @@
     <string name="GatewaySelectorBottomSheet__ideal_wero">iDEAL | Wero</string>
 
     <!-- Dialog title for launching external intent -->
-    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Napustiti Molly za potvrdu donacije?</string>
-    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">Kada potvrdite, vratite se na Molly da završite obradu vaše donacije.</string>
+    <string name="ExternalNavigationHelper__leave_signal_to_confirm_payment">Napustiti Polly za potvrdu donacije?</string>
+    <string name="ExternalNavigationHelper__once_this_payment_is_confirmed">Kada potvrdite, vratite se na Polly da završite obradu vaše donacije.</string>
     <!-- Dialog message shown when leaving Signal to complete a donation in an external app. Placeholder is the resolved app name (e.g. a banking app). -->
-    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Preći ćete na %1$s. Kada potvrdite, vratite se na Molly da završite obradu vaše donacije.</string>
+    <string name="ExternalNavigationHelper__once_payment_confirmed_in_app">Preći ćete na %1$s. Kada potvrdite, vratite se na Polly da završite obradu vaše donacije.</string>
 
     <!-- BankTransferMandateFragment -->
     <!-- Title of screen displaying the bank transfer mandate -->
@@ -7104,7 +7104,7 @@
     <!-- Toggle to require approval for all members before joining -->
     <string name="CreateCallLinkBottomSheetDialogFragment__require_admin_approval">Zatraži odobrenje administratora</string>
     <!-- Row label to share the link via Signal -->
-    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Podijelite poveznicu putem Mollya</string>
+    <string name="CreateCallLinkBottomSheetDialogFragment__share_link_via_signal">Podijelite poveznicu putem Pollya</string>
     <!-- Row label to copy the link to the clipboard -->
     <string name="CreateCallLinkBottomSheetDialogFragment__copy_link">Kopiraj poveznicu</string>
     <!-- Row label to share the link with the external share sheet -->
@@ -7198,7 +7198,7 @@
     <!-- Title of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
     <string name="TurnOnSignalBackups__title">Uključite Signal Secure Backups</string>
     <!-- Body of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups -->
-    <string name="TurnOnSignalBackups__body">Nikada nemojte izgubiti poruku kada dobijete novi telefon ili ponovo instalirate Molly.</string>
+    <string name="TurnOnSignalBackups__body">Nikada nemojte izgubiti poruku kada dobijete novi telefon ili ponovo instalirate Polly.</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will take the user to the flow to enable backups -->
     <string name="TurnOnSignalBackups__turn_on">Uključi</string>
     <!-- Button of a megaphone shown at the bottom of the chat list to prompt the user to enable message backups that will simply dismiss the megaphone -->
@@ -7259,27 +7259,27 @@
     <!-- Title of the backup setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__title">Sve je spremno. Pokrenite kreiranje sigurnosne kopije sada.</string>
     <!-- Body of the backup setup complete bottom sheet -->
-    <string name="BackupSetupCompleteBottomSheet__body">Ovo bi moglo potrajati. Možete koristiti Molly normalno tokom kreiranja rezervne kopije.</string>
+    <string name="BackupSetupCompleteBottomSheet__body">Ovo bi moglo potrajati. Možete koristiti Polly normalno tokom kreiranja rezervne kopije.</string>
     <!-- Label for the optimize storage toggle -->
-    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimizirajte pohranu Mollya</string>
+    <string name="BackupSetupCompleteBottomSheet__optimize_storage">Optimizirajte pohranu Pollya</string>
     <!-- Subtitle for the optimize storage toggle -->
     <string name="BackupSetupCompleteBottomSheet__optimize_subtitle">Stariji medijski sadržaji će biti uklonjeni, ali se mogu preuzeti iz vaše sigurnosne kopije u bilo koje vrijeme.</string>
     <!-- Primary button on the setup complete bottom sheet -->
     <string name="BackupSetupCompleteBottomSheet__back_up_now">Kreiraj kopiju sada</string>
 
     <!-- Title of a megaphone shown to prompt the user to open Signal on their primary device -->
-    <string name="InactivePrimary__title">Otvorite Molly na telefonu</string>
+    <string name="InactivePrimary__title">Otvorite Polly na telefonu</string>
     <!-- Body of a megaphone shown to prompt the user to open Signal on their primary device -->
-    <string name="InactivePrimary__body">Da vaš račun ostane aktivan, otvorite Molly na svom primarnom uređaju.</string>
+    <string name="InactivePrimary__body">Da vaš račun ostane aktivan, otvorite Polly na svom primarnom uređaju.</string>
     <!-- Button of a megaphone shown to prompt the user to open Signal on their primary device that will navigate to a support page -->
     <string name="InactivePrimary__learn_more">Saznaj više</string>
     <!-- Button of a megaphone shown to prompt the user to open Signal on their primary device that will snooze the megaphone -->
     <string name="InactivePrimary__got_it">Razumijem</string>
 
     <!-- Text describing how to restore a backup displayed on the on-device backups screen -->
-    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Da biste vratili sigurnosnu kopiju, instalirajte novu kopiju Mollya. Otvorite aplikaciju i dodirnite Vrati sigurnosnu kopiju, a zatim pronađite folder sigurnosne kopije."</string>
+    <string name="OnDeviceBackupsScreen__to_restore_a_backup">"Da biste vratili sigurnosnu kopiju, instalirajte novu kopiju Pollya. Otvorite aplikaciju i dodirnite Vrati sigurnosnu kopiju, a zatim pronađite folder sigurnosne kopije."</string>
     <!-- Body of a dialog shown when turning on on-device backups while "Optimize Signal storage" is enabled, warning that optimized media won\'t be included -->
-    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Uključena je opcija \"Optimiziraj pohranu Mollya\". Ako želite uključiti sve medijske sadržaje u sigurnosnu kopiju na uređaju, isključite ovu postavku.</string>
+    <string name="OnDeviceBackupsScreen__you_have_optimize_signal_storage_on">Uključena je opcija \"Optimiziraj pohranu Pollya\". Ako želite uključiti sve medijske sadržaje u sigurnosnu kopiju na uređaju, isključite ovu postavku.</string>
     <!-- Dialog action that takes the user to the "Optimize Signal storage" setting -->
     <string name="OnDeviceBackupsScreen__view_setting">Prikaži postavku</string>
     <!-- Dialog action to proceed with turning on on-device backups without turning off "Optimize Signal storage" -->
@@ -7368,7 +7368,7 @@
     <!-- Dialog title for invalid phone number -->
     <string name="FindByActivity__invalid_phone_number">Nevažeći broj telefona</string>
     <!-- Dialog title when phone number is not a registered signal user -->
-    <string name="FindByActivity__invite_to_signal">Pozovite na Molly</string>
+    <string name="FindByActivity__invite_to_signal">Pozovite na Polly</string>
     <!-- Dialog title when username is not found -->
     <string name="FindByActivity__username_not_found">Korisničko ime nije pronađeno</string>
     <!-- Dialog body for invalid username. Placeholder is the entered username. -->
@@ -7512,7 +7512,7 @@
     <!-- Dialog title when a backup redemption fails -->
     <string name="BackupAlertBottomSheet__couldnt_redeem_your_backups_subscription">Nije moguće iskoristiti vašu pretplatu na sigurnosne kopije</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it -->
-    <string name="BackupAlertBottomSheet__an_error_occurred">Došlo je do greške i vaša sigurnosna kopija nije mogla biti dovršena. Provjerite koristite li najnoviju verziju Mollya i pokušajte ponovo. Ako se ovaj problem ne riješi, kontaktirajte podršku.</string>
+    <string name="BackupAlertBottomSheet__an_error_occurred">Došlo je do greške i vaša sigurnosna kopija nije mogla biti dovršena. Provjerite koristite li najnoviju verziju Pollya i pokušajte ponovo. Ako se ovaj problem ne riješi, kontaktirajte podršku.</string>
     <!-- Dialog text for when a backup fails to be created and ways to fix it. Used for out of remote storage space error. -->
     <string name="BackupAlertBottomSheet__an_error_occurred_and">Došlo je do greške i vaša sigurnosna kopija nije mogla biti dovršena. Ako se ovaj problem ne riješi, kontaktirajte podršku.</string>
     <!-- Dialog action button that will allow you to check for any Signal version updates -->
@@ -7594,7 +7594,7 @@
     <!-- Text displayed when a backup could not be completed -->
     <string name="BackupStatusRow__your_last_backup">Vaša posljednja sigurnosna kopija nije mogla biti dovršena. Provjerite je li vaš telefon povezan na Wi-Fi i dodirnite \"Kreiraj sigurnosnu kopiju sada\" da pokušate ponovo.</string>
     <!-- Text displayed when a backup could not be completed and to check that they are on the latest version of Signal -->
-    <string name="BackupStatusRow__your_last_backup_latest_version">Vaša posljednja sigurnosna kopija nije mogla biti dovršena. Provjerite koristite li najnoviju verziju Mollya i pokušajte ponovo.</string>
+    <string name="BackupStatusRow__your_last_backup_latest_version">Vaša posljednja sigurnosna kopija nije mogla biti dovršena. Provjerite koristite li najnoviju verziju Pollya i pokušajte ponovo.</string>
     <!-- Text displayed when a backup file exceeds the storage limit during upload. -->
     <string name="BackupStatusRow__backup_file_too_large">Broj poruka koje imate premašuje ograničenje pohrane. Izbriši neke poruke i pokušaj ponovo.</string>
     <!-- Text displayed when we\'re not backing up all messages. The placeholder represents the cutoff date for the messages we\'re backing up. -->
@@ -7810,7 +7810,7 @@
     <!-- Displays the date the subscription expired. Placeholder is the date. -->
     <string name="RemoteBackupsSettingsFragment__expired_on_s">Isteklo %1$s</string>
     <!-- Displayed at the top of the screen when no backup is currently enabled -->
-    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Kreirajte sigurnosnu kopiju historije poruka da nikada ne izgubite podatke kada nabavite novi telefon ili ponovo instalirate Molly.</string>
+    <string name="RemoteBackupsSettingsFragment__back_up_your_message_history">Kreirajte sigurnosnu kopiju historije poruka da nikada ne izgubite podatke kada nabavite novi telefon ili ponovo instalirate Polly.</string>
     <!-- Section header for other ways to back up -->
     <string name="RemoteBackupsSettingsFragment__other_ways_to_backup">Drugi načini za kreiranje rezervnih kopija</string>
     <!-- Row title for performing on-device backup -->
@@ -8048,7 +8048,7 @@
     <!-- Screen body shown when upgrading on-device backups to a new recovery key (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__local_backup_upgrade_description_bold">Ovaj ključ će zamijeniti ključ za vašu sigurnosnu kopiju na uređaju.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 1). -->
-    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">Vaš ključ za oporavak je kod od 64 znaka koji vam omogućava da vratite sigurnosne kopije kada ponovo instalirate Molly.</string>
+    <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description">Vaš ključ za oporavak je kod od 64 znaka koji vam omogućava da vratite sigurnosne kopije kada ponovo instalirate Polly.</string>
     <!-- Screen body shown when enabling Signal Secure Backups while on-device backups are already enabled (part 2, bolded). -->
     <string name="MessageBackupsKeyEducationScreen__remote_backup_with_local_enabled_description_bold">Ovo je isto što i vaš ključ za oporavak na uređaju.</string>
     <!-- Screen body shown when enabling on-device backups while Signal Secure Backups are already enabled (part 2, bolded). -->
@@ -8086,7 +8086,7 @@
     <!-- Dialog message shown when there is an error saving the recovery key because no compatible password manager was detected. -->
     <string name="MessageBackupsKeyRecordScreen__missing_password_manager_message">Nemate instaliran upravitelj lozinki ili onaj koji koristite nije podržan.</string>
     <!-- Dialog message shown when there is an error saving the recovery key because the user previously chose not to save Signal passwords to their password manager. -->
-    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">Prethodno ste odabrali da ne spremate lozinke za Molly u Google-ov upravitelj lozinki. U postavkama Google-ovog upravitelja lozinki uklonite Molly iz \"Odbijenih web-mjesta i aplikacija\" i pokušajte ponovo.</string>
+    <string name="MessageBackupsKeyRecordScreen__password_save_prompt_disabled_message">Prethodno ste odabrali da ne spremate lozinke za Polly u Google-ov upravitelj lozinki. U postavkama Google-ovog upravitelja lozinki uklonite Polly iz \"Odbijenih web-mjesta i aplikacija\" i pokušajte ponovo.</string>
     <!-- Label for a button that navigates to the device settings -->
     <string name="MessageBackupsKeyRecordScreen__go_to_settings">Idi u postavke</string>
     <!-- Action button label -->
@@ -8094,7 +8094,7 @@
     <!-- Bottom sheet title -->
     <string name="MessageBackupsKeyRecordScreen__keep_your_key_safe">Čuvajte svoj ključ</string>
     <!-- Bottom sheet subtitle -->
-    <string name="MessageBackupsKeyRecordScreen__signal_will_not">Molly vam neće moći pomoći da vratite rezervnu kopiju ako izgubite ključ. Čuvajte ga na sigurnom mjestu i nemojte ga dijeliti s drugima.</string>
+    <string name="MessageBackupsKeyRecordScreen__signal_will_not">Polly vam neće moći pomoći da vratite rezervnu kopiju ako izgubite ključ. Čuvajte ga na sigurnom mjestu i nemojte ga dijeliti s drugima.</string>
     <!-- Sheet action button label -->
     <string name="MessageBackupsKeyRecordScreen__continue">Nastavi</string>
     <!-- Sheet secondary action button label -->
@@ -8104,13 +8104,13 @@
     <!-- Dialog title for confirming you need to disable optimized storage and download media to rotate AEP key -->
     <string name="MessageBackupsKeyRecordScreen__download_media">Preuzmite mediski sadržaj</string>
     <!-- Dialog body for confirming you need to disable optimized storage and download media to rotate AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">Da biste kreirali novi ključ za oporavak, morate isključiti opciju \"Optimiziraj pohranu na Mollyu\" i pričekati da se vaši mediji preuzmu. Kada je preuzimanje završeno, možete kreirati novi ključ.</string>
+    <string name="MessageBackupsKeyRecordScreen__to_create_a_new_backup_key">Da biste kreirali novi ključ za oporavak, morate isključiti opciju \"Optimiziraj pohranu na Pollyu\" i pričekati da se vaši mediji preuzmu. Kada je preuzimanje završeno, možete kreirati novi ključ.</string>
     <!-- Action label to turn off optimized storage and download media -->
     <string name="MessageBackupsKeyRecordScreen__turn_off_and_download">Isključi i preuzmi</string>
     <!-- Bottom Sheet title for creating a new AEP key -->
     <string name="MessageBackupsKeyRecordScreen__create_a_new_backup_key">Kreirajte novi ključ za oporavak</string>
     <!-- Bottom Sheet body for creating a new AEP key -->
-    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">Kreiranje novog ključa je potrebno samo ako neko drugi zna vaš ključ. Morat ćete ponovo prenijeti sigurnosnu kopiju, uključujući medijski sadržaj. Ako koristite \"Optimizaciju pohrane na Mollyu\", prvo ćete morati preuzeti prenesene medije.</string>
+    <string name="MessageBackupsKeyRecordScreen__creating_a_new_key_is_only_necessary">Kreiranje novog ključa je potrebno samo ako neko drugi zna vaš ključ. Morat ćete ponovo prenijeti sigurnosnu kopiju, uključujući medijski sadržaj. Ako koristite \"Optimizaciju pohrane na Pollyu\", prvo ćete morati preuzeti prenesene medije.</string>
     <!-- Dialog title shown when user attempts to exit backup setup before completion -->
     <string name="MessageBackupsKeyRecordScreen__exit_backup_setup">Izaći iz podešavanja sigurnosne kopije?</string>
     <!-- Dialog body warning user that backup setup is incomplete -->
@@ -8237,7 +8237,7 @@
     <!-- ConfirmBackupCancellationDialog -->
 
     <!-- Email subject when contacting support on a create backup failure -->
-    <string name="BackupAlertBottomSheet_network_failure_support_email">Greška mreže vraćanja sigurnosne kopije za Molly Android</string>
+    <string name="BackupAlertBottomSheet_network_failure_support_email">Greška mreže vraćanja sigurnosne kopije za Polly Android</string>
     <!-- Email filter when contacting support on a create backup failure -->
   <!-- Removed by excludeNonTranslatables <string name="BackupAlertBottomSheet_export_failure_filter" translatable="false">Android SignalBackups Export Failed</string> -->
 
@@ -8267,7 +8267,7 @@
     <!-- Old device Transfer account bottom sheet dialog body -->
     <string name="TransferAccount_continue_on_your_other_device_details">Nastavite s prijenosom računa na svom drugom uređaju.</string>
     <!-- Old device Transfer account error dialog body shown when the new device is too old to accept an account that has no phone number -->
-    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">Uređaj na koji vršite prijenos je zastario. Ažurirajte Molly na tom uređaju i pokušajte ponovo.</string>
+    <string name="TransferAccount_the_device_you_are_transferring_to_is_out_of_date">Uređaj na koji vršite prijenos je zastario. Ažurirajte Polly na tom uređaju i pokušajte ponovo.</string>
 
     <!-- Prepare Device screen title for quick restore flow -->
     <string name="PrepareDevice_title">Priprema vašeg uređaja</string>
@@ -8345,7 +8345,7 @@
     <!-- Notification title for when user is out of remote storage -->
     <string name="Notification_backup_storage_full">Prostor za sigurnosne kopije je pun</string>
     <!-- Notification body for when user is out of remote storage -->
-    <string name="Notification_youve_reached_your_backup_storage_limit">Dostigli ste ograničenje prostora za pohranu sigurnosnih kopija. Oslobodite prostor u Mollyu da biste nastavili sa izradom sigurnosnih kopija chatova i medija.</string>
+    <string name="Notification_youve_reached_your_backup_storage_limit">Dostigli ste ograničenje prostora za pohranu sigurnosnih kopija. Oslobodite prostor u Pollyu da biste nastavili sa izradom sigurnosnih kopija chatova i medija.</string>
     <!-- Notification title for when initial backup failed -->
     <string name="Notification_backup_failed">Neuspjelo kreiranje rezervne kopije</string>
     <!-- Notification body for when initial backup failed -->
@@ -8635,7 +8635,7 @@
     <string name="CouldNotCompleteBackupRestoreSheet__body_error">Došlo je do greške i vaša sigurnosna kopija nije vraćena. To može biti zato što je folder sigurnosne kopije premješten na vašem uređaju tokom vraćanja.</string>
 
     <!-- Body of the sheet shown when a local backup restore could not be completed, explaining how to try again -->
-    <string name="CouldNotCompleteBackupRestoreSheet__body_retry">Pokušajte ponovo tako što ćete deinstalirati i ponovo instalirati Molly na ovom uređaju, a zatim odabrati \"Vrati ili prenesi\".</string>
+    <string name="CouldNotCompleteBackupRestoreSheet__body_retry">Pokušajte ponovo tako što ćete deinstalirati i ponovo instalirati Polly na ovom uređaju, a zatim odabrati \"Vrati ili prenesi\".</string>
 
     <!-- Button on the sheet shown when a local backup restore could not be completed, opening a support article about it -->
     <string name="CouldNotCompleteBackupRestoreSheet__learn_more">Saznaj više</string>
@@ -8809,7 +8809,7 @@
     <!-- Context menu entry that copies a shared contact detail to the clipboard -->
     <string name="SharedContactDetailsScreen__copy">Kopiraj</string>
     <!-- Row that invites a shared contact who is not yet on Signal -->
-    <string name="SharedContactDetailsScreen__invite_to_signal">Pozovite na Molly</string>
+    <string name="SharedContactDetailsScreen__invite_to_signal">Pozovite na Polly</string>
     <!-- Row that saves a shared contact into the device address book -->
     <string name="SharedContactDetailsScreen__add_to_phone_contacts">Dodaj u kontakte na telefonu</string>
     <!-- Row that adds a shared contact to a Signal group -->
@@ -8821,14 +8821,14 @@
     <!-- Toast shown when there is no map app to open a shared address in -->
     <string name="SharedContactDetailsScreen__couldnt_open_maps">Nije moguće otvoriti mape</string>
     <!-- Subject line of an email invitation to Signal -->
-    <string name="SharedContactDetailsScreen__join_me_on_signal">Pridružite mi se na Mollyu</string>
+    <string name="SharedContactDetailsScreen__join_me_on_signal">Pridružite mi se na Pollyu</string>
 
     <!-- Title of the bottom sheet that confirms the user wants a brand new recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__reset_your_recovery_key">Resetirajte ključ za oporavak</string>
     <!-- First paragraph of the bottom sheet body, explaining what a reset does. -->
     <string name="ResetRecoveryKeyBottomSheet__resetting_your_recovery_key_will_create_a_new_key">Resetiranjem ključa za oporavak kreirat će se novi ključ za vaš Signal Login. To je potrebno samo ako neko drugi zna vaš ključ.</string>
     <!-- Second paragraph of the bottom sheet body, explaining what a reset means for backups. -->
-    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">Ako su sigurnosne kopije omogućene, morat ćete ponovo učitati sigurnosnu kopiju, uključujući medijski sadržaj. Ako koristite \"Optimizaciju pohrane na Mollyu\", prvo ćete morati preuzeti prenesene medije.</string>
+    <string name="ResetRecoveryKeyBottomSheet__if_backups_are_enabled_you_will_have_to_re_upload">Ako su sigurnosne kopije omogućene, morat ćete ponovo učitati sigurnosnu kopiju, uključujući medijski sadržaj. Ako koristite \"Optimizaciju pohrane na Pollyu\", prvo ćete morati preuzeti prenesene medije.</string>
     <!-- Bottom sheet action that continues on to reset the recovery key. -->
     <string name="ResetRecoveryKeyBottomSheet__continue">Nastavi</string>
     <!-- Dialog body shown when the recovery key change limit is exhausted and the user does not have backups enabled. -->

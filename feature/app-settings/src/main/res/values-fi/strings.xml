@@ -24,7 +24,7 @@
     <!-- Option in settings that will take use to re-register if they are no longer registered -->
     <string name="preferences_account_reregister">Rekisteröi tili uudelleen</string>
     <!-- Option in settings that will take user to our website or playstore to update their expired build -->
-    <string name="preferences_account_update_signal">Päivitä Molly</string>
+    <string name="preferences_account_update_signal">Päivitä Polly</string>
     <!-- Option in settings shown when user is no longer registered or expired client that will WIPE ALL THEIR DATA -->
     <string name="preferences_account_delete_all_data">Poista kaikki tiedot</string>
     <!-- Title for confirmation dialog confirming user wants to delete all their data -->
@@ -174,7 +174,7 @@
     <!-- Shown in a dialog with a spinner while the report is downloading -->
     <string name="ExportAccountDataFragment__download_progress">Luodaan raporttia…</string>
     <!-- Explanation that the report is only generated on export and is not saved on the device -->
-    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Raportti luodaan vain viennin yhteydessä, eikä Molly tallenna sitä laitteelle.</string>
+    <string name="ExportAccountDataFragment__report_not_stored_disclaimer">Raportti luodaan vain viennin yhteydessä, eikä Polly tallenna sitä laitteelle.</string>
 
     <!-- TotpSetupScreen -->
     <!-- Title of the screen that walks the user through setting up an authenticator app -->
@@ -535,7 +535,7 @@
     <!-- Text shown with toggle that when switched on will enable screen lock -->
     <string name="ScreenLockSettingsFragment__use_screen_lock">Käytä näytön lukitusta</string>
     <!-- Description of what screen locking will do and how notification content will not be shown when screen is locked -->
-    <string name="ScreenLockSettingsFragment__your_android_device">Android-laitteesi lukitusasetukset vaaditaan Mollyin lukituksen avaamiseen, kun poistut sovelluksesta tai vaihdat sovellusten välillä. Kun laite on lukittu, viestien sisältö ei näy ilmoitusten esikatselussa.</string>
+    <string name="ScreenLockSettingsFragment__your_android_device">Android-laitteesi lukitusasetukset vaaditaan Pollyin lukituksen avaamiseen, kun poistut sovelluksesta tai vaihdat sovellusten välillä. Kun laite on lukittu, viestien sisältö ei näy ilmoitusten esikatselussa.</string>
     <!-- Title text explaining when users should start the screen lock -->
     <string name="ScreenLockSettingsFragment__start_screen_lock">Käynnistä näytön lukitus</string>
     <!-- Option text explaining that screen lock should start after 1 minute of inactivity -->
@@ -547,9 +547,9 @@
     <!-- Option text explaining that screen lock should start at a custom time set by the user -->
     <string name="ScreenLockSettingsFragment__custom_time">Muu aika</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn on screen lock -->
-    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Käytä Mollyin näytön lukitusta</string>
+    <string name="ScreenLockSettingsFragment__use_signal_screen_lock">Käytä Pollyin näytön lukitusta</string>
     <!-- Title on biometrics prompt explaining that biometrics are needed to turn off screen lock -->
-    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Poista Mollyin näytön lukitus</string>
+    <string name="ScreenLockSettingsFragment__turn_off_signal_lock">Poista Pollyin näytön lukitus</string>
 
     <!-- HelpSettingsFragment -->
     <string name="preferences__help">Tuki</string>
@@ -562,7 +562,7 @@
     <!--    Header for the screen that displays the licenses of the open-source software dependencies of the Signal app-->
     <string name="HelpSettingsFragment__licenses">Lisenssit</string>
     <string name="HelpSettingsFragment__terms_amp_privacy_policy">Käyttöehdot ja yksityisyydensuoja</string>
-    <string name="HelpFragment__copyright_signal_messenger">Copyright Molly Messenger</string>
+    <string name="HelpFragment__copyright_signal_messenger">Copyright Polly Messenger</string>
     <string name="HelpFragment__licenced_under_the_agplv3">Käyttöoikeus: GNU AGPLv3 -lisenssi</string>
     <!-- Non-English translations should use "Signal is a nonprofit." instead, dropping the 501c3 reference. -->
     <string name="HelpSettingsFragment__signal_is_a_501c3">Signal on voittoa tavoittelematon organisaatio.</string>
@@ -571,7 +571,7 @@
     <!-- Visible warning label for the limitations of changing the app icon. -->
     <string name="preferences__app_icon_warning">Sovelluskuvakkeet ja nimet näkyvät aloitusnäytössä ja sovellusvalikossa.</string>
     <!-- Visible warning label explaining that changing the app icon and name does not affect notifications. -->
-    <string name="preferences__app_icon_notification_warning">Ilmoituksissa näytetään aina Mollyin oletuskuvake ja nimi.</string>
+    <string name="preferences__app_icon_notification_warning">Ilmoituksissa näytetään aina Pollyin oletuskuvake ja nimi.</string>
     <!--Text description of a graphic illustrating the limitations of the app icon change. -->
     <string name="preferences__graphic_illustrating_where_the_replacement_app_icon_will_be_visible">Kuva, joka havainnollistaa, missä korvaava sovelluskuvake näkyy.</string>
 
@@ -591,9 +591,9 @@
     <!-- Title for the confirmation dialog of changing the app icon. -->
     <string name="preferences__app_icon_dialog_title">Vaihda sovelluskuvakkeeksi ja nimeksi \"%1$s\"</string>
     <!-- Description for the confirmation dialog of changing the app icon. -->
-    <string name="preferences__app_icon_dialog_description">Molly on suljettava sovelluskuvakkeen ja nimen vaihtamiseksi. Ilmoituksissa näytetään aina Mollyin oletuskuvake ja nimi.</string>
+    <string name="preferences__app_icon_dialog_description">Polly on suljettava sovelluskuvakkeen ja nimen vaihtamiseksi. Ilmoituksissa näytetään aina Pollyin oletuskuvake ja nimi.</string>
     <!-- Visible warning label for the limitations of changing the app icon with learn more call to action. -->
-    <string name="preferences__app_icon_warning_learn_more">Valitse sovelluskuvake ja nimi, jotka näkyvät puhelimesi aloitusnäytössä ja sovellusvalikossa. Ilmoituksissa näytetään aina Mollyin oletuskuvake ja nimi. Lue lisää</string>
+    <string name="preferences__app_icon_warning_learn_more">Valitse sovelluskuvake ja nimi, jotka näkyvät puhelimesi aloitusnäytössä ja sovellusvalikossa. Ilmoituksissa näytetään aina Pollyin oletuskuvake ja nimi. Lue lisää</string>
     <!--Call to action to get more information about the limitations of the change app icon functionality. -->
     <string name="preferences__app_icon_learn_more">Lue lisää</string>
 
@@ -623,7 +623,7 @@
     <string name="ApplicationPreferenceActivity_you_havent_set_a_passphrase_yet">Et ole vielä määritellyt salalausetta.</string>
     <string name="ApplicationPreferencesActivity_disable">Poista käytöstä</string>
     <string name="ApplicationPreferencesActivity_disable_passphrase">Poistetaanko salalause käytöstä?</string>
-    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Tämä avaa Mollyin ja viesti-ilmoitusten lukituksen pysyvästi.</string>
+    <string name="ApplicationPreferencesActivity_this_will_permanently_unlock_signal_and_message_notifications">Tämä avaa Pollyin ja viesti-ilmoitusten lukituksen pysyvästi.</string>
     <string name="PrivacySettingsFragment__app_security">Turvallisuus</string>
     <!-- This refers to the multi-tasking overview (recent apps) from the Android operating system.-->
     <string name="PrivacySettingsFragment__block_screenshots_in_the_recents_list_and_inside_the_app">Estä näyttökuvat Viimeisimmät-luettelosta ja sovelluksen sisältä</string>
@@ -669,7 +669,7 @@
     <string name="preferences__this_setting_is_not_a_guarantee">Asetus ei välttämättä toimi, eikä näppäimistösi välttämättä tottele sitä.</string>
     <string name="preferences__typing_indicators">Kirjoittamisen ilmaisin</string>
     <!-- Subtext below option to launch into phone number privacy settings screen -->
-    <string name="preferences_app_protection__choose_who_can_see">Valitse, kuka voi nähdä puhelinnumerosi ja kuka voi sen avulla ottaa sinuun yhteyttä Mollyissa.</string>
+    <string name="preferences_app_protection__choose_who_can_see">Valitse, kuka voi nähdä puhelinnumerosi ja kuka voi sen avulla ottaa sinuun yhteyttä Pollyissa.</string>
     <!-- Privacy settings payments section title -->
     <string name="preferences_app_protection__payments">Maksut</string>
     <!-- Snackbar text shown when trying to enable screen lock but the user does not have a password or biometrics enabled -->
@@ -685,7 +685,7 @@
     <!-- Dismiss button on the dialog explaining payment lock needs a device screen lock -->
     <string name="PrivacySettingsScreen__not_now">Ei nyt</string>
     <!-- Title of the authentication prompt shown when turning off payment lock -->
-    <string name="PrivacySettingsScreen__signal">Molly</string>
+    <string name="PrivacySettingsScreen__signal">Polly</string>
     <!-- Link after the incognito keyboard disclaimer that opens a support article -->
     <string name="PrivacySettingsScreen__learn_more">Lue lisää</string>
     <!-- Section header in privacy settings above the rows for hidden and blocked contacts -->
@@ -736,7 +736,7 @@
     <!-- Warning row in app settings shown when the user\'s backups subscription was already redeemed -->
     <string name="AppSettingsScreen__couldnt_redeem_your_backups_subscription">Varmuuskopiotilausta ei voitu lunastaa</string>
     <!-- App settings row that opens donations -->
-    <string name="AppSettingsScreen__donate_to_signal">Lahjoita Mollyille</string>
+    <string name="AppSettingsScreen__donate_to_signal">Lahjoita Pollyille</string>
     <!-- App settings row that opens internal-only preferences -->
     <string name="AppSettingsScreen__internal_preferences">Sisäiset asetukset</string>
     <!-- App settings row that opens linked devices -->
@@ -924,9 +924,9 @@
     <!-- Explanation below the name, about and badges rows on the profile screen, saying who can see your profile -->
     <string name="CreateProfileActivity_signal_profiles_are_end_to_end_encrypted">Profiilisi ja siihen tekemäsi muutokset näkyvät henkilöille, joille lähetät viestejä, yhteystiedoille ja ryhmille.</string>
     <!-- The title of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_title">Päivitä Molly</string>
+    <string name="EditProfileFragment_deprecated_dialog_title">Päivitä Polly</string>
     <!-- The body of a dialog prompting user to update to the latest version of Signal. -->
-    <string name="EditProfileFragment_deprecated_dialog_body">Tämä Molly-versio on vanhentunut. Päivitä nyt jatkaaksesi Mollyin käyttöä.</string>
+    <string name="EditProfileFragment_deprecated_dialog_body">Tämä Polly-versio on vanhentunut. Päivitä nyt jatkaaksesi Pollyin käyttöä.</string>
     <!-- The button on a dialog prompting user to update to the latest version of Signal. When clicked, the user will be taken to the store to update their app. -->
     <string name="EditProfileFragment_deprecated_dialog_update_button">Päivitä</string>
     <!-- The title of a dialog informing the user that they cannot use this app feature when they are unregistered. -->
@@ -1066,19 +1066,19 @@
     <!-- Shown when the QR code you scanned leads to a username link that no one has -->
     <string name="UsernameLinkSettingsScreen__qr_result_not_found_no_username">Tätä käyttäjää ei löytynyt.</string>
     <!-- Shown in place of the camera on the scan tab when the camera permission hasn\'t been granted -->
-    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Jotta voit skannata QR-koodin, anna Mollyille kameran käyttöoikeus.</string>
+    <string name="UsernameLinkSettingsScreen__allow_camera_to_scan">Jotta voit skannata QR-koodin, anna Pollyille kameran käyttöoikeus.</string>
     <!-- Button on the scan tab that asks for the camera permission -->
     <string name="UsernameLinkSettingsScreen__allow_access">Myönnä käyttöoikeus</string>
     <!-- Shown when the camera permission was denied, or permanently denied, and a QR code can\'t be scanned -->
-    <string name="UsernameLinkSettingsScreen__camera_needed">Molly tarvitsee kameran käyttöoikeuden QR-koodien skannaamiseksi</string>
+    <string name="UsernameLinkSettingsScreen__camera_needed">Polly tarvitsee kameran käyttöoikeuden QR-koodien skannaamiseksi</string>
 
     <!-- ManageStorageSettingsScreen -->
     <string name="preferences__storage">Tallennustila</string>
     <string name="preferences_storage__storage_usage">Tallennustilan käyttö</string>
     <!-- Setting section title header for storage optimization -->
-    <string name="ManageStorageSettingsFragment__on_device_storage">Molly-tallennustila</string>
+    <string name="ManageStorageSettingsFragment__on_device_storage">Polly-tallennustila</string>
     <!-- Setting row title for storage optimization -->
-    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Optimoi Mollyin tallennustila</string>
+    <string name="ManageStorageSettingsFragment__optimize_on_device_storage">Optimoi Pollyin tallennustila</string>
     <!-- Setting row explanation for storage optimization -->
     <string name="ManageStorageSettingsFragment__unused_media_will_be_offloaded">Käyttämätön media poistetaan, mutta se voidaan ladata varmuuskopiosta milloin tahansa.</string>
     <!-- Settings section title header show above manage settings options for automatic chat history management (deleting) -->
@@ -1104,7 +1104,7 @@
     <!-- Title of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
     <string name="ManageStorageSettingsFragment__media_will_be_removed_from_your_on_device_backup">Mediasisältö poistetaan laitteessa olevasta varmuuskopiosta</string>
     <!-- Body of a dialog shown when turning on "Optimize Signal storage" while on-device backups are enabled -->
-    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Laittamalla Mollyin tallennustilan optimoinnin pois päältä voit siirtää vanhan mediasisällön sivuun. Voi ladata sen takaisin laitteellesi milloin vain. Tämä poistaa myös vanhan mediasisällön laitteella olevasta varmuuskopiosta.</string>
+    <string name="ManageStorageSettingsFragment__turning_on_optimize_signal_storage_will_offload">Laittamalla Pollyin tallennustilan optimoinnin pois päältä voit siirtää vanhan mediasisällön sivuun. Voi ladata sen takaisin laitteellesi milloin vain. Tämä poistaa myös vanhan mediasisällön laitteella olevasta varmuuskopiosta.</string>
     <!-- Dialog action to confirm turning on "Optimize Signal storage" -->
     <string name="ManageStorageSettingsFragment__turn_on">Ota käyttöön</string>
 
@@ -1134,7 +1134,7 @@
     <!-- Displayed in a toast when we fail to open the ringtone picker -->
     <string name="NotificationSettingsFragment__failed_to_open_picker">Valitsimen avaus epäonnistui.</string>
     <!-- Banner title when notification permission is disabled -->
-    <string name="NotificationSettingsFragment__to_enable_notifications">Molly tarvitsee luvan ilmoitusten näyttämiseen, jotta ne voidaan ottaa käyttöön.</string>
+    <string name="NotificationSettingsFragment__to_enable_notifications">Polly tarvitsee luvan ilmoitusten näyttämiseen, jotta ne voidaan ottaa käyttöön.</string>
     <!-- Banner action when notification permission is disabled -->
     <string name="NotificationSettingsFragment__turn_on">Ota käyttöön</string>
     <string name="NotificationsSettingsFragment__calls">Puhelut</string>
@@ -1233,7 +1233,7 @@
     <string name="preferences_communication__category_censorship_circumvention">Sensuurin kiertäminen</string>
     <!-- Title of the \'censorship circumvention\' toggle switch -->
     <string name="preferences_communication__censorship_circumvention">Sensuurin kiertäminen</string>
-    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Molly yrittää kiertää sensuuria toiminnon ollessa käytössä. Käytä toimintoa vain paikassa, jossa Molly on sensuroitu.</string>
+    <string name="preferences_communication__censorship_circumvention_if_enabled_signal_will_attempt_to_circumvent_censorship">Polly yrittää kiertää sensuuria toiminnon ollessa käytössä. Käytä toimintoa vain paikassa, jossa Polly on sensuroitu.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that we automatically enabled it because we believe you\'re in a censored country -->
     <string name="preferences_communication__censorship_circumvention_has_been_activated_based_on_your_accounts_phone_number">Puhelinnumeron sijaintiin perustuva sensuurin kiertäminen otettu käyttöön.</string>
     <!-- Summary text for \'censorship circumvention\' toggle. Indicates that you disabled it even though we believe you\'re in a censored country -->
@@ -1250,7 +1250,7 @@
     <!-- Preference title for automatic key verification -->
     <string name="preferences_automatic_key_verification">Automaattinen avaimen vahvistus</string>
     <!-- Preference summary for automatic key verification -->
-    <string name="preferences_automatic_key_verification_body">Kun toiminto on käytössä, Molly yrittää automaattisesti varmistaa henkilökohtaisten keskustelujen salauksen.</string>
+    <string name="preferences_automatic_key_verification_body">Kun toiminto on käytössä, Polly yrittää automaattisesti varmistaa henkilökohtaisten keskustelujen salauksen.</string>
 
     <!-- ExpireTimerSettingsScreen -->
     <!-- Title of the screen for choosing a disappearing messages timer -->

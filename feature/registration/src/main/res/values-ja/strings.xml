@@ -13,7 +13,7 @@
     <!-- Displayed as a title at the top of the screen -->
     <string name="GrantPermissionsFragment__allow_permissions">権限を許可する</string>
     <!-- Displayed as a subtitle at the top of the screen -->
-    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">友人にメッセージを送信するには、Mollyに権限を与える必要があります。 </string>
+    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">友人にメッセージを送信するには、Pollyに権限を与える必要があります。 </string>
     <!-- Displayed as a text-only action button at the bottom start of the screen -->
     <string name="GrantPermissionsFragment__not_now">今はしない</string>
     <!-- Displayed as an action button at the bottom end of the screen -->
@@ -137,7 +137,7 @@
     <!-- Clickable substring linking to contacting support within VerificationCodeScreen__support_bottom_sheet_body_call_to_action -->
     <string name="VerificationCodeScreen__support_bottom_sheet_cta_contact_support_substring">サポートに問い合わせる</string>
     <!-- Email subject used when contacting support from the verification code screen -->
-    <string name="VerificationCodeScreen__contact_support_email_subject">Molly登録 - Android用認証コード</string>
+    <string name="VerificationCodeScreen__contact_support_email_subject">Polly登録 - Android用認証コード</string>
     <!-- Text placed in the body of the support email composed from the verification code screen. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="VerificationCodeScreen__contact_support_email_filter" translatable="false">Signal Registration - Verification Code for Android</string> -->
     <!-- URL opened for troubleshooting steps from the verification code screen -->
@@ -151,7 +151,7 @@
     <!-- Row title for restore/transfer without using a previous device -->
     <string name="WelcomeFragment_restore_action_i_dont_have_my_old_phone">以前利用していた端末がない場合</string>
     <!-- Row subtitle for restore/transfer without using a previous device -->
-    <string name="WelcomeFragment_restore_action_reinstalling">または、Mollyを同じ端末に再インストールする場合</string>
+    <string name="WelcomeFragment_restore_action_reinstalling">または、Pollyを同じ端末に再インストールする場合</string>
 
     <!-- ArchiveRestoreSelectionScreen -->
     <!-- Title text for the archive restore selection screen -->
@@ -320,9 +320,9 @@
     <!-- Title for the invalid backup version dialog -->
     <string name="RemoteRestoreScreen__couldnt_restore_this_backup">このバックアップを復元できませんでした</string>
     <!-- Body for the invalid backup version dialog -->
-    <string name="RemoteRestoreScreen__update_latest">このバージョンの Molly ではバックアップを復元できません。最新バージョンにアップデートして、もう一度お試しください。</string>
+    <string name="RemoteRestoreScreen__update_latest">このバージョンの Polly ではバックアップを復元できません。最新バージョンにアップデートして、もう一度お試しください。</string>
     <!-- Button to update Signal -->
-    <string name="RemoteRestoreScreen__update_signal">Mollyをアップデートしてください</string>
+    <string name="RemoteRestoreScreen__update_signal">Pollyをアップデートしてください</string>
     <!-- Button to dismiss update dialog -->
     <string name="RemoteRestoreScreen__not_now">今はしない</string>
     <!-- Title for unrecoverable backup failure dialog -->
@@ -332,7 +332,7 @@
     <!-- Button to contact support -->
     <string name="RemoteRestoreScreen__contact_support">サポートに問い合わせる</string>
     <!-- Subject line of the support email composed when the user contacts support about an unrecoverable backup. -->
-    <string name="RemoteRestoreScreen__contact_support_email_subject">Molly Androidのバックアップ復元永久エラー</string>
+    <string name="RemoteRestoreScreen__contact_support_email_subject">Polly Androidのバックアップ復元永久エラー</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about an unrecoverable backup. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="RemoteRestoreScreen__contact_support_email_filter" translatable="false">Android SignalBackups Import Permanent Failure</string> -->
     <!-- Shown while downloading the backup from the server -->
@@ -354,7 +354,7 @@
     <string name="AccountLockedScreen__your_account">プライバシーとセキュリティ保護のため、あなたのアカウントをロックしました。%1$d日間の休止後に、PINなしでこの電話番号を再登録できるようになります。メッセージ等はすべて消去されます。</string>
 
     <!-- Step 1 to quick restore -->
-    <string name="QuickRestoreQRScreen__step_1">以前利用していた端末でMollyを開きます</string>
+    <string name="QuickRestoreQRScreen__step_1">以前利用していた端末でPollyを開きます</string>
     <!-- Step 2 to quick restore -->
     <string name="QuickRestoreQRScreen__step_2">カメラのアイコンをタップします </string>
     <!-- Step 3 to quick restore -->
@@ -427,7 +427,7 @@
     <!-- PIN entry screen title when restoring an account. -->
     <string name="PinEntryScreen__enter_your_pin">PINを入力してください</string>
     <!-- Describes the PIN that needs to be entered. -->
-    <string name="PinEntryScreen__enter_the_pin_you_created">最初にMollyをインストールしたときに作成したPINを入力してください</string>
+    <string name="PinEntryScreen__enter_the_pin_you_created">最初にPollyをインストールしたときに作成したPINを入力してください</string>
     <!-- Error shown when the user enters the code used to verify their phone number instead of their PIN, and it was not their actual PIN. -->
     <string name="PinEntryScreen__reentered_verification_code">電話番号の確認に、すでに使用したコードが再入力されました。以前、アカウント用に選択した固有のSignal PINを入力してください。</string>
     <!-- Error shown when an incorrect PIN is entered. %1$d is the number of attempts remaining. -->
@@ -455,14 +455,14 @@
     <!-- Labels the button in the no-data-to-restore dialog that lets the user contact support. -->
     <string name="PinEntryScreen__contact_support">サポートに問い合わせる</string>
     <!-- Subject line of the support email composed when the user contacts support about PIN entry. -->
-    <string name="PinEntryScreen__contact_support_email_subject">Molly登録 - AndroidのPINに関するサポートが必要</string>
+    <string name="PinEntryScreen__contact_support_email_subject">Polly登録 - AndroidのPINに関するサポートが必要</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about PIN entry. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="PinEntryScreen__contact_support_email_filter" translatable="false">Signal Registration - Need Help with PIN for Android</string> -->
 
     <!-- Title for the screen asking the user to grant the notification permission -->
     <string name="AllowNotificationsScreen__allow_notifications">通知を許可してください</string>
     <!-- Description for the screen asking the user to grant the notification permission -->
-    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Mollyは通知権限をリクエストします。権限を有効にすると、新しいメッセージが届いたときに端末に通知が表示されるようになります。</string>
+    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Pollyは通知権限をリクエストします。権限を有効にすると、新しいメッセージが届いたときに端末に通知が表示されるようになります。</string>
     <!-- Button label that dismisses the notification permission request without granting it -->
     <string name="AllowNotificationsScreen__not_now">今はしない</string>
     <!-- Button label that proceeds with the notification permission request -->
@@ -498,9 +498,9 @@
     <!-- Title for the screen that shows a QR code the user scans with their existing primary device to link this device as a secondary -->
     <string name="LinkAccountScreen__scan_this_code_to_link_your_account">このコードをスキャンするとアカウントがリンクします</string>
     <!-- Step in the link-account instructions: open Signal on the user\'s existing phone -->
-    <string name="LinkAccountScreen__open_signal_on_your_phone">ご利用のスマートフォンでMollyを開いてください</string>
+    <string name="LinkAccountScreen__open_signal_on_your_phone">ご利用のスマートフォンでPollyを開いてください</string>
     <!-- Step in the link-account instructions: tap profile picture to open Signal Settings -->
-    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">プロフィール画像をタップしてMollyの設定を開きます</string>
+    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">プロフィール画像をタップしてPollyの設定を開きます</string>
     <!-- Step in the link-account instructions: navigate to the Linked devices section and tap Link new device. The quoted strings should match the button/menu labels in the primary device\'s settings. -->
     <string name="LinkAccountScreen__tap_linked_devices_and_link_new_device">「リンク済み端末」をタップし、次画面の「新しい端末をリンク」をタップします</string>
     <!-- Button label opening help content for users who can\'t complete the link-account steps -->
@@ -512,7 +512,7 @@
     <!-- Error label shown in place of the QR code if it could not be generated -->
     <string name="LinkAccountScreen__failed_to_generate_code">コードを生成できませんでした</string>
     <!-- Footer prompt asking the user if they have another device with Signal. Precedes a separate "Create account" link. -->
-    <string name="LinkAccountScreen__dont_have_signal_on_another_device">他の端末にはMollyをインストールしていませんか？</string>
+    <string name="LinkAccountScreen__dont_have_signal_on_another_device">他の端末にはPollyをインストールしていませんか？</string>
     <!-- Inline link in the link-account screen footer that takes the user to the new-account creation flow instead of linking -->
     <string name="LinkAccountScreen__create_account">アカウントを作成</string>
     <!-- Button to retry generating the QR code after it failed to load -->
@@ -534,7 +534,7 @@
 
     <!-- Device transfer: Instructions screen -->
     <string name="DeviceTransferInstructions__transfer_your_account">アカウントの移行</string>
-    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">アカウントを移行するには、以前のAndroid端末でMollyを開き、「アカウントの移行」を選択してください。</string>
+    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">アカウントを移行するには、以前のAndroid端末でPollyを開き、「アカウントの移行」を選択してください。</string>
     <string name="DeviceTransferInstructions__continue">続行</string>
 
     <!-- Device transfer: Setup screen -->
@@ -545,11 +545,11 @@
     <string name="DeviceTransferSetup__numbers_match">はい、番号は一致しています</string>
     <string name="DeviceTransferSetup__numbers_do_not_match">番号が一致しません</string>
     <string name="DeviceTransferSetup__waiting_for_other_to_verify">以前の端末の確認を待っています…</string>
-    <string name="DeviceTransferSetup__location_permission_required">以前の端末を見つけて接続するには、Mollyへの位置情報の権限が必要です。</string>
+    <string name="DeviceTransferSetup__location_permission_required">以前の端末を見つけて接続するには、Pollyへの位置情報の権限が必要です。</string>
     <string name="DeviceTransferSetup__grant_location_permission">権限を許可</string>
     <string name="DeviceTransferSetup__location_services_required">以前の端末を見つけて接続するには、Signaの位置情報サービスを有効にする必要があります。</string>
     <string name="DeviceTransferSetup__turn_on_location_services">位置情報サービスを有効にする</string>
-    <string name="DeviceTransferSetup__wifi_required">Mollyが以前の端末を見つけて接続するには、Wi-Fiを有効にする必要があります。</string>
+    <string name="DeviceTransferSetup__wifi_required">Pollyが以前の端末を見つけて接続するには、Wi-Fiを有効にする必要があります。</string>
     <string name="DeviceTransferSetup__turn_on_wifi">Wi-Fiを有効にしてください</string>
     <string name="DeviceTransferSetup__wifi_direct_unavailable">申し訳ありませんが、ご利用の端末はWi-Fi Directに対応していないようです。</string>
     <string name="DeviceTransferSetup__restore_a_backup">代わりにバックアップを復元</string>
@@ -566,7 +566,7 @@
     <string name="DeviceTransferProgress__transferring_data">データを移行しています</string>
     <string name="DeviceTransferProgress__d_messages_so_far">これまで%1$d件のメッセージ</string>
     <string name="DeviceTransferProgress__unable_to_transfer">移行できません</string>
-    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Mollyのバージョンが、移行先よりも新しい場合は移行できません</string>
+    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Pollyのバージョンが、移行先よりも新しい場合は移行できません</string>
     <string name="DeviceTransferProgress__failure_foreign_key">データベースの制限のため一部のデータは移行できませんでした。</string>
     <string name="DeviceTransferProgress__transfer_failed">移行できませんでした。もう一度お試しください。</string>
     <string name="DeviceTransferProgress__try_again">もう一度試す</string>

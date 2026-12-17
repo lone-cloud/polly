@@ -576,20 +576,10 @@ private fun HeadsUpIndicator(state: MainToolbarState, modifier: Modifier = Modif
   }
 }
 
+@Suppress("UNUSED_PARAMETER")
 @Composable
 private fun DonateDropdownItem(callback: MainToolbarCallback, onOptionSelected: () -> Unit) {
-  DropdownMenus.Item(
-    leadingIconResId = R.drawable.symbol_heart_24,
-    text = {
-      Text(
-        text = stringResource(R.string.MainToolbar__donate)
-      )
-    },
-    onClick = {
-      callback.onDonateClick()
-      onOptionSelected()
-    }
-  )
+  // POLLY: Donations are hidden.
 }
 
 @Composable

@@ -7,11 +7,11 @@
     <string name="ChangePassphraseDialogFragment_estimated_time_to_crack_suggestion">%1$s\n\nОчаквано време за разбиване: %2$s.\n\nПредложение: %3$s</string>
     <string name="ChangePassphraseDialogFragment_weak_passphrase">Слаба паролна фраза!</string>
     <string name="PassphraseCreateActivity_turn_on_database_encryption">Включете криптирането на базата данни</string>
-    <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">Изискване на парола за отключване на Мolly\?</string>
-    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Сега можете да зададете пропуск за криптиране на базата данни. Докато не се отключи, Моли не може да получава известия или обаждания. Това помага да се защитят данните за изгубени или откраднати устройства.</string>
+    <string name="PassphraseCreateActivity_require_passphrase_to_unlock_molly">Изискване на парола за отключване на Polly\?</string>
+    <string name="PassphraseCreateActivity_now_you_can_set_a_passphrase_to_encrypt_the_database">Сега можете да зададете пропуск за криптиране на базата данни. Докато не се отключи, Polly не може да получава известия или обаждания. Това помага да се защитят данните за изгубени или откраднати устройства.</string>
     <string name="WipeMemoryService_secure_wipe_in_progress">В ход е сигурно изтриване</string>
     <string name="preferences__passphrase_changed">Паролната фраза е променена</string>
-    <string name="prompt_passphrase_activity__molly_is_locked">Molly е заключен</string>
+    <string name="prompt_passphrase_activity__molly_is_locked">Polly е заключен</string>
     <string name="please_wait">Моля, изчакайте…</string>
     <string name="UsernameShareBottomSheet__copy_or_share_a_username_link">Копирайте или споделете линк към потребителско име</string>
 </resources>

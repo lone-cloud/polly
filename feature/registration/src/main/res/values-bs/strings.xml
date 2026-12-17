@@ -13,7 +13,7 @@
     <!-- Displayed as a title at the top of the screen -->
     <string name="GrantPermissionsFragment__allow_permissions">Dozvolite odobrenja</string>
     <!-- Displayed as a subtitle at the top of the screen -->
-    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Kako bi vam pomogao da šaljete poruke osobama koje poznajete, Molly će zatražiti ova odobrenja. </string>
+    <string name="GrantPermissionsFragment__to_help_you_message_people_you_know">Kako bi vam pomogao da šaljete poruke osobama koje poznajete, Polly će zatražiti ova odobrenja. </string>
     <!-- Displayed as a text-only action button at the bottom start of the screen -->
     <string name="GrantPermissionsFragment__not_now">Ne sada</string>
     <!-- Displayed as an action button at the bottom end of the screen -->
@@ -137,7 +137,7 @@
     <!-- Clickable substring linking to contacting support within VerificationCodeScreen__support_bottom_sheet_body_call_to_action -->
     <string name="VerificationCodeScreen__support_bottom_sheet_cta_contact_support_substring">Kontaktirajte podršku</string>
     <!-- Email subject used when contacting support from the verification code screen -->
-    <string name="VerificationCodeScreen__contact_support_email_subject">Molly registracija – potvrda kōda za Android</string>
+    <string name="VerificationCodeScreen__contact_support_email_subject">Polly registracija – potvrda kōda za Android</string>
     <!-- Text placed in the body of the support email composed from the verification code screen. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="VerificationCodeScreen__contact_support_email_filter" translatable="false">Signal Registration - Verification Code for Android</string> -->
     <!-- URL opened for troubleshooting steps from the verification code screen -->
@@ -151,7 +151,7 @@
     <!-- Row title for restore/transfer without using a previous device -->
     <string name="WelcomeFragment_restore_action_i_dont_have_my_old_phone">Nemam svoj stari telefon</string>
     <!-- Row subtitle for restore/transfer without using a previous device -->
-    <string name="WelcomeFragment_restore_action_reinstalling">Ili ponovo instalirajte Molly na istom uređaju</string>
+    <string name="WelcomeFragment_restore_action_reinstalling">Ili ponovo instalirajte Polly na istom uređaju</string>
 
     <!-- ArchiveRestoreSelectionScreen -->
     <!-- Title text for the archive restore selection screen -->
@@ -320,9 +320,9 @@
     <!-- Title for the invalid backup version dialog -->
     <string name="RemoteRestoreScreen__couldnt_restore_this_backup">Nije moguće vratiti ovu sigurnosnu kopiju</string>
     <!-- Body for the invalid backup version dialog -->
-    <string name="RemoteRestoreScreen__update_latest">Ova verzija Mollya ne može vratiti vašu sigurnosnu kopiju. Ažurirajte na najnoviju verziju i pokušajte ponovo.</string>
+    <string name="RemoteRestoreScreen__update_latest">Ova verzija Pollya ne može vratiti vašu sigurnosnu kopiju. Ažurirajte na najnoviju verziju i pokušajte ponovo.</string>
     <!-- Button to update Signal -->
-    <string name="RemoteRestoreScreen__update_signal">Ažurirajte Molly</string>
+    <string name="RemoteRestoreScreen__update_signal">Ažurirajte Polly</string>
     <!-- Button to dismiss update dialog -->
     <string name="RemoteRestoreScreen__not_now">Ne sada</string>
     <!-- Title for unrecoverable backup failure dialog -->
@@ -332,7 +332,7 @@
     <!-- Button to contact support -->
     <string name="RemoteRestoreScreen__contact_support">Kontaktirajte podršku</string>
     <!-- Subject line of the support email composed when the user contacts support about an unrecoverable backup. -->
-    <string name="RemoteRestoreScreen__contact_support_email_subject">Trajna greška u vraćanju sigurnosne kopije za Molly Android</string>
+    <string name="RemoteRestoreScreen__contact_support_email_subject">Trajna greška u vraćanju sigurnosne kopije za Polly Android</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about an unrecoverable backup. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="RemoteRestoreScreen__contact_support_email_filter" translatable="false">Android SignalBackups Import Permanent Failure</string> -->
     <!-- Shown while downloading the backup from the server -->
@@ -354,7 +354,7 @@
     <string name="AccountLockedScreen__your_account">Vaš je račun zaključan kako bi se zaštitila Vaša privatnost i sigurnost. Nakon %1$d dana neaktivnosti računa moći ćete se ponovo registrovati pomoću ovoga broja telefona a bez PIN-a. Sav raniji sadržaj računa bit će izbrisan.</string>
 
     <!-- Step 1 to quick restore -->
-    <string name="QuickRestoreQRScreen__step_1">Otvorite Molly na svom starom uređaju</string>
+    <string name="QuickRestoreQRScreen__step_1">Otvorite Polly na svom starom uređaju</string>
     <!-- Step 2 to quick restore -->
     <string name="QuickRestoreQRScreen__step_2">Dodirnite ikonu kamere </string>
     <!-- Step 3 to quick restore -->
@@ -430,7 +430,7 @@
     <!-- PIN entry screen title when restoring an account. -->
     <string name="PinEntryScreen__enter_your_pin">Unesite svoj PIN</string>
     <!-- Describes the PIN that needs to be entered. -->
-    <string name="PinEntryScreen__enter_the_pin_you_created">Unesite PIN koji ste kreirali kada ste prvi put instalirali Molly</string>
+    <string name="PinEntryScreen__enter_the_pin_you_created">Unesite PIN koji ste kreirali kada ste prvi put instalirali Polly</string>
     <!-- Error shown when the user enters the code used to verify their phone number instead of their PIN, and it was not their actual PIN. -->
     <string name="PinEntryScreen__reentered_verification_code">Ponovo ste unijeli kôd koji je već korišten za potvrdu vašeg broja telefona. Unesite jedinstveni Signal PIN koji ste prethodno odabrali za svoj račun.</string>
     <!-- Error shown when an incorrect PIN is entered. %1$d is the number of attempts remaining. -->
@@ -461,14 +461,14 @@
     <!-- Labels the button in the no-data-to-restore dialog that lets the user contact support. -->
     <string name="PinEntryScreen__contact_support">Kontaktirajte podršku</string>
     <!-- Subject line of the support email composed when the user contacts support about PIN entry. -->
-    <string name="PinEntryScreen__contact_support_email_subject">Molly registracija – trebate pomoć u vezi s PIN-om za Android</string>
+    <string name="PinEntryScreen__contact_support_email_subject">Polly registracija – trebate pomoć u vezi s PIN-om za Android</string>
     <!-- Text placed in the body of the support email composed when the user contacts support about PIN entry. Used to route the request, so it is not translated. -->
   <!-- Removed by excludeNonTranslatables <string name="PinEntryScreen__contact_support_email_filter" translatable="false">Signal Registration - Need Help with PIN for Android</string> -->
 
     <!-- Title for the screen asking the user to grant the notification permission -->
     <string name="AllowNotificationsScreen__allow_notifications">Dopusti obavještenja</string>
     <!-- Description for the screen asking the user to grant the notification permission -->
-    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Molly želi zatražiti dozvolu za slanje obavještenja. Ovo omogućava uređaju da prikazuje upozorenja kada stignu nove poruke.</string>
+    <string name="AllowNotificationsScreen__signal_would_like_to_request_the_notification_permission">Polly želi zatražiti dozvolu za slanje obavještenja. Ovo omogućava uređaju da prikazuje upozorenja kada stignu nove poruke.</string>
     <!-- Button label that dismisses the notification permission request without granting it -->
     <string name="AllowNotificationsScreen__not_now">Ne sada</string>
     <!-- Button label that proceeds with the notification permission request -->
@@ -504,9 +504,9 @@
     <!-- Title for the screen that shows a QR code the user scans with their existing primary device to link this device as a secondary -->
     <string name="LinkAccountScreen__scan_this_code_to_link_your_account">Skenirajte ovaj kod da povežete račun</string>
     <!-- Step in the link-account instructions: open Signal on the user\'s existing phone -->
-    <string name="LinkAccountScreen__open_signal_on_your_phone">Otvorite Molly na telefonu</string>
+    <string name="LinkAccountScreen__open_signal_on_your_phone">Otvorite Polly na telefonu</string>
     <!-- Step in the link-account instructions: tap profile picture to open Signal Settings -->
-    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Dodirnite profilnu sliku da otvorite Postavke Mollya</string>
+    <string name="LinkAccountScreen__tap_your_profile_picture_to_open_signal_settings">Dodirnite profilnu sliku da otvorite Postavke Pollya</string>
     <!-- Step in the link-account instructions: navigate to the Linked devices section and tap Link new device. The quoted strings should match the button/menu labels in the primary device\'s settings. -->
     <string name="LinkAccountScreen__tap_linked_devices_and_link_new_device">Dodirnite \"Povezani uređaji\", a zatim \"Poveži novi uređaj\"</string>
     <!-- Button label opening help content for users who can\'t complete the link-account steps -->
@@ -518,7 +518,7 @@
     <!-- Error label shown in place of the QR code if it could not be generated -->
     <string name="LinkAccountScreen__failed_to_generate_code">Generiranje koda nije uspjelo</string>
     <!-- Footer prompt asking the user if they have another device with Signal. Precedes a separate "Create account" link. -->
-    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Nemate Molly na drugom uređaju?</string>
+    <string name="LinkAccountScreen__dont_have_signal_on_another_device">Nemate Polly na drugom uređaju?</string>
     <!-- Inline link in the link-account screen footer that takes the user to the new-account creation flow instead of linking -->
     <string name="LinkAccountScreen__create_account">Kreirajte račun</string>
     <!-- Button to retry generating the QR code after it failed to load -->
@@ -540,7 +540,7 @@
 
     <!-- Device transfer: Instructions screen -->
     <string name="DeviceTransferInstructions__transfer_your_account">Prenesite račun</string>
-    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Da biste prenijeli račun, otvorite Molly na svom starom Android uređaju i odaberite Prijenos računa.</string>
+    <string name="DeviceTransferInstructions__to_transfer_open_signal_on_your_old_android_device">Da biste prenijeli račun, otvorite Polly na svom starom Android uređaju i odaberite Prijenos računa.</string>
     <string name="DeviceTransferInstructions__continue">Nastavi</string>
 
     <!-- Device transfer: Setup screen -->
@@ -551,11 +551,11 @@
     <string name="DeviceTransferSetup__numbers_match">Da, brojevi se podudaraju</string>
     <string name="DeviceTransferSetup__numbers_do_not_match">Brojevi se ne podudaraju</string>
     <string name="DeviceTransferSetup__waiting_for_other_to_verify">Čeka se da vaš stari uređaj potvrdi…</string>
-    <string name="DeviceTransferSetup__location_permission_required">Molly treba dozvolu za lokaciju kako bi pronašao i povezao se sa svojim starim uređajem.</string>
+    <string name="DeviceTransferSetup__location_permission_required">Polly treba dozvolu za lokaciju kako bi pronašao i povezao se sa svojim starim uređajem.</string>
     <string name="DeviceTransferSetup__grant_location_permission">Dodijelite dozvolu</string>
-    <string name="DeviceTransferSetup__location_services_required">Molly treba omogućene lokacijske usluge kako bi pronašao i povezao se s vašim starim uređajem.</string>
+    <string name="DeviceTransferSetup__location_services_required">Polly treba omogućene lokacijske usluge kako bi pronašao i povezao se s vašim starim uređajem.</string>
     <string name="DeviceTransferSetup__turn_on_location_services">Aktiviraj lokaciju telefona</string>
-    <string name="DeviceTransferSetup__wifi_required">Mollyu je potreban Wi-Fi da bi pronašao vaš stari uređaj i povezao se s njim.</string>
+    <string name="DeviceTransferSetup__wifi_required">Pollyu je potreban Wi-Fi da bi pronašao vaš stari uređaj i povezao se s njim.</string>
     <string name="DeviceTransferSetup__turn_on_wifi">Uključi Wi-Fi</string>
     <string name="DeviceTransferSetup__wifi_direct_unavailable">Nažalost, izgleda da vaš uređaj ne podržava Wi-Fi Direct.</string>
     <string name="DeviceTransferSetup__restore_a_backup">Umjesto toga, vratite sigurnosnu kopiju</string>
@@ -572,7 +572,7 @@
     <string name="DeviceTransferProgress__transferring_data">Prenos podataka</string>
     <string name="DeviceTransferProgress__d_messages_so_far">%1$d poruka do sada</string>
     <string name="DeviceTransferProgress__unable_to_transfer">Prenos nije moguć</string>
-    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Nije moguće prenijeti podatke s novije verzije Mollya.</string>
+    <string name="DeviceTransferProgress__cannot_transfer_from_newer_signal">Nije moguće prenijeti podatke s novije verzije Pollya.</string>
     <string name="DeviceTransferProgress__failure_foreign_key">Neki podaci nisu mogli biti preneseni zbog ograničenja u bazi podataka.</string>
     <string name="DeviceTransferProgress__transfer_failed">Prijenos nije uspio. Molimo pokušajte ponovno.</string>
     <string name="DeviceTransferProgress__try_again">Pokušajte ponovo</string>
